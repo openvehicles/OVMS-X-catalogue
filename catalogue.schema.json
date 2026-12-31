@@ -1,0 +1,303 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OVMS-X catalogue",
+  "description": "Vehicle artwork and standard panels that the app downloads when needed. Built by tools/build.py; do not edit catalogue.json by hand.",
+  "type": "object",
+  "required": [
+    "version",
+    "default",
+    "vehicles",
+    "panels"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1,
+      "description": "Raised only for a change that an existing app cannot read. Apps ignore widget types they do not know."
+    },
+    "default": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Vehicle id used when no code matches."
+    },
+    "vehicles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "types",
+          "views"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "types": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z0-9]+$"
+            },
+            "description": "v.type codes. An exact match wins, then the longest code that the reported type starts with."
+          },
+          "alternative": {
+            "type": "boolean",
+            "description": "Shares a code with another car. Offered under Customise, never chosen automatically."
+          },
+          "credit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "views": {
+            "type": "object",
+            "required": [
+              "side",
+              "top",
+              "map"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "side": {
+                "$ref": "#/$defs/view"
+              },
+              "top": {
+                "$ref": "#/$defs/view"
+              },
+              "map": {
+                "$ref": "#/$defs/view"
+              }
+            }
+          },
+          "model": {
+            "$ref": "#/$defs/file",
+            "description": "Optional 3D model (GLB), with the paint as a material named paint."
+          }
+        }
+      }
+    },
+    "panels": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/panel"
+      }
+    }
+  },
+  "$defs": {
+    "file": {
+      "type": "object",
+      "required": [
+        "path",
+        "bytes",
+        "sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "width": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "integer"
+        }
+      }
+    },
+    "view": {
+      "type": "object",
+      "required": [
+        "image",
+        "mask"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "image": {
+          "$ref": "#/$defs/file"
+        },
+        "mask": {
+          "$ref": "#/$defs/file"
+        }
+      }
+    },
+    "panel": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "widgets"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "types": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z0-9]+$"
+          },
+          "description": "Left out for a panel that suits any car."
+        },
+        "widgets": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/widget"
+          }
+        }
+      }
+    },
+    "widget": {
+      "type": "object",
+      "required": [
+        "type",
+        "size"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "speedometer",
+            "gauge",
+            "battery",
+            "value",
+            "bar",
+            "list",
+            "history",
+            "barchart",
+            "status",
+            "tyres",
+            "map",
+            "button"
+          ]
+        },
+        "size": {
+          "enum": [
+            "half",
+            "full"
+          ]
+        },
+        "metrics": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9.]+$"
+          }
+        },
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "warn": {
+          "type": "number"
+        },
+        "span": {
+          "type": "string",
+          "pattern": "^[0-9]+[mhd]$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "command": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confirm": {
+          "type": "boolean"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "button"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "label",
+              "command"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "speedometer",
+                  "gauge",
+                  "battery",
+                  "value",
+                  "bar",
+                  "list",
+                  "history",
+                  "barchart",
+                  "status"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "metrics"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "speedometer",
+                  "gauge",
+                  "bar"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "min",
+              "max"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

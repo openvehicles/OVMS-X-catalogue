@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OVMS-X catalogue</title>
+<style>
+  body { margin: 0; padding: 32px; background: #14191a; color: #eef4f2; font: 16px/1.45 system-ui, sans-serif; }
+  h1 { margin: 0; font-size: 28px; }
+  h2 { margin: 40px 0 14px; font-size: 20px; }
+  p, li { color: #a3b2af; }
+  p { margin: 4px 0; }
+  a { color: #5de0a5; }
+  label { display: inline-flex; align-items: center; gap: 10px; margin-top: 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 14px; }
+  .card { background: #1e2627; border-radius: 16px; padding: 16px; }
+  .views { display: flex; align-items: center; justify-content: space-between; height: 130px; }
+  canvas { max-height: 100%; }
+  .side { width: 62%; } .top { height: 120px; } .map { height: 48px; }
+  code { font-size: 13px; color: #a3b2af; }
+</style>
+</head>
+<body>
+<h1>OVMS-X catalogue</h1>
+<p>Vehicle pictures and standard panels for the OVMS-X app. <a href="https://github.com/openvehicles/OVMS-X-catalogue">Source and how to contribute</a></p>
+<label>Paint <input type="color" id="paint" value="#0e8f4a"></label>
+<h2>Vehicles</h2><div class="grid" id="vehicles"></div>
+<h2>Panels</h2><div class="grid" id="panels"></div>
+<script>
+const make = (tag, text = '', cls = '') => Object.assign(document.createElement(tag), { textContent: text, className: cls })
+const load = file => new Promise((ok, no) => {
+  const im = new Image()
+  im.onload = () => ok(im)
+  im.onerror = () => no(new Error('Cannot load ' + file.path))
+  im.src = file.path + '?v=' + file.sha256.slice(0, 8)
+})
+const drawn = []
+// Tint the grey mask with the paint, then lay it over the picture.
+function draw({ canvas, image, mask }) {
+  const paint = document.querySelector('#paint').value
+  const layer = Object.assign(make('canvas'), { width: canvas.width, height: canvas.height })
+  const l = layer.getContext('2d'), c = canvas.getContext('2d')
+  l.filter = 'brightness(1.7)'; l.drawImage(mask, 0, 0); l.filter = 'none'
+  l.globalCompositeOperation = 'multiply'; l.fillStyle = paint; l.fillRect(0, 0, layer.width, layer.height)
+  l.globalCompositeOperation = 'destination-in'; l.drawImage(mask, 0, 0)
+  c.clearRect(0, 0, canvas.width, canvas.height); c.drawImage(image, 0, 0); c.drawImage(layer, 0, 0)
+}
+async function start() {
+  const cat = await (await fetch('catalogue.json')).json()
+  for (const p of cat.panels) {
+    const card = make('div', '', 'card'), list = make('ul')
+    for (const w of p.widgets) list.append(make('li', [w.type, w.label, ...(w.metrics || []), w.span].filter(Boolean).join(' ')))
+    card.append(make('b', p.name), make('p', p.description || ''), make('code', p.types ? p.types.join(', ') : 'any car'), list)
+    document.querySelector('#panels').append(card)
+  }
+  await Promise.all(cat.vehicles.map(async v => {
+    const card = make('div', '', 'card'), views = make('div', '', 'views')
+    card.append(views, make('b', v.name), make('p', v.id + (v.alternative ? ', alternative' : '')), make('code', v.types.join(', ') || 'shown when no code matches'))
+    if (v.credit) card.append(make('p', v.credit))
+    document.querySelector('#vehicles').append(card)
+    for (const [name, view] of Object.entries(v.views)) {
+      const canvas = Object.assign(make('canvas', '', name), { width: view.image.width, height: view.image.height })
+      views.append(canvas)
+      const [image, mask] = await Promise.all([load(view.image), load(view.mask)])
+      drawn.push({ canvas, image, mask }); draw(drawn.at(-1))
+    }
+  }))
+  document.documentElement.dataset.ready = drawn.length
+}
+document.querySelector('#paint').addEventListener('input', () => drawn.forEach(draw))
+start().catch(e => document.body.append(make('p', e.message)))
+</script>
+</body>
+</html>

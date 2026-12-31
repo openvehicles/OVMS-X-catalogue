@@ -1,0 +1,54 @@
+{
+  "name": "Heat",
+  "description": "Motor, electronics and pack temperatures",
+  "types": [
+    "TR"
+  ],
+  "widgets": [
+    {
+      "type": "gauge",
+      "metrics": [
+        "v.m.temp"
+      ],
+      "size": "full",
+      "min": 0,
+      "max": 120,
+      "warn": 100
+    },
+    {
+      "type": "gauge",
+      "metrics": [
+        "v.i.temp"
+      ],
+      "size": "half",
+      "min": 0,
+      "max": 90,
+      "warn": 75
+    },
+    {
+      "type": "gauge",
+      "metrics": [
+        "v.b.temp"
+      ],
+      "size": "half",
+      "min": 0,
+      "max": 60,
+      "warn": 48
+    },
+    {
+      "type": "barchart",
+      "metrics": [
+        "v.b.c.temp"
+      ],
+      "size": "full"
+    },
+    {
+      "type": "history",
+      "metrics": [
+        "v.m.temp"
+      ],
+      "size": "full",
+      "span": "10m"
+    }
+  ]
+}

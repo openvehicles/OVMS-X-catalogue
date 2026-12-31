@@ -1,0 +1,49 @@
+{
+  "name": "Climate",
+  "description": "Cabin, pack temperature and use",
+  "types": [
+    "BMWI3"
+  ],
+  "widgets": [
+    {
+      "type": "gauge",
+      "metrics": [
+        "v.e.cabintemp"
+      ],
+      "size": "half",
+      "min": 0,
+      "max": 50
+    },
+    {
+      "type": "gauge",
+      "metrics": [
+        "v.b.temp"
+      ],
+      "size": "half",
+      "min": 0,
+      "max": 60,
+      "warn": 48
+    },
+    {
+      "type": "history",
+      "metrics": [
+        "v.b.consumption"
+      ],
+      "size": "full",
+      "span": "1h"
+    },
+    {
+      "type": "status",
+      "metrics": [
+        "v.e.hvac"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "button",
+      "label": "Climate on",
+      "command": "climatecontrol on",
+      "size": "half"
+    }
+  ]
+}

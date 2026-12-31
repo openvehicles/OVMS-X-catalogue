@@ -1,0 +1,32 @@
+{
+  "name": "Trips",
+  "description": "Map, distance per day and range",
+  "widgets": [
+    {
+      "type": "map",
+      "size": "full"
+    },
+    {
+      "type": "barchart",
+      "metrics": [
+        "v.p.odometer"
+      ],
+      "size": "full",
+      "span": "14d"
+    },
+    {
+      "type": "value",
+      "metrics": [
+        "v.b.range.est"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "value",
+      "metrics": [
+        "v.b.consumption"
+      ],
+      "size": "half"
+    }
+  ]
+}

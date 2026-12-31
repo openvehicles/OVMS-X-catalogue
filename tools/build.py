@@ -1,0 +1,60 @@
+"""Checks the catalogue and writes catalogue.json. Needs: pip install jsonschema
+
+  python3 tools/build.py           check, then write catalogue.json
+  python3 tools/build.py --check   check only; fail if catalogue.json is out of date
+"""
+import hashlib, json, pathlib, struct, sys
+from jsonschema import Draft202012Validator
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+problems = []
+
+
+def entry(path):
+    data = path.read_bytes()
+    out = {"path": path.relative_to(ROOT).as_posix(), "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+    if path.suffix == ".png":
+        out["width"], out["height"] = struct.unpack(">II", data[16:24])
+    return out
+
+
+vehicles, owner = [], {}
+for folder in sorted(p for p in (ROOT / "vehicles").iterdir() if p.is_dir()):
+    car = {"id": folder.name, **json.loads((folder / "vehicle.json").read_text(encoding="utf-8")), "views": {}}
+    for view in ("side", "top", "map"):
+        files = {part: folder / f"{view}-{part}.png" for part in ("image", "mask")}
+        missing = [f.name for f in files.values() if not f.exists()]
+        if missing:
+            problems.append(f"{folder.name}: missing {', '.join(missing)}")
+            continue
+        pair = {part: entry(f) for part, f in files.items()}
+        if pair["image"]["sha256"] == pair["mask"]["sha256"]:
+            problems.append(f"{folder.name}: the {view} mask is a copy of the image, so paint would cover everything")
+        if (pair["image"]["width"], pair["image"]["height"]) != (pair["mask"]["width"], pair["mask"]["height"]):
+            problems.append(f"{folder.name}: the {view} image and mask differ in size")
+        car["views"][view] = pair
+    if (folder / "model.glb").exists():
+        car["model"] = entry(folder / "model.glb")
+    if not car.get("alternative"):
+        for code in car["types"]:
+            if code in owner:
+                problems.append(f"{code} is claimed by {owner[code]} and {folder.name}; mark one as alternative")
+            owner[code] = folder.name
+    vehicles.append(car)
+
+panels = [{"id": p.stem, **json.loads(p.read_text(encoding="utf-8"))} for p in sorted((ROOT / "panels").glob("*.json"))]
+catalogue = {"version": 1, "default": "generic", "vehicles": vehicles, "panels": panels}
+for error in Draft202012Validator(json.loads((ROOT / "catalogue.schema.json").read_text(encoding="utf-8"))).iter_errors(catalogue):
+    problems.append(f"{error.json_path}: {error.message}")
+if not any(car["id"] == catalogue["default"] for car in vehicles):
+    problems.append("the default vehicle is missing")
+if problems:
+    sys.exit("\n".join(problems))
+text = json.dumps(catalogue, indent=1, ensure_ascii=False) + "\n"
+target = ROOT / "catalogue.json"
+if "--check" in sys.argv:
+    if not target.exists() or target.read_text(encoding="utf-8") != text:
+        sys.exit("catalogue.json is out of date: run python3 tools/build.py and commit it")
+else:
+    target.write_text(text, encoding="utf-8")
+print(f"catalogue.json: {len(vehicles)} vehicles, {len(panels)} panels")

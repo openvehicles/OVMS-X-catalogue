@@ -1,0 +1,39 @@
+{
+  "name": "Health",
+  "description": "Capacity and cell balance",
+  "types": [
+    "NL"
+  ],
+  "widgets": [
+    {
+      "type": "gauge",
+      "metrics": [
+        "v.b.cac"
+      ],
+      "size": "full",
+      "min": 0,
+      "max": 160
+    },
+    {
+      "type": "barchart",
+      "metrics": [
+        "v.b.c.voltage"
+      ],
+      "size": "full"
+    },
+    {
+      "type": "value",
+      "metrics": [
+        "v.b.p.temp.max"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "value",
+      "metrics": [
+        "v.b.p.temp.min"
+      ],
+      "size": "half"
+    }
+  ]
+}

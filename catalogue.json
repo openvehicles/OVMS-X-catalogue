@@ -1,0 +1,1894 @@
+{
+ "version": 1,
+ "default": "generic",
+ "vehicles": [
+  {
+   "id": "bmw-i3",
+   "name": "BMW i3",
+   "types": [
+    "BMWI3"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/bmw-i3/side-image.png",
+      "bytes": 176370,
+      "sha256": "a63dc00275e3cc70615f79176a0ec1f065def156f7bde9f3ff304f68fe85be4a",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/bmw-i3/side-mask.png",
+      "bytes": 68773,
+      "sha256": "cc574e9661add7a491c137623e01d214982f91c8405fb5f2b0e80252c87ee38b",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/bmw-i3/top-image.png",
+      "bytes": 158543,
+      "sha256": "84ac25b042f52c10c5db96dcd3e3a7d45a8a69f9fa5070d8dfd200e382d07dc0",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/bmw-i3/top-mask.png",
+      "bytes": 158758,
+      "sha256": "c1f6a36c2a7a02a4d770dd10ded05a8e29a09a423e7c05ddd7f029afa2007b9d",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/bmw-i3/map-image.png",
+      "bytes": 12006,
+      "sha256": "8c299df639ad374361b05af5801283bc5f491c2521de20fa66f199ec74d74cdb",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/bmw-i3/map-mask.png",
+      "bytes": 10581,
+      "sha256": "4f4d75ae1ebd9294d5d053ef8d2922107bdda9056467e493995fd7f9f0393fb1",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "chevrolet-bolt-ev",
+   "name": "Chevrolet Bolt EV",
+   "types": [
+    "CBOLTEV",
+    "CBOLT"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/chevrolet-bolt-ev/side-image.png",
+      "bytes": 208554,
+      "sha256": "63d0d8146757680d191c76d04c291ee2aa44cc76fbaed0c3700439a6c6745fbf",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/chevrolet-bolt-ev/side-mask.png",
+      "bytes": 91418,
+      "sha256": "2f0f355b6731fdfdd3c6341c4bd7af0b2a378d8d52d31f2826f0612d0621b016",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/chevrolet-bolt-ev/top-image.png",
+      "bytes": 128396,
+      "sha256": "e72e39134c8ebb32fa04a2d248a0c79c9c004d2832559153fe2fdd59b76ba96f",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/chevrolet-bolt-ev/top-mask.png",
+      "bytes": 105850,
+      "sha256": "d4a9a8386a10654c8c14fca8045c93a147ce3349f965c029c77a7df2cceac29b",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/chevrolet-bolt-ev/map-image.png",
+      "bytes": 9586,
+      "sha256": "7471c716cb8b9b9d70cd92a53f377abf33d6c8f023f7b1169ee50920b64701dc",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/chevrolet-bolt-ev/map-mask.png",
+      "bytes": 8900,
+      "sha256": "21679980bc9309be95d7db4681b3bcf158308a70d3f86313ce25e771bc689089",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "chevrolet-volt",
+   "name": "Chevrolet Volt",
+   "types": [
+    "VA"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/chevrolet-volt/side-image.png",
+      "bytes": 195488,
+      "sha256": "e37e000d0f8498adbcc25738014cee6f2e896b1bd298f4535206e650e4772514",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/chevrolet-volt/side-mask.png",
+      "bytes": 96870,
+      "sha256": "6d5d0c03a345d835befae2ac813edd3e2c9cc850fc9532067eaa29dbd3f2864f",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/chevrolet-volt/top-image.png",
+      "bytes": 263909,
+      "sha256": "563f4aeb27af9a6e8c3418e28f5fe5543e391602c67bf1d6fb1846e2b1d35284",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/chevrolet-volt/top-mask.png",
+      "bytes": 84419,
+      "sha256": "c3c64314468abd504f6c5fe773e95bd8959ab7f6ccc438e929c4cfadbfe297e5",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/chevrolet-volt/map-image.png",
+      "bytes": 7661,
+      "sha256": "0f276f0766bb0c4cf7226aa88102c5e469add0627f91fe97f77ff08e1af84634",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/chevrolet-volt/map-mask.png",
+      "bytes": 7393,
+      "sha256": "a8a26aa6f6cb0e18ba31af0279fa0afee10649294c3a2f4ca3a88d66660040c0",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "fiat-500e",
+   "name": "Fiat 500e",
+   "types": [
+    "FT5E"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/fiat-500e/side-image.png",
+      "bytes": 148696,
+      "sha256": "6c4e75ae2a5be259e300d147a2422ece4cb61a138d73521945ab678b4806fcb6",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/fiat-500e/side-mask.png",
+      "bytes": 87491,
+      "sha256": "4494692232c597fe91d55de877f075cd9b19ece0c05a03bd9b0e27ab6c4b759a",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/fiat-500e/top-image.png",
+      "bytes": 137203,
+      "sha256": "cd1fe3b5d278404503b19fcc6c1ef526ed25dcecd6556656fe54f2d57c2d0f3e",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/fiat-500e/top-mask.png",
+      "bytes": 107621,
+      "sha256": "4c33ddb9d816d73fa481c1d8b635ad8a72eabe85f339ffe36f52ca6d1f6d3bfb",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/fiat-500e/map-image.png",
+      "bytes": 12694,
+      "sha256": "e13def0e2a1c62e4436f3afb9a602da5327e7ad7378ab81a0e3199e1650ff7e9",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/fiat-500e/map-mask.png",
+      "bytes": 10939,
+      "sha256": "480bd3e1dca07dbec8be7b928ee874ef18fef83a8915e83858bdcde2f82fba86",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "generic",
+   "name": "Generic car",
+   "types": [],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/generic/side-image.png",
+      "bytes": 223513,
+      "sha256": "61b539ea2d37c02cd15dc8a39d1c8e542cb210b8fe0b412828976c1832993981",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/generic/side-mask.png",
+      "bytes": 112678,
+      "sha256": "c0fbb6d34107342bbf6658f701e34977e349ec56dfe8270e5213a27c4a654010",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/generic/top-image.png",
+      "bytes": 147160,
+      "sha256": "745969c02fb45d6b8507a5772c4c3b80ba459aad9b0077ea98bea8ba22b11b74",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/generic/top-mask.png",
+      "bytes": 134308,
+      "sha256": "4c9fdb34080f30d9ed2f2c6a6142021842d57feab8f4278b552d87bd9b3987e4",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/generic/map-image.png",
+      "bytes": 10899,
+      "sha256": "714e3545c32d4d7bc0e7f49812ad17a2d74cce8e2322f265b36be8da705b137a",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/generic/map-mask.png",
+      "bytes": 8586,
+      "sha256": "a06c2893d7a21c4c9c41d327e8c822b6fbf7b66500fad6015d7fb882137f01e2",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "hyundai-ioniq-electric",
+   "name": "Hyundai Ioniq Electric",
+   "types": [
+    "HIONVFL"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/hyundai-ioniq-electric/side-image.png",
+      "bytes": 182918,
+      "sha256": "0d9ffb6dab3d1d1c5e72c8d6f058f4edd9120ffb60c584a34bf7100b8e83cf26",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/hyundai-ioniq-electric/side-mask.png",
+      "bytes": 93658,
+      "sha256": "1deba5f4722ace358c22257e64d9a58d18502deb88122f9f635bce39ff7b9d49",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/hyundai-ioniq-electric/top-image.png",
+      "bytes": 131093,
+      "sha256": "c3985022ab433c6a96c4d07ef1deed0d4697b5a19f6ef40f3adf0ac336444aee",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/hyundai-ioniq-electric/top-mask.png",
+      "bytes": 61322,
+      "sha256": "2c46d11faf100ddbd24d27f8f163b4c0e46fdc3341ddcee2b79c3a270da2682d",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/hyundai-ioniq-electric/map-image.png",
+      "bytes": 9803,
+      "sha256": "a99afc9ea77232a5e725cfd88ac8dcbe24b10f0d6971e13a942f3918e4f20f42",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/hyundai-ioniq-electric/map-mask.png",
+      "bytes": 7117,
+      "sha256": "d1a486cc05af69b379faf0c402ca1706f44c91b311e21f928428bfc076661c78",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "hyundai-kona",
+   "name": "Hyundai Kona",
+   "types": [
+    "KN"
+   ],
+   "alternative": true,
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/hyundai-kona/side-image.png",
+      "bytes": 149592,
+      "sha256": "15923412cfa965bf5b1a0106b851fd4ae9264ab432ec525d39423c4780a2ffde",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/hyundai-kona/side-mask.png",
+      "bytes": 52452,
+      "sha256": "64f7647a9786fc115e9d62bb1899deddeb5675d9fbc35d4ffb38efac16d5e72f",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/hyundai-kona/top-image.png",
+      "bytes": 98178,
+      "sha256": "0258ad3d7b9ff7860a9eabbebe663d29d1c3eb01c2a7103af22662b9ba6f7f21",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/hyundai-kona/top-mask.png",
+      "bytes": 70799,
+      "sha256": "76f9faa9ea14d3621559e09e898d9281e3b91005820181bd1edc52a83ceffbda",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/hyundai-kona/map-image.png",
+      "bytes": 9396,
+      "sha256": "362edfb043f765c67f91f26eabd06989eb8dd5f5d680d641c987668b8b2f6b78",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/hyundai-kona/map-mask.png",
+      "bytes": 8160,
+      "sha256": "57139050ac7e50cae0d36954f06858513ff680cb8dbc0c2a20c7b52186484317",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "kia-niro",
+   "name": "Kia Niro",
+   "types": [
+    "KN"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/kia-niro/side-image.png",
+      "bytes": 214348,
+      "sha256": "287234be34fcf5b3ed62ae81da574cc756a8e24299eaa01255d19d8986b2b8bf",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/kia-niro/side-mask.png",
+      "bytes": 93617,
+      "sha256": "2614bdd995a3b54f0b3c1feb7a2b6d7fef8bda404c04f6c3adef86c7e363c3e0",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/kia-niro/top-image.png",
+      "bytes": 98207,
+      "sha256": "3278340b37e58faf023e858eb399367263fdd8e569ff6146a130328ccf417d53",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/kia-niro/top-mask.png",
+      "bytes": 70844,
+      "sha256": "29eb8937e9aade1929455ff094d2bbc21e0bc754252b1f43ffe7e2a07309d6ce",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/kia-niro/map-image.png",
+      "bytes": 10385,
+      "sha256": "a381884b9d7501716aed2b1b9d2e9e4d849ed3f6180edb3a95baeb335bd10b61",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/kia-niro/map-mask.png",
+      "bytes": 8656,
+      "sha256": "2bb0fc68ded3c457f63c7f9b0c91a2412f576ac2f74781d378cc5b80773b2703",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "kia-soul",
+   "name": "Kia Soul",
+   "types": [
+    "KS"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/kia-soul/side-image.png",
+      "bytes": 161614,
+      "sha256": "6618dd2b3665902ecdebd51a621f94f602bb8e694ba672f7036153d1ddde0aed",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/kia-soul/side-mask.png",
+      "bytes": 71671,
+      "sha256": "dfaa1b7e10dd3064196fd0842f5c26704a85d8003d1cbfab9ed86ae4207d7cf6",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/kia-soul/top-image.png",
+      "bytes": 89238,
+      "sha256": "4d762e3794628f8dcd5063d9df89846a8525e86fc192b05c5e8143f755dbff48",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/kia-soul/top-mask.png",
+      "bytes": 70143,
+      "sha256": "301e914ed53e38aba15918c57f92ee973bf008aeb210829be1743d6ed578c888",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/kia-soul/map-image.png",
+      "bytes": 9497,
+      "sha256": "7c3122e8c673dc7c8c4de67edcfbb847551f9f895054ab22faee7a25914bcadc",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/kia-soul/map-mask.png",
+      "bytes": 8876,
+      "sha256": "56412b0dab9f73bb56a0ebc948eb4148be7add738d94edd1b11caf66a05525ff",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "maxus-edeliver-3",
+   "name": "Maxus eDeliver 3",
+   "types": [
+    "MED3"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/maxus-edeliver-3/side-image.png",
+      "bytes": 143035,
+      "sha256": "d5e3f366967344ee58966e7be61be4bf3644ba3bf5ba513ed39f91b5de7088b4",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/maxus-edeliver-3/side-mask.png",
+      "bytes": 63020,
+      "sha256": "89abe3d5dcad556124134829b616f6acd5e6f6f6e00cc735087b50e05b70fbf7",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/maxus-edeliver-3/top-image.png",
+      "bytes": 80709,
+      "sha256": "df2893e825eefd9e1d9e474746e6fe6c807df2e3e7ec554c1798134612b364da",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/maxus-edeliver-3/top-mask.png",
+      "bytes": 58687,
+      "sha256": "b1693bb60978d9c41eac906f76a931d4c45a3f35fd9916902ca84349a8821013",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/maxus-edeliver-3/map-image.png",
+      "bytes": 8398,
+      "sha256": "1dc0f47217b19fe97fe95877ab179e58cbfc27f062c616b569c2ca3476afc699",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/maxus-edeliver-3/map-mask.png",
+      "bytes": 6794,
+      "sha256": "d2a54ed0f0ee22c9fd9d89f92828aeef3231a5dd820427761a09e36adbb93dd8",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "mg-zs-ev",
+   "name": "MG ZS EV",
+   "types": [
+    "MGS",
+    "MGA",
+    "MGB",
+    "MGD"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/mg-zs-ev/side-image.png",
+      "bytes": 227193,
+      "sha256": "a0fcb0ee111e2026704c668884eede7512e327420fb97040d02ab97da1151d35",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/mg-zs-ev/side-mask.png",
+      "bytes": 88536,
+      "sha256": "c0e73c3ddb818552c62d9a10e65d6931db1ec22dda2565690e445869a4f5ac18",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/mg-zs-ev/top-image.png",
+      "bytes": 121766,
+      "sha256": "8a4d1bfb321a801e836ff134e5ad9aa657f128ba0e2d9a7c37605f449eec2627",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/mg-zs-ev/top-mask.png",
+      "bytes": 75626,
+      "sha256": "eacdcf193e71e96600dd1bbc2af32422a78f7d8d666ca4564c03ff4b10b5aeb3",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/mg-zs-ev/map-image.png",
+      "bytes": 10872,
+      "sha256": "a08a1136bcfc8786f3346be42e65757ad38f793684137fe5ced5b79809d7afca",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/mg-zs-ev/map-mask.png",
+      "bytes": 9283,
+      "sha256": "9a65775461e16a505c1a4d2ec0aebe61970f59c6674232c6985b27314553f2b0",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "mitsubishi-i-miev",
+   "name": "Mitsubishi i-MiEV",
+   "types": [
+    "MI"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/mitsubishi-i-miev/side-image.png",
+      "bytes": 214168,
+      "sha256": "35acf6c0ed2c4b7b09b74d41a55b30ee9e1ef5aab79336c86e39e019759808b5",
+      "width": 691,
+      "height": 396
+     },
+     "mask": {
+      "path": "vehicles/mitsubishi-i-miev/side-mask.png",
+      "bytes": 116539,
+      "sha256": "28883737658323e2b48b3c31890572af8869378ebd0d6e9e9e6ec4df7642dfc9",
+      "width": 691,
+      "height": 396
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/mitsubishi-i-miev/top-image.png",
+      "bytes": 164289,
+      "sha256": "fbf9bf96a229257350fb05b61f02a65f7e5859621b7a5b4320c678f0b553e76b",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/mitsubishi-i-miev/top-mask.png",
+      "bytes": 126072,
+      "sha256": "d514a815fe7cee49d60ffe225bd9484563168cca41254b29aa6b44d107f62067",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/mitsubishi-i-miev/map-image.png",
+      "bytes": 11590,
+      "sha256": "e1908b67ba97193006061419d6210bd68aa2fb16b728e9c55e7d80a629c95df0",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/mitsubishi-i-miev/map-mask.png",
+      "bytes": 12303,
+      "sha256": "2530be2af3bf3396f3abcc92f6b9315cf88d1576a88898ea645e69e1ae2783f6",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "nissan-e-nv200",
+   "name": "Nissan e-NV200",
+   "types": [
+    "NL"
+   ],
+   "alternative": true,
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/nissan-e-nv200/side-image.png",
+      "bytes": 178388,
+      "sha256": "bfd8f555b14491a8f18b2e33bd27e5ce6d4bd2738a482292357653751d6fd3cd",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/nissan-e-nv200/side-mask.png",
+      "bytes": 91552,
+      "sha256": "4c4d9ba6b73bd745fe8ef4eceefa7c5d50071b9ac15a2c4980deade8d29423ad",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/nissan-e-nv200/top-image.png",
+      "bytes": 64985,
+      "sha256": "2f7b481bf46918f9c8a0cb9e782ba699b72d934ab47170ebc0a32a66e676e815",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/nissan-e-nv200/top-mask.png",
+      "bytes": 47508,
+      "sha256": "1ba9c3578d5d943f2c0c27d4f3cd24689fb8c0369ff5a821563257ff42db1f29",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/nissan-e-nv200/map-image.png",
+      "bytes": 8036,
+      "sha256": "07ed47faad85c9a7ea573cbc584c82b19fce30c143a5e627023bf3b2af734c3a",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/nissan-e-nv200/map-mask.png",
+      "bytes": 6752,
+      "sha256": "175b38bf3b5e99b3713934c7a068e4cbd52d6ba386252e4dde88ce6543ac7188",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "nissan-leaf",
+   "name": "Nissan Leaf",
+   "types": [
+    "NL"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/nissan-leaf/side-image.png",
+      "bytes": 181914,
+      "sha256": "916369a6ba782de5e4a8def3949c08edc112be5161f324839abc8511f9fcb20e",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/nissan-leaf/side-mask.png",
+      "bytes": 102052,
+      "sha256": "af49480cf1d5392b14044aface6f9bf7e1805976a0266ec190a027cb876d1ca0",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/nissan-leaf/top-image.png",
+      "bytes": 181242,
+      "sha256": "824d55f0c9fdabacb65cb2cf473e4d2c3eac5d3eac659acd903dd538aca68df9",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/nissan-leaf/top-mask.png",
+      "bytes": 134484,
+      "sha256": "0b30ca9a787b9b53b641b63f6854dd994073db192a986368aa8f03bb3b41dffc",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/nissan-leaf/map-image.png",
+      "bytes": 12286,
+      "sha256": "493bb4ac79b42b4845d37b87f20a56eff9e89d76646d7568b890aa39540cbe65",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/nissan-leaf/map-mask.png",
+      "bytes": 10480,
+      "sha256": "68391066505845a511ac155d113cc35ac0679d174870b0a596f568bdd6d30045",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "opel-ampera",
+   "name": "Opel Ampera",
+   "types": [
+    "OA"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/opel-ampera/side-image.png",
+      "bytes": 120336,
+      "sha256": "0340ff302e4b02b33924b740db615c3a7a553ee0ee0bb200ebd32aeba2374dab",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/opel-ampera/side-mask.png",
+      "bytes": 109308,
+      "sha256": "396005e3d8c051a627b647a4b0add5bad535a965d80e9f8b3f2e5b2b42a232ec",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/opel-ampera/top-image.png",
+      "bytes": 227454,
+      "sha256": "48bc423a8c4bc5400190baa75a31fb2c600b9667700a226ed8779f401e42ea7b",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/opel-ampera/top-mask.png",
+      "bytes": 66911,
+      "sha256": "4486509cf9483dbfbfd10b96ad536691fac02ebd2dc0808694ec239ae8cc2a47",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/opel-ampera/map-image.png",
+      "bytes": 7665,
+      "sha256": "45e939c50c06509fce2e34dcd6a1d762c9134845e8353c96ffbee7b0ce9786fa",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/opel-ampera/map-mask.png",
+      "bytes": 7384,
+      "sha256": "033dea0aa42032f1427cc0905226d153aa7cde4bd4c858540ca21ca31039178a",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "renault-kangoo",
+   "name": "Renault Kangoo",
+   "types": [
+    "RZ"
+   ],
+   "alternative": true,
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/renault-kangoo/side-image.png",
+      "bytes": 143909,
+      "sha256": "0dc29847dbe046283de2e6867bd4268e2fd44437044b2ca3622610b0825a7c0a",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/renault-kangoo/side-mask.png",
+      "bytes": 49102,
+      "sha256": "61df5d53316f12240fa8e29b1cb9102f2ad894d47152ba67f0f129a279837f87",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/renault-kangoo/top-image.png",
+      "bytes": 50062,
+      "sha256": "e076e7ec4f4c39f82265b1f3724c861adf49888c7792cd4afbc879d3094cf635",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/renault-kangoo/top-mask.png",
+      "bytes": 44598,
+      "sha256": "ca3bf254c59ea2008e6d2d12649636c161d986e38c08dd5059825ff997692ee0",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/renault-kangoo/map-image.png",
+      "bytes": 9143,
+      "sha256": "75c476292e3637bc0aa54e76b880aee2f9e8fa551a8926795c247af4069ea3eb",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/renault-kangoo/map-mask.png",
+      "bytes": 9205,
+      "sha256": "11b1a1312adc96a91478c8cb329effdf03de71561b8149b18f79fef962ccef74",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "renault-twizy",
+   "name": "Renault Twizy",
+   "types": [
+    "RT"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/renault-twizy/side-image.png",
+      "bytes": 125661,
+      "sha256": "cef762279d0cea4b79075d3034fec0f09b76a58fcfa29681257f2996acdcb2b3",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/renault-twizy/side-mask.png",
+      "bytes": 47532,
+      "sha256": "dbd7161add60b28ff18176def7a7c0df5f3965f6d07996a5679a5ab9e2de5722",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/renault-twizy/top-image.png",
+      "bytes": 134184,
+      "sha256": "2baeafa40e0c605e35c25f470a68020bf2ebe7bf8c4b4995baba957d63e02a4f",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/renault-twizy/top-mask.png",
+      "bytes": 47990,
+      "sha256": "43e4eddf3dc82e9b12a13fec6bc4e16c19c0d9f5c631ee23e48bb85b32321ed0",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/renault-twizy/map-image.png",
+      "bytes": 10905,
+      "sha256": "458a1aea1c3f5c5b5ceca0e882dbc655b6283e95108bbf70bf918b524d1df7dc",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/renault-twizy/map-mask.png",
+      "bytes": 8619,
+      "sha256": "ffebceb463945f6b3ca1e92a6da9e3a622d076f1339b99e695b4facfa6dc3a0c",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "renault-zoe",
+   "name": "Renault Zoe",
+   "types": [
+    "RZ",
+    "RZ2"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/renault-zoe/side-image.png",
+      "bytes": 130438,
+      "sha256": "98a1789f3e04619d6c38967239d3ec8c7627ba028171cf24cc3b20662ba762eb",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/renault-zoe/side-mask.png",
+      "bytes": 58616,
+      "sha256": "1d0d07e95558cb6cddf20b42f408041d34426e88209aa8e2b5e723873c5f2a8c",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/renault-zoe/top-image.png",
+      "bytes": 92371,
+      "sha256": "c6a6f89eca9e8e6708b7cca8a1d166d84b930055b92aff1ed35273cf6648f6ad",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/renault-zoe/top-mask.png",
+      "bytes": 78809,
+      "sha256": "462d6e11643c57aea41bcdbb26e4e2a172f85790a0128d9436c9f489dbe1ee15",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/renault-zoe/map-image.png",
+      "bytes": 10784,
+      "sha256": "fc2b5e0369c1de06261b6e989eeb6ca17fa0304881e5db7b127d6279929755f4",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/renault-zoe/map-mask.png",
+      "bytes": 9128,
+      "sha256": "cfda5872812919b65f50a67e91d590319f49a2b404ee050e5e8eb80b8be84a9e",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "smart-ed",
+   "name": "Smart ED",
+   "types": [
+    "SE"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/smart-ed/side-image.png",
+      "bytes": 131079,
+      "sha256": "2ac6d5eaf3620a207d659fa50d509011b9db6bb62c9fdcd36df4fa72d7f61a28",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/smart-ed/side-mask.png",
+      "bytes": 68481,
+      "sha256": "3e844b59505a66a0d08f6c28c7d96d09e9b431c5c111ec867a536bc9ffb38b16",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/smart-ed/top-image.png",
+      "bytes": 109668,
+      "sha256": "f07bdf340c713868b075e7cecae6a1d7c1648f1d1ca04fa2e53695498bbd9dfb",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/smart-ed/top-mask.png",
+      "bytes": 84262,
+      "sha256": "1a92217576c61500622c22d2ba207e28777a34b69b68b98f34246c0da2209f62",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/smart-ed/map-image.png",
+      "bytes": 11466,
+      "sha256": "f739a47a2a45626b0eac134cce2b01ff8bf5d4c20f2bd4c6125466246298c30e",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/smart-ed/map-mask.png",
+      "bytes": 10154,
+      "sha256": "514a5e2681fed7c3c81a81c9840719890d210dee8e1265076f75ad4d16ce5b90",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "tesla-model-3",
+   "name": "Tesla Model 3",
+   "types": [
+    "T3"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/tesla-model-3/side-image.png",
+      "bytes": 193337,
+      "sha256": "79ce1e185de8fbaa1551dc48de72737d0bd9594a4d5ce53c2688917c3413664c",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-3/side-mask.png",
+      "bytes": 107554,
+      "sha256": "132f4d3d0c32a2ccbcf8902d3ae91de995188ed0ff14700c715188f44d5afb37",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/tesla-model-3/top-image.png",
+      "bytes": 142703,
+      "sha256": "d8695723466562d560805fade27410a72f5b9295d84c437f9c5246ee6f5ba651",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-3/top-mask.png",
+      "bytes": 85023,
+      "sha256": "76f2b748342e08644e1daa2eec6db1f21a5ea6647576f7450bfecae6f49be16b",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/tesla-model-3/map-image.png",
+      "bytes": 11252,
+      "sha256": "dedf0e622d735cc50b51837b46d516a2e5ac822fd4f88b2bb419a08e1d1946a4",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-3/map-mask.png",
+      "bytes": 9045,
+      "sha256": "116170724c2778e674388afbbe0c30864b092952403af3e3141642be28793bc9",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "tesla-model-s",
+   "name": "Tesla Model S",
+   "types": [
+    "TS"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/tesla-model-s/side-image.png",
+      "bytes": 173778,
+      "sha256": "0078116b19347d018caf10f40eab9c59660e57800f749fdc844a538301ac84ae",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-s/side-mask.png",
+      "bytes": 102386,
+      "sha256": "34311d6c3fb7ee2da4f7ab9eabb7ec3d2cf85b7ba47ad39f4527ddb82c1372c7",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/tesla-model-s/top-image.png",
+      "bytes": 134034,
+      "sha256": "7f294ddb0d1de476de7a9668f12dbce93aa5f00215c71ed14451651812bf43e8",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-s/top-mask.png",
+      "bytes": 80175,
+      "sha256": "eeac4a00cc5770e58e8afb59317bbd9ba688dccc47b0d2fb664f58f3d5f2e8a8",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/tesla-model-s/map-image.png",
+      "bytes": 10857,
+      "sha256": "0ead8778ec734a104efbb0a0452073c0b1fda983fe4d3cd00c029b4d0310e417",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-s/map-mask.png",
+      "bytes": 7941,
+      "sha256": "b047cb8885d6758fd52862087c8262c0d86081c1c5adf6cd61714ef1dd9c59dd",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "tesla-model-x",
+   "name": "Tesla Model X",
+   "types": [
+    "TX"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/tesla-model-x/side-image.png",
+      "bytes": 162679,
+      "sha256": "194d15d7cae188239342309552af0d5aa346c654623d4ea9bb586205c0af8b68",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-x/side-mask.png",
+      "bytes": 87766,
+      "sha256": "0752ca9df9fc37216b81f7693a7c58fc915ed163515f803c16ab9553d1b0004d",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/tesla-model-x/top-image.png",
+      "bytes": 144717,
+      "sha256": "03fcab251065a400cd87eddfee8248b4c163706c2acbd798f007c4d5bb2784ea",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-x/top-mask.png",
+      "bytes": 96775,
+      "sha256": "8708fe4deacc8cbf71e7a115b08fb1fcc329ee0591c31a03bca33b67c850b097",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/tesla-model-x/map-image.png",
+      "bytes": 9177,
+      "sha256": "6cc3d97d3297c102c325a256b3b60ca696d4fdd586422ae4bc5fb7f256347497",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-x/map-mask.png",
+      "bytes": 7572,
+      "sha256": "ead7df68eb01578d84db798b6762429a3b8e73b59bc178c5da9506a3b943f131",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "tesla-model-y",
+   "name": "Tesla Model Y",
+   "types": [
+    "TY"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/tesla-model-y/side-image.png",
+      "bytes": 142051,
+      "sha256": "4d3f2bb6ed59b675726f94005eeb5d27c23416617f01291a72b03d315bc9f97f",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-y/side-mask.png",
+      "bytes": 81436,
+      "sha256": "a8d76e8208ee4a76126bf44969bfeb927a38d09e03f0a91d9366e4c8594b8532",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/tesla-model-y/top-image.png",
+      "bytes": 118415,
+      "sha256": "9aa67417a03bf1774d86bffe7d2a0dbb34814d64aac443b44a7db1df82d2ca18",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-y/top-mask.png",
+      "bytes": 85481,
+      "sha256": "0a7095ed247b6fbfd662c29329fd37a9cf89a9b20ffccaf8f65ae2c797d6ed12",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/tesla-model-y/map-image.png",
+      "bytes": 10363,
+      "sha256": "a24e18abffb994a4869fa221c3eebb93fe56d3e91bb76e448ff1a1f6720977c2",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-y/map-mask.png",
+      "bytes": 10049,
+      "sha256": "c2cbdf832f2d1ad27c3ad161068950073a5fa01fcc6eea31b1f31aa3f4cd9abf",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "tesla-roadster",
+   "name": "Tesla Roadster (2008-2012)",
+   "types": [
+    "TR",
+    "TR1N",
+    "TR2N",
+    "TR2S",
+    "TRDM",
+    "DEMO"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/tesla-roadster/side-image.png",
+      "bytes": 199826,
+      "sha256": "a06bfe45259ce8d334c42ffd544b0713c43c9a07857edf320be53d210f4fe499",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/tesla-roadster/side-mask.png",
+      "bytes": 90476,
+      "sha256": "e45755478d64d476a11b8108ac99f0cfff6da91e10a583fcf279e875df64f4b8",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/tesla-roadster/top-image.png",
+      "bytes": 136612,
+      "sha256": "2a4983deece590acbe2ec5161a265b92d6cfac437efb2638d71c9570c39d897d",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/tesla-roadster/top-mask.png",
+      "bytes": 85610,
+      "sha256": "6b8e47e61e02959c29fd5d3e5ee82027afb045b4285fd63a4948b1155301efcc",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/tesla-roadster/map-image.png",
+      "bytes": 11514,
+      "sha256": "fb0ed373c5c04c8e687474d46d3f736cce4baa9e14866b876745cca7765c90b6",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/tesla-roadster/map-mask.png",
+      "bytes": 10541,
+      "sha256": "f2bbe0d89e48299a301651c9058925859b7d15bd129d1710da1c7b0374f0d8d2",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "think-city",
+   "name": "Think City",
+   "types": [
+    "TGTC"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/think-city/side-image.png",
+      "bytes": 79547,
+      "sha256": "3a364ce4969e34525e40d56d38bd359a83763f9b0b73a252e694e168451a49d9",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/think-city/side-mask.png",
+      "bytes": 70933,
+      "sha256": "693206486b92e7cba12c16d1a09ca2e406b8d725e7479d079e5b3ba35aff6b05",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/think-city/top-image.png",
+      "bytes": 84691,
+      "sha256": "e15ca69aace229369252b48d08f979a0bb64b69964b4973a8afa5ad7d53be221",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/think-city/top-mask.png",
+      "bytes": 80364,
+      "sha256": "6f69499042098a95c0a6cf0152529389bd7cd4eeaed1e94f71524759837e4f70",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/think-city/map-image.png",
+      "bytes": 9200,
+      "sha256": "2ba23ba6160fa61fcfbc4d2339f705b091a69d24cb5809fcbe8dde7b9b91f287",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/think-city/map-mask.png",
+      "bytes": 9024,
+      "sha256": "12922f576ff666185392eb44e4fa837caa41097e099f3fb1a036e61948f23a54",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "volkswagen-e-up",
+   "name": "Volkswagen e-up!",
+   "types": [
+    "VWUP"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/volkswagen-e-up/side-image.png",
+      "bytes": 146838,
+      "sha256": "c7bcd417e2ffc4e198175391016c7fe4be12fdcbcb1e1f0f0b3962ef18b8c55e",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/volkswagen-e-up/side-mask.png",
+      "bytes": 83089,
+      "sha256": "3bde557c787f2f192cfc3c3f6cd92e2a57069233d89de12bf330c56a6040a2b2",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/volkswagen-e-up/top-image.png",
+      "bytes": 118415,
+      "sha256": "9aa67417a03bf1774d86bffe7d2a0dbb34814d64aac443b44a7db1df82d2ca18",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/volkswagen-e-up/top-mask.png",
+      "bytes": 85481,
+      "sha256": "0a7095ed247b6fbfd662c29329fd37a9cf89a9b20ffccaf8f65ae2c797d6ed12",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/volkswagen-e-up/map-image.png",
+      "bytes": 10873,
+      "sha256": "4d6973d270a96bbebc8af3003ca8daf8cdaf4aef27060db1bdbc40ff1d8fc48e",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/volkswagen-e-up/map-mask.png",
+      "bytes": 9513,
+      "sha256": "e8b21ac648a19656658b7040f66033256862c943602ac8c27c02d6f534e82bd2",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  }
+ ],
+ "panels": [
+  {
+   "id": "battery",
+   "name": "Battery",
+   "description": "Charge, cells and voltage",
+   "widgets": [
+    {
+     "type": "battery",
+     "metrics": [
+      "v.b.soc"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.b.12v.voltage"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "barchart",
+     "metrics": [
+      "v.b.c.voltage"
+     ],
+     "size": "full"
+    },
+    {
+     "type": "history",
+     "metrics": [
+      "v.b.voltage"
+     ],
+     "size": "full",
+     "span": "1h"
+    },
+    {
+     "type": "bar",
+     "metrics": [
+      "v.b.p.temp.max"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 60,
+     "warn": 48
+    },
+    {
+     "type": "bar",
+     "metrics": [
+      "v.b.p.temp.min"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 60
+    }
+   ]
+  },
+  {
+   "id": "charge",
+   "name": "Charge",
+   "description": "Power, energy added and controls",
+   "widgets": [
+    {
+     "type": "gauge",
+     "metrics": [
+      "v.c.power"
+     ],
+     "size": "full",
+     "min": 0,
+     "max": 22
+    },
+    {
+     "type": "battery",
+     "metrics": [
+      "v.b.soc"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.c.kwh"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "history",
+     "metrics": [
+      "v.b.soc"
+     ],
+     "size": "full",
+     "span": "24h"
+    },
+    {
+     "type": "button",
+     "label": "Charge now",
+     "command": "charge start",
+     "size": "half"
+    },
+    {
+     "type": "button",
+     "label": "Stop charging",
+     "command": "charge stop",
+     "size": "half"
+    }
+   ]
+  },
+  {
+   "id": "comfort",
+   "name": "Comfort",
+   "description": "Cabin, doors, climate and tyres",
+   "widgets": [
+    {
+     "type": "gauge",
+     "metrics": [
+      "v.e.cabintemp"
+     ],
+     "size": "full",
+     "min": 0,
+     "max": 50
+    },
+    {
+     "type": "status",
+     "metrics": [
+      "v.e.locked"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "status",
+     "metrics": [
+      "v.e.hvac"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "tyres",
+     "size": "full"
+    },
+    {
+     "type": "button",
+     "label": "Climate on",
+     "command": "climatecontrol on",
+     "size": "half"
+    },
+    {
+     "type": "button",
+     "label": "Wake",
+     "command": "wakeup",
+     "size": "half"
+    }
+   ]
+  },
+  {
+   "id": "drive",
+   "name": "Drive",
+   "description": "Speed, power and temperatures",
+   "widgets": [
+    {
+     "type": "speedometer",
+     "metrics": [
+      "v.p.speed"
+     ],
+     "size": "full",
+     "min": 0,
+     "max": 160,
+     "warn": 130
+    },
+    {
+     "type": "gauge",
+     "metrics": [
+      "v.b.power"
+     ],
+     "size": "half",
+     "min": -60,
+     "max": 240,
+     "warn": 200
+    },
+    {
+     "type": "bar",
+     "metrics": [
+      "v.b.consumption"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 340
+    },
+    {
+     "type": "bar",
+     "metrics": [
+      "v.b.temp"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 60,
+     "warn": 48
+    },
+    {
+     "type": "bar",
+     "metrics": [
+      "v.m.temp"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 120,
+     "warn": 100
+    },
+    {
+     "type": "history",
+     "metrics": [
+      "v.b.power"
+     ],
+     "size": "full",
+     "span": "10m"
+    }
+   ]
+  },
+  {
+   "id": "i3-climate",
+   "name": "Climate",
+   "description": "Cabin, pack temperature and use",
+   "types": [
+    "BMWI3"
+   ],
+   "widgets": [
+    {
+     "type": "gauge",
+     "metrics": [
+      "v.e.cabintemp"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 50
+    },
+    {
+     "type": "gauge",
+     "metrics": [
+      "v.b.temp"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 60,
+     "warn": 48
+    },
+    {
+     "type": "history",
+     "metrics": [
+      "v.b.consumption"
+     ],
+     "size": "full",
+     "span": "1h"
+    },
+    {
+     "type": "status",
+     "metrics": [
+      "v.e.hvac"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "button",
+     "label": "Climate on",
+     "command": "climatecontrol on",
+     "size": "half"
+    }
+   ]
+  },
+  {
+   "id": "leaf-health",
+   "name": "Health",
+   "description": "Capacity and cell balance",
+   "types": [
+    "NL"
+   ],
+   "widgets": [
+    {
+     "type": "gauge",
+     "metrics": [
+      "v.b.cac"
+     ],
+     "size": "full",
+     "min": 0,
+     "max": 160
+    },
+    {
+     "type": "barchart",
+     "metrics": [
+      "v.b.c.voltage"
+     ],
+     "size": "full"
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.b.p.temp.max"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.b.p.temp.min"
+     ],
+     "size": "half"
+    }
+   ]
+  },
+  {
+   "id": "roadster-heat",
+   "name": "Heat",
+   "description": "Motor, electronics and pack temperatures",
+   "types": [
+    "TR"
+   ],
+   "widgets": [
+    {
+     "type": "gauge",
+     "metrics": [
+      "v.m.temp"
+     ],
+     "size": "full",
+     "min": 0,
+     "max": 120,
+     "warn": 100
+    },
+    {
+     "type": "gauge",
+     "metrics": [
+      "v.i.temp"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 90,
+     "warn": 75
+    },
+    {
+     "type": "gauge",
+     "metrics": [
+      "v.b.temp"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 60,
+     "warn": 48
+    },
+    {
+     "type": "barchart",
+     "metrics": [
+      "v.b.c.temp"
+     ],
+     "size": "full"
+    },
+    {
+     "type": "history",
+     "metrics": [
+      "v.m.temp"
+     ],
+     "size": "full",
+     "span": "10m"
+    }
+   ]
+  },
+  {
+   "id": "trips",
+   "name": "Trips",
+   "description": "Map, distance per day and range",
+   "widgets": [
+    {
+     "type": "map",
+     "size": "full"
+    },
+    {
+     "type": "barchart",
+     "metrics": [
+      "v.p.odometer"
+     ],
+     "size": "full",
+     "span": "14d"
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.b.range.est"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.b.consumption"
+     ],
+     "size": "half"
+    }
+   ]
+  }
+ ]
+}

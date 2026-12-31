@@ -1,0 +1,11 @@
+{
+  "name": "Tesla Roadster (2008-2012)",
+  "types": [
+    "TR",
+    "TR1N",
+    "TR2N",
+    "TR2S",
+    "TRDM",
+    "DEMO"
+  ]
+}

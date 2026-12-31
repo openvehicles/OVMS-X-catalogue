@@ -1,0 +1,54 @@
+{
+  "name": "Battery",
+  "description": "Charge, cells and voltage",
+  "widgets": [
+    {
+      "type": "battery",
+      "metrics": [
+        "v.b.soc"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "value",
+      "metrics": [
+        "v.b.12v.voltage"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "barchart",
+      "metrics": [
+        "v.b.c.voltage"
+      ],
+      "size": "full"
+    },
+    {
+      "type": "history",
+      "metrics": [
+        "v.b.voltage"
+      ],
+      "size": "full",
+      "span": "1h"
+    },
+    {
+      "type": "bar",
+      "metrics": [
+        "v.b.p.temp.max"
+      ],
+      "size": "half",
+      "min": 0,
+      "max": 60,
+      "warn": 48
+    },
+    {
+      "type": "bar",
+      "metrics": [
+        "v.b.p.temp.min"
+      ],
+      "size": "half",
+      "min": 0,
+      "max": 60
+    }
+  ]
+}

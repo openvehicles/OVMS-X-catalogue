@@ -1,0 +1,63 @@
+{
+  "name": "Drive",
+  "description": "Speed, power and temperatures",
+  "widgets": [
+    {
+      "type": "speedometer",
+      "metrics": [
+        "v.p.speed"
+      ],
+      "size": "full",
+      "min": 0,
+      "max": 160,
+      "warn": 130
+    },
+    {
+      "type": "gauge",
+      "metrics": [
+        "v.b.power"
+      ],
+      "size": "half",
+      "min": -60,
+      "max": 240,
+      "warn": 200
+    },
+    {
+      "type": "bar",
+      "metrics": [
+        "v.b.consumption"
+      ],
+      "size": "half",
+      "min": 0,
+      "max": 340
+    },
+    {
+      "type": "bar",
+      "metrics": [
+        "v.b.temp"
+      ],
+      "size": "half",
+      "min": 0,
+      "max": 60,
+      "warn": 48
+    },
+    {
+      "type": "bar",
+      "metrics": [
+        "v.m.temp"
+      ],
+      "size": "half",
+      "min": 0,
+      "max": 120,
+      "warn": 100
+    },
+    {
+      "type": "history",
+      "metrics": [
+        "v.b.power"
+      ],
+      "size": "full",
+      "span": "10m"
+    }
+  ]
+}
