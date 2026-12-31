@@ -28,9 +28,23 @@ Each car has three views, and may have a fourth, each with a picture and a mask 
 | `map` | 100 x 100 | Map marker |
 | `hero` | 1100 wide, WebP | Optional. The main screen shows it instead of `side` |
 
-The mask holds only the painted panels, in grey, and is transparent elsewhere. The app tints the mask with the owner's colour and draws it over the picture.
+The mask holds only the painted panels, in grey, and is transparent elsewhere. In a `hero` mask, green is the light on the paint and red is the reflection.
 
-The `hero` mask carries more: green is the light on the paint, red is the reflection. With a paint `p` (each channel 0 to 1), `lum = 0.3r + 0.59g + 0.11b` and `lift = 0.1 + 0.25 (1 - lum)`, a channel is `(1.4p + 0.143 lift) green + (1 + lift)(0.55 + 0.45 lum) red`. This keeps reflections white on any colour.
+`tools/shade.py` makes two more files from each mask: `shade`, where the paint is darker, and `light`, where it is brighter. An app draws four layers and needs only the transparency of the last three:
+
+1. the picture;
+2. the mask, filled with the owner's colour;
+3. `shade`, filled with a shadow colour;
+4. `light`, filled with a highlight colour.
+
+So the flat parts have exactly the chosen colour. The other two colours are worked out from it in OKLCH, in the way real paint behaves. If a screen cannot show one, its chroma is lowered.
+
+| Colour | Lightness | Chroma | Hue |
+|:--|:--|:--|:--|
+| Shadow | 0.42 L | 0.72 C | As the paint. Yellow and orange turn up to 28 degrees towards red, because they would look olive or brown otherwise |
+| Highlight | L + 0.7 (1 - L) | 0.45 C, up to 0.7 C for yellow and orange | As the paint |
+
+The code is in `index.html`.
 
 `types` are the codes a car reports in the metric `v.type`. The app looks for an exact match, then for the longest code that the reported type starts with, and otherwise shows the `generic` car. A car marked `alternative` shares its code with another one. The owner can choose it, but the app never picks it by itself.
 

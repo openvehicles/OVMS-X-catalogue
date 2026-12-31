@@ -33,7 +33,7 @@ vehicles, owner = [], {}
 for folder in sorted(p for p in (ROOT / "vehicles").iterdir() if p.is_dir()):
     car = {"id": folder.name, **json.loads((folder / "vehicle.json").read_text(encoding="utf-8")), "views": {}}
     for view in ("side", "top", "map", "hero"):
-        files = {part: folder / f"{view}-{part}.{'webp' if view == 'hero' else 'png'}" for part in ("image", "mask")}
+        files = {part: folder / f"{view}-{part}.{'webp' if view == 'hero' else 'png'}" for part in ("image", "mask", "shade", "light")}
         if view == "hero" and not any(f.exists() for f in files.values()):
             continue
         missing = [f.name for f in files.values() if not f.exists()]
@@ -43,8 +43,8 @@ for folder in sorted(p for p in (ROOT / "vehicles").iterdir() if p.is_dir()):
         pair = {part: entry(f) for part, f in files.items()}
         if pair["image"]["sha256"] == pair["mask"]["sha256"]:
             problems.append(f"{folder.name}: the {view} mask is a copy of the image, so paint would cover everything")
-        if (pair["image"]["width"], pair["image"]["height"]) != (pair["mask"]["width"], pair["mask"]["height"]):
-            problems.append(f"{folder.name}: the {view} image and mask differ in size")
+        if len({(part["width"], part["height"]) for part in pair.values()}) > 1:
+            problems.append(f"{folder.name}: the {view} files differ in size")
         car["views"][view] = pair
     if (folder / "model.glb").exists():
         car["model"] = entry(folder / "model.glb")

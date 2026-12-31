@@ -151,7 +151,9 @@
       "type": "object",
       "required": [
         "image",
-        "mask"
+        "mask",
+        "shade",
+        "light"
       ],
       "additionalProperties": false,
       "properties": {
@@ -160,6 +162,14 @@
         },
         "mask": {
           "$ref": "#/$defs/file"
+        },
+        "shade": {
+          "$ref": "#/$defs/file",
+          "description": "Where the paint is darker. Only its transparency counts."
+        },
+        "light": {
+          "$ref": "#/$defs/file",
+          "description": "Where the paint is brighter. Only its transparency counts."
         }
       }
     },

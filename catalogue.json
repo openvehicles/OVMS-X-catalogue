@@ -30,8 +30,8 @@
     "side": {
      "image": {
       "path": "vehicles/bmw-i3/side-image.png",
-      "bytes": 176370,
-      "sha256": "a63dc00275e3cc70615f79176a0ec1f065def156f7bde9f3ff304f68fe85be4a",
+      "bytes": 169150,
+      "sha256": "fcb4139c42a5bcc8ee224d5c5e0a4b6d8719abb9f9c8000df6c5834ad43b589e",
       "width": 600,
       "height": 300
      },
@@ -39,6 +39,20 @@
       "path": "vehicles/bmw-i3/side-mask.png",
       "bytes": 68773,
       "sha256": "cc574e9661add7a491c137623e01d214982f91c8405fb5f2b0e80252c87ee38b",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/bmw-i3/side-shade.png",
+      "bytes": 28067,
+      "sha256": "853f9bf4396879132c1bdcea3fbff2c2de5c3cf4af86cd408bfafb0c8606c427",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/bmw-i3/side-light.png",
+      "bytes": 24434,
+      "sha256": "b570744755ec71affa0fa6e02d096cae8c9a0000209b76a29d5f7ee9164a35f5",
       "width": 600,
       "height": 300
      }
@@ -57,6 +71,20 @@
       "sha256": "c1f6a36c2a7a02a4d770dd10ded05a8e29a09a423e7c05ddd7f029afa2007b9d",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/bmw-i3/top-shade.png",
+      "bytes": 55353,
+      "sha256": "f397e53108e97e65ff99c925edbb71e09f969db9824ff912c05c475fd16baf83",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/bmw-i3/top-light.png",
+      "bytes": 50083,
+      "sha256": "e6dba6c8374d2b540aa78b06251d655afd00827cc8cd64f707a92100fb5c8b1a",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
@@ -73,6 +101,20 @@
       "sha256": "4f4d75ae1ebd9294d5d053ef8d2922107bdda9056467e493995fd7f9f0393fb1",
       "width": 100,
       "height": 100
+     },
+     "shade": {
+      "path": "vehicles/bmw-i3/map-shade.png",
+      "bytes": 2919,
+      "sha256": "776963fa78da69f4952f4144e88268b3e1c53ac7f797edba87794339bf8c7e08",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/bmw-i3/map-light.png",
+      "bytes": 3091,
+      "sha256": "92fd9e14bc910bc47ee7ca683851a8837c887585e66462225ad91a1b72125c7a",
+      "width": 100,
+      "height": 100
      }
     },
     "hero": {
@@ -85,8 +127,22 @@
      },
      "mask": {
       "path": "vehicles/bmw-i3/hero-mask.webp",
-      "bytes": 213604,
-      "sha256": "470871906454b044f701b3a68d2f4da16a053140fe9c809e5d5a56efa109cf55",
+      "bytes": 158310,
+      "sha256": "00657df0817cccdc535f5012a7252fdbb10814d62a087283949fd6ee5434bdc7",
+      "width": 1095,
+      "height": 623
+     },
+     "shade": {
+      "path": "vehicles/bmw-i3/hero-shade.webp",
+      "bytes": 50268,
+      "sha256": "b7c19db712f41e219d60edb454a4a3c0ad416bd71d3093070d6e05d0c069df44",
+      "width": 1095,
+      "height": 623
+     },
+     "light": {
+      "path": "vehicles/bmw-i3/hero-light.webp",
+      "bytes": 69686,
+      "sha256": "42bb1a2d4ef265429595004b8d04275782844a87611b7c212b57fbdcf8fd6028",
       "width": 1095,
       "height": 623
      }
@@ -110,8 +166,8 @@
     "side": {
      "image": {
       "path": "vehicles/chevrolet-bolt-ev/side-image.png",
-      "bytes": 208554,
-      "sha256": "63d0d8146757680d191c76d04c291ee2aa44cc76fbaed0c3700439a6c6745fbf",
+      "bytes": 204711,
+      "sha256": "e7bd1ab67fea898a5a262817fec6a3d61223b3355d829c88e3919b97e82f245a",
       "width": 600,
       "height": 300
      },
@@ -121,13 +177,27 @@
       "sha256": "2f0f355b6731fdfdd3c6341c4bd7af0b2a378d8d52d31f2826f0612d0621b016",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/chevrolet-bolt-ev/side-shade.png",
+      "bytes": 36072,
+      "sha256": "a92c6c9e3d241a7656443f3ada6dfb9575da268a8d48f13c7302fa9c473eca8c",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/chevrolet-bolt-ev/side-light.png",
+      "bytes": 30523,
+      "sha256": "3187bdddee1c2ba2332e1b5452d4334ff67fbc6cfdfde74fb6dceee4eeb4e2cf",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
      "image": {
       "path": "vehicles/chevrolet-bolt-ev/top-image.png",
-      "bytes": 128396,
-      "sha256": "e72e39134c8ebb32fa04a2d248a0c79c9c004d2832559153fe2fdd59b76ba96f",
+      "bytes": 130503,
+      "sha256": "d80756111694faa8268ce3f340bde85e7f26c22a8c9f9b6ca01eaf8185d6d614",
       "width": 300,
       "height": 600
      },
@@ -137,13 +207,27 @@
       "sha256": "d4a9a8386a10654c8c14fca8045c93a147ce3349f965c029c77a7df2cceac29b",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/chevrolet-bolt-ev/top-shade.png",
+      "bytes": 39016,
+      "sha256": "25fee6da244d0f6fa6ad99f207b61b328b5e1eb71bf95587e06040a678e860e3",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/chevrolet-bolt-ev/top-light.png",
+      "bytes": 42701,
+      "sha256": "c66cb4a7ae84446eb4b333bf2ca320098a932b458bfd5388399611299a4cc5f7",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/chevrolet-bolt-ev/map-image.png",
-      "bytes": 9586,
-      "sha256": "7471c716cb8b9b9d70cd92a53f377abf33d6c8f023f7b1169ee50920b64701dc",
+      "bytes": 6888,
+      "sha256": "5001b0eb13be05306f6f1b8014cf87ae3d1959b5a298202b20e5b601756fb56a",
       "width": 100,
       "height": 100
      },
@@ -151,6 +235,20 @@
       "path": "vehicles/chevrolet-bolt-ev/map-mask.png",
       "bytes": 8900,
       "sha256": "21679980bc9309be95d7db4681b3bcf158308a70d3f86313ce25e771bc689089",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/chevrolet-bolt-ev/map-shade.png",
+      "bytes": 2326,
+      "sha256": "c8e3e4ebc7e5f6c07071781dccda232e27faca7eae3db458f603ba1787f878c3",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/chevrolet-bolt-ev/map-light.png",
+      "bytes": 2400,
+      "sha256": "3d9548138cdb1d082622b2d5a16ef47701e9b37d546b6cc49556e23aa60ca6a9",
       "width": 100,
       "height": 100
      }
@@ -200,6 +298,20 @@
       "sha256": "6d5d0c03a345d835befae2ac813edd3e2c9cc850fc9532067eaa29dbd3f2864f",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/chevrolet-volt/side-shade.png",
+      "bytes": 37695,
+      "sha256": "574c321531a74bade730f03addb554a73491a01175b90ace7e517373d69075fa",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/chevrolet-volt/side-light.png",
+      "bytes": 29720,
+      "sha256": "db8ec41588972792daad58dc3b87d79a7631976529fddde64bdd91955aa3ae75",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
@@ -216,13 +328,27 @@
       "sha256": "c3c64314468abd504f6c5fe773e95bd8959ab7f6ccc438e929c4cfadbfe297e5",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/chevrolet-volt/top-shade.png",
+      "bytes": 27065,
+      "sha256": "b075bb560742ac2517430d969c1adbdbf8df675d810fb8cb0e30597b5db46116",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/chevrolet-volt/top-light.png",
+      "bytes": 20307,
+      "sha256": "a0d228f1af65d5bb373ab47d8fb188094cf490e9a0c76fa06f5583a607849cff",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/chevrolet-volt/map-image.png",
-      "bytes": 7661,
-      "sha256": "0f276f0766bb0c4cf7226aa88102c5e469add0627f91fe97f77ff08e1af84634",
+      "bytes": 5019,
+      "sha256": "f9e4126792c5d5fb93bfae92ff9f4d4b97e34f32b7bb15b18711542990c33c3b",
       "width": 100,
       "height": 100
      },
@@ -230,6 +356,20 @@
       "path": "vehicles/chevrolet-volt/map-mask.png",
       "bytes": 7393,
       "sha256": "a8a26aa6f6cb0e18ba31af0279fa0afee10649294c3a2f4ca3a88d66660040c0",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/chevrolet-volt/map-shade.png",
+      "bytes": 1986,
+      "sha256": "335c91818a79e1081f9555c7c3ed7083ada1d441e0bf6b2dbca32d15c947d869",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/chevrolet-volt/map-light.png",
+      "bytes": 2040,
+      "sha256": "d2e2da037c37f224288c85d1e1fd6d9b0dbb1fb56c71572bf3a53e2efca55573",
       "width": 100,
       "height": 100
      }
@@ -263,13 +403,27 @@
       "sha256": "4494692232c597fe91d55de877f075cd9b19ece0c05a03bd9b0e27ab6c4b759a",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/fiat-500e/side-shade.png",
+      "bytes": 36952,
+      "sha256": "c3c7667dfdd6a4641cc596850a0fa64806bfefe2f8cdfae58a34f7099b9c0339",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/fiat-500e/side-light.png",
+      "bytes": 33574,
+      "sha256": "fe1adae12cbfd61e3ca484fedf365abe67e71a7e98917d353854786f64618622",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
      "image": {
       "path": "vehicles/fiat-500e/top-image.png",
-      "bytes": 137203,
-      "sha256": "cd1fe3b5d278404503b19fcc6c1ef526ed25dcecd6556656fe54f2d57c2d0f3e",
+      "bytes": 129302,
+      "sha256": "2d43ce0741a471b140bd3646ba5e4346876e4e14ec1507dca2d54894b1126827",
       "width": 300,
       "height": 600
      },
@@ -279,13 +433,27 @@
       "sha256": "4c33ddb9d816d73fa481c1d8b635ad8a72eabe85f339ffe36f52ca6d1f6d3bfb",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/fiat-500e/top-shade.png",
+      "bytes": 43786,
+      "sha256": "6d36eaf25f43d4db2cd84724138f294b2d5c666535381993bc625ab23b5ffd25",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/fiat-500e/top-light.png",
+      "bytes": 43386,
+      "sha256": "7b73437592db5ab2f04aa4e6787d41ba774b535b9d33a62fe7b11dd7d36beb77",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/fiat-500e/map-image.png",
-      "bytes": 12694,
-      "sha256": "e13def0e2a1c62e4436f3afb9a602da5327e7ad7378ab81a0e3199e1650ff7e9",
+      "bytes": 9748,
+      "sha256": "1a0d5ca7c05b27e8eb80e6a61fa3bdea8c69b4e22ade77cac0df6c053a73e452",
       "width": 100,
       "height": 100
      },
@@ -293,6 +461,20 @@
       "path": "vehicles/fiat-500e/map-mask.png",
       "bytes": 10939,
       "sha256": "480bd3e1dca07dbec8be7b928ee874ef18fef83a8915e83858bdcde2f82fba86",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/fiat-500e/map-shade.png",
+      "bytes": 2618,
+      "sha256": "62ee7bc21f03f8a86943e7f0627a2658067976597482f4558e66d640d142733c",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/fiat-500e/map-light.png",
+      "bytes": 2803,
+      "sha256": "14c038e39b94eb8607fe05e5c0d6af1359704f6b14bf901ff23348e06d07c8ea",
       "width": 100,
       "height": 100
      }
@@ -307,8 +489,8 @@
     "side": {
      "image": {
       "path": "vehicles/generic/side-image.png",
-      "bytes": 223513,
-      "sha256": "61b539ea2d37c02cd15dc8a39d1c8e542cb210b8fe0b412828976c1832993981",
+      "bytes": 215865,
+      "sha256": "8ba6144eb5ad5fc88324a437144441073ee62841db7fa609804ae94bb4c79aba",
       "width": 600,
       "height": 300
      },
@@ -318,13 +500,27 @@
       "sha256": "c0fbb6d34107342bbf6658f701e34977e349ec56dfe8270e5213a27c4a654010",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/generic/side-shade.png",
+      "bytes": 42020,
+      "sha256": "62dd562c54f087918fa2f73c296d291699547df1c967faa8c154b0522926c013",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/generic/side-light.png",
+      "bytes": 36773,
+      "sha256": "5f43906676a41a516b5dae50ada816be720ea045b1733d8dc65a26cd7c47cda6",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
      "image": {
       "path": "vehicles/generic/top-image.png",
-      "bytes": 147160,
-      "sha256": "745969c02fb45d6b8507a5772c4c3b80ba459aad9b0077ea98bea8ba22b11b74",
+      "bytes": 152505,
+      "sha256": "2558a8adfcb26da4802800518f056299dc6339d3e9d5ac8ef7fe223fde18a6a7",
       "width": 300,
       "height": 600
      },
@@ -334,13 +530,27 @@
       "sha256": "4c9fdb34080f30d9ed2f2c6a6142021842d57feab8f4278b552d87bd9b3987e4",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/generic/top-shade.png",
+      "bytes": 45362,
+      "sha256": "4d99890c342a020e886b1663fcf5113fedd6787106efb6c415e5c956215f9cea",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/generic/top-light.png",
+      "bytes": 37588,
+      "sha256": "036291e5a26de220fa8ebbc8ec96bed3c75ad0d8cd0ef21515c76cdead71fa48",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/generic/map-image.png",
-      "bytes": 10899,
-      "sha256": "714e3545c32d4d7bc0e7f49812ad17a2d74cce8e2322f265b36be8da705b137a",
+      "bytes": 7814,
+      "sha256": "388b4709bfd6b8ad10991982ee0aa8e224f9748dbeaa505fae54791cb10cca05",
       "width": 100,
       "height": 100
      },
@@ -348,6 +558,20 @@
       "path": "vehicles/generic/map-mask.png",
       "bytes": 8586,
       "sha256": "a06c2893d7a21c4c9c41d327e8c822b6fbf7b66500fad6015d7fb882137f01e2",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/generic/map-shade.png",
+      "bytes": 2756,
+      "sha256": "f2709445355f4cfec0b2a57d8d36e25096da93ecb5357162037ef69f40a30e8d",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/generic/map-light.png",
+      "bytes": 2130,
+      "sha256": "182eb24405936e6683de1401baa88b763d6795c7e85dc96259097ae3104df850",
       "width": 100,
       "height": 100
      }
@@ -364,8 +588,8 @@
     "side": {
      "image": {
       "path": "vehicles/hyundai-ioniq-electric/side-image.png",
-      "bytes": 182918,
-      "sha256": "0d9ffb6dab3d1d1c5e72c8d6f058f4edd9120ffb60c584a34bf7100b8e83cf26",
+      "bytes": 176098,
+      "sha256": "397dcb421148c4514f18921f7fd3fa48e93b43a5655b3571eca44150da717dac",
       "width": 600,
       "height": 300
      },
@@ -373,6 +597,20 @@
       "path": "vehicles/hyundai-ioniq-electric/side-mask.png",
       "bytes": 93658,
       "sha256": "1deba5f4722ace358c22257e64d9a58d18502deb88122f9f635bce39ff7b9d49",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/hyundai-ioniq-electric/side-shade.png",
+      "bytes": 37069,
+      "sha256": "e175844bdbd31841da88d1e0c8e949b796d87e12856e9347948acf189af7f226",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/hyundai-ioniq-electric/side-light.png",
+      "bytes": 30832,
+      "sha256": "6bd5b235ae704c587be53581f490bef4df4a8af19186438f4c46fee761ac7b43",
       "width": 600,
       "height": 300
      }
@@ -391,13 +629,27 @@
       "sha256": "2c46d11faf100ddbd24d27f8f163b4c0e46fdc3341ddcee2b79c3a270da2682d",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/hyundai-ioniq-electric/top-shade.png",
+      "bytes": 33536,
+      "sha256": "5301f47a434b9319d8a6b3fb3b771a0f7e4b6d72fe43f912b0a5f84f0ff85ac4",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/hyundai-ioniq-electric/top-light.png",
+      "bytes": 26434,
+      "sha256": "f3334db86e69492b060a91e434832577d674354d5f68abcd35a45873ebc07161",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/hyundai-ioniq-electric/map-image.png",
-      "bytes": 9803,
-      "sha256": "a99afc9ea77232a5e725cfd88ac8dcbe24b10f0d6971e13a942f3918e4f20f42",
+      "bytes": 7916,
+      "sha256": "2e4a394fd74b4b50ce94269fe4b02ce8e0d4841e5b984fb386db02f41404581f",
       "width": 100,
       "height": 100
      },
@@ -405,6 +657,20 @@
       "path": "vehicles/hyundai-ioniq-electric/map-mask.png",
       "bytes": 7117,
       "sha256": "d1a486cc05af69b379faf0c402ca1706f44c91b311e21f928428bfc076661c78",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/hyundai-ioniq-electric/map-shade.png",
+      "bytes": 1962,
+      "sha256": "61f45fb6214678b4b9d38fd77fcc9f8ba3dda1d6a9f8671cc171e98130f9f810",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/hyundai-ioniq-electric/map-light.png",
+      "bytes": 1570,
+      "sha256": "e2802969c2985326a8dc0f9165c83c3df5907cf163c5a89c7eec0d031c6e199b",
       "width": 100,
       "height": 100
      }
@@ -444,8 +710,8 @@
     "side": {
      "image": {
       "path": "vehicles/hyundai-kona/side-image.png",
-      "bytes": 149592,
-      "sha256": "15923412cfa965bf5b1a0106b851fd4ae9264ab432ec525d39423c4780a2ffde",
+      "bytes": 143288,
+      "sha256": "b7ac6ba50db5408d7cdb16de14160269dec9c091fca8249b1b784da38305bbc1",
       "width": 600,
       "height": 300
      },
@@ -453,6 +719,20 @@
       "path": "vehicles/hyundai-kona/side-mask.png",
       "bytes": 52452,
       "sha256": "64f7647a9786fc115e9d62bb1899deddeb5675d9fbc35d4ffb38efac16d5e72f",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/hyundai-kona/side-shade.png",
+      "bytes": 22744,
+      "sha256": "883b9e6cafa0b26b4768f5cfb1d03a9ac4b91b152037b3b2fbd0f44941b5244b",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/hyundai-kona/side-light.png",
+      "bytes": 21606,
+      "sha256": "82f1e0e79539aef74ab2bc37f42294fefef0fe9aac40b6693430ac0492da397b",
       "width": 600,
       "height": 300
      }
@@ -471,13 +751,27 @@
       "sha256": "76f9faa9ea14d3621559e09e898d9281e3b91005820181bd1edc52a83ceffbda",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/hyundai-kona/top-shade.png",
+      "bytes": 40384,
+      "sha256": "4c0f4e36f066cfbb8a5a4bd75b3161237fa7355c9f76c11c10c32f70a7fd3d64",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/hyundai-kona/top-light.png",
+      "bytes": 40073,
+      "sha256": "0bfaed34ad4c4ad6a9605b81156ac101a01955289a38601894871ec52c3044c4",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/hyundai-kona/map-image.png",
-      "bytes": 9396,
-      "sha256": "362edfb043f765c67f91f26eabd06989eb8dd5f5d680d641c987668b8b2f6b78",
+      "bytes": 6229,
+      "sha256": "e0e4633aa70b532a90baaad342c3399c16e46f3a95fc5d34013453daf94ccc36",
       "width": 100,
       "height": 100
      },
@@ -485,6 +779,20 @@
       "path": "vehicles/hyundai-kona/map-mask.png",
       "bytes": 8160,
       "sha256": "57139050ac7e50cae0d36954f06858513ff680cb8dbc0c2a20c7b52186484317",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/hyundai-kona/map-shade.png",
+      "bytes": 2261,
+      "sha256": "d7fadb0ec082e22d846766170d163d965c15c99b92344bd03729ac90f950ae90",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/hyundai-kona/map-light.png",
+      "bytes": 2304,
+      "sha256": "c053292f46f0bfeec8b6c391343a99cfdc784d0c123c1fd410b9fbd1efc7ee1c",
       "width": 100,
       "height": 100
      }
@@ -531,8 +839,8 @@
     "side": {
      "image": {
       "path": "vehicles/kia-niro/side-image.png",
-      "bytes": 214348,
-      "sha256": "287234be34fcf5b3ed62ae81da574cc756a8e24299eaa01255d19d8986b2b8bf",
+      "bytes": 206797,
+      "sha256": "0b1d90c51cc2908eb8286dddc006b4e3f6d2e7a3d58a8295939cd8c3f80b7fcf",
       "width": 600,
       "height": 300
      },
@@ -540,6 +848,20 @@
       "path": "vehicles/kia-niro/side-mask.png",
       "bytes": 93617,
       "sha256": "2614bdd995a3b54f0b3c1feb7a2b6d7fef8bda404c04f6c3adef86c7e363c3e0",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/kia-niro/side-shade.png",
+      "bytes": 36548,
+      "sha256": "ea849efa6a3602b5ac71ecf454cceb7fd8f69ebdd954a82530ee2d83270537ea",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/kia-niro/side-light.png",
+      "bytes": 34058,
+      "sha256": "020e0d1bd8e644426ebe4963f1a8b2123e4f2d00e0da4d54b948e7c124adc739",
       "width": 600,
       "height": 300
      }
@@ -558,13 +880,27 @@
       "sha256": "29eb8937e9aade1929455ff094d2bbc21e0bc754252b1f43ffe7e2a07309d6ce",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/kia-niro/top-shade.png",
+      "bytes": 40368,
+      "sha256": "92867758d176c21fbc534ed239028768f2942e309c4d99ac52f76a85a710bff6",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/kia-niro/top-light.png",
+      "bytes": 40072,
+      "sha256": "76bc0c34c8dd1a2fda539a85f3ea26a56a5f61e172d6b87e755d386bda35e093",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/kia-niro/map-image.png",
-      "bytes": 10385,
-      "sha256": "a381884b9d7501716aed2b1b9d2e9e4d849ed3f6180edb3a95baeb335bd10b61",
+      "bytes": 8067,
+      "sha256": "4c592e4a52485292084a0e4e4faccf9a2440d0445ea92e4f0e84809a77ffa0a1",
       "width": 100,
       "height": 100
      },
@@ -572,6 +908,20 @@
       "path": "vehicles/kia-niro/map-mask.png",
       "bytes": 8656,
       "sha256": "2bb0fc68ded3c457f63c7f9b0c91a2412f576ac2f74781d378cc5b80773b2703",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/kia-niro/map-shade.png",
+      "bytes": 2341,
+      "sha256": "564bcf4a3d54d2a734e0fa5ad078a1b5164b9a84093f34871d723c66b9f25746",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/kia-niro/map-light.png",
+      "bytes": 2396,
+      "sha256": "eeedf1f40245f22f0fad3d07111a8a77b618c24737192015a884eba81bbd84a1",
       "width": 100,
       "height": 100
      }
@@ -617,6 +967,20 @@
       "sha256": "dfaa1b7e10dd3064196fd0842f5c26704a85d8003d1cbfab9ed86ae4207d7cf6",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/kia-soul/side-shade.png",
+      "bytes": 37724,
+      "sha256": "22333307129a9ae94d0ae1f05eeb3131b6ce7dfad232ac84f4fba5e67ba58ca9",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/kia-soul/side-light.png",
+      "bytes": 31389,
+      "sha256": "af84e98c12bf43303b6f4a29c25988ab62f07f85ab26ba2bbc169fc33817cf41",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
@@ -633,6 +997,20 @@
       "sha256": "301e914ed53e38aba15918c57f92ee973bf008aeb210829be1743d6ed578c888",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/kia-soul/top-shade.png",
+      "bytes": 33601,
+      "sha256": "80d9092d4cf07f553229605cfa74adc4158c03fc9791df4c635aa8cab6cca1f5",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/kia-soul/top-light.png",
+      "bytes": 30050,
+      "sha256": "9fa9effeca9d9e8d8a6061d2e3e2049bfc6b2545c2c1097c552737889dcd5930",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
@@ -647,6 +1025,20 @@
       "path": "vehicles/kia-soul/map-mask.png",
       "bytes": 8876,
       "sha256": "56412b0dab9f73bb56a0ebc948eb4148be7add738d94edd1b11caf66a05525ff",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/kia-soul/map-shade.png",
+      "bytes": 2182,
+      "sha256": "e7bc6da36e7c8cf23dd16bac313353b5de15de011814ae7a843a84cdcf7b441e",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/kia-soul/map-light.png",
+      "bytes": 2281,
+      "sha256": "1fefeedb7bf947144b1f519af0829f0abb5aaf6bd33d82b0f1c1d3b274c9d903",
       "width": 100,
       "height": 100
      }
@@ -680,6 +1072,20 @@
       "sha256": "89abe3d5dcad556124134829b616f6acd5e6f6f6e00cc735087b50e05b70fbf7",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/maxus-edeliver-3/side-shade.png",
+      "bytes": 33393,
+      "sha256": "e5f29fd7dad376c7891f3be514b0fdb0219e003dc508d5e6c4b05d188308f725",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/maxus-edeliver-3/side-light.png",
+      "bytes": 27257,
+      "sha256": "6fd569bd185f9be63192716f299200ed2fdad438af2ffd5d84de35ce64f29bf5",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
@@ -696,13 +1102,27 @@
       "sha256": "b1693bb60978d9c41eac906f76a931d4c45a3f35fd9916902ca84349a8821013",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/maxus-edeliver-3/top-shade.png",
+      "bytes": 37561,
+      "sha256": "fdd16024a2c814eac18cc917836f785ffeab2e654ad59ec2650213bf35b90716",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/maxus-edeliver-3/top-light.png",
+      "bytes": 24964,
+      "sha256": "eca7b11be4c1c4f5efb4e2e4486b8801b0e0bf65dc2b3997f06e5552ab544ce3",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/maxus-edeliver-3/map-image.png",
-      "bytes": 8398,
-      "sha256": "1dc0f47217b19fe97fe95877ab179e58cbfc27f062c616b569c2ca3476afc699",
+      "bytes": 5455,
+      "sha256": "23b8a390d959079ae8ad1f315d38d23760ebc5aa4bb30835166e3682cfe32d2f",
       "width": 100,
       "height": 100
      },
@@ -710,6 +1130,20 @@
       "path": "vehicles/maxus-edeliver-3/map-mask.png",
       "bytes": 6794,
       "sha256": "d2a54ed0f0ee22c9fd9d89f92828aeef3231a5dd820427761a09e36adbb93dd8",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/maxus-edeliver-3/map-shade.png",
+      "bytes": 2177,
+      "sha256": "ef06617b507f26753436171b1b0cf49eeebbae7fc30f087485a99afd47eac26f",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/maxus-edeliver-3/map-light.png",
+      "bytes": 1532,
+      "sha256": "212b9d8cf09c2f043ddef05ee98d539bbec127c2245236987245fb22e2f1b41f",
       "width": 100,
       "height": 100
      }
@@ -751,8 +1185,8 @@
     "side": {
      "image": {
       "path": "vehicles/mg-zs-ev/side-image.png",
-      "bytes": 227193,
-      "sha256": "a0fcb0ee111e2026704c668884eede7512e327420fb97040d02ab97da1151d35",
+      "bytes": 219577,
+      "sha256": "85aa297db134a08aaa32c8cae47a4ab71596f80780878d3de0d56fd0d7f2e1d6",
       "width": 600,
       "height": 300
      },
@@ -762,13 +1196,27 @@
       "sha256": "c0e73c3ddb818552c62d9a10e65d6931db1ec22dda2565690e445869a4f5ac18",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/mg-zs-ev/side-shade.png",
+      "bytes": 33765,
+      "sha256": "f91463e9f564e5adb5c28186ed3f40bf162ce986d484593e0f1fe623d4b7db69",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/mg-zs-ev/side-light.png",
+      "bytes": 29126,
+      "sha256": "b58c0cb7ed2daa879d9c9a38bcb537d5738f013e887f1a48e4a3ac4357f2c73e",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
      "image": {
       "path": "vehicles/mg-zs-ev/top-image.png",
-      "bytes": 121766,
-      "sha256": "8a4d1bfb321a801e836ff134e5ad9aa657f128ba0e2d9a7c37605f449eec2627",
+      "bytes": 128756,
+      "sha256": "f33c20048e2d32129964f9cc7fa6cec62fa83123da66d8016a0c92003a7056d5",
       "width": 300,
       "height": 600
      },
@@ -778,13 +1226,27 @@
       "sha256": "eacdcf193e71e96600dd1bbc2af32422a78f7d8d666ca4564c03ff4b10b5aeb3",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/mg-zs-ev/top-shade.png",
+      "bytes": 40396,
+      "sha256": "1a3223137f673b25cecc4ad4fe6c6945bc31594d83952dce0ab1a4624d992070",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/mg-zs-ev/top-light.png",
+      "bytes": 35504,
+      "sha256": "ef77edc0faa6c834d4b4210ccd44f7e51429fdd235765119b10bd96f844bc4da",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/mg-zs-ev/map-image.png",
-      "bytes": 10872,
-      "sha256": "a08a1136bcfc8786f3346be42e65757ad38f793684137fe5ced5b79809d7afca",
+      "bytes": 8868,
+      "sha256": "a5de8ee4fefa80e597df9a4e0c8ba62d7dd1ff3d47b40048fadfa0042f553be9",
       "width": 100,
       "height": 100
      },
@@ -792,6 +1254,20 @@
       "path": "vehicles/mg-zs-ev/map-mask.png",
       "bytes": 9283,
       "sha256": "9a65775461e16a505c1a4d2ec0aebe61970f59c6674232c6985b27314553f2b0",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/mg-zs-ev/map-shade.png",
+      "bytes": 2812,
+      "sha256": "f20b6b21282edd37ad58b3560d76cc11793a759404008c17de5138fe6f345a0b",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/mg-zs-ev/map-light.png",
+      "bytes": 1964,
+      "sha256": "028d30552ef1cb00cf670da91b043379aefc00e82e57e375d69d201bbe697501",
       "width": 100,
       "height": 100
      }
@@ -834,8 +1310,8 @@
     "side": {
      "image": {
       "path": "vehicles/mitsubishi-i-miev/side-image.png",
-      "bytes": 214168,
-      "sha256": "35acf6c0ed2c4b7b09b74d41a55b30ee9e1ef5aab79336c86e39e019759808b5",
+      "bytes": 204770,
+      "sha256": "765f3328258caebaa3b03fc5a95a882d611191d3f260336b0405c7914f95255e",
       "width": 691,
       "height": 396
      },
@@ -845,13 +1321,27 @@
       "sha256": "28883737658323e2b48b3c31890572af8869378ebd0d6e9e9e6ec4df7642dfc9",
       "width": 691,
       "height": 396
+     },
+     "shade": {
+      "path": "vehicles/mitsubishi-i-miev/side-shade.png",
+      "bytes": 47834,
+      "sha256": "2b49fe74246d87176bb76aa0b1d78ff8ec1251d4fad741f9909aadf0bcb7166b",
+      "width": 691,
+      "height": 396
+     },
+     "light": {
+      "path": "vehicles/mitsubishi-i-miev/side-light.png",
+      "bytes": 51275,
+      "sha256": "edc82c997380575800b06608757969b0d52fd16992c0041b22481e099a758191",
+      "width": 691,
+      "height": 396
      }
     },
     "top": {
      "image": {
       "path": "vehicles/mitsubishi-i-miev/top-image.png",
-      "bytes": 164289,
-      "sha256": "fbf9bf96a229257350fb05b61f02a65f7e5859621b7a5b4320c678f0b553e76b",
+      "bytes": 154882,
+      "sha256": "08d083a91991bc5009e692bb4558ec716b2a327af43ca18f156ca155227c7e66",
       "width": 300,
       "height": 600
      },
@@ -861,13 +1351,27 @@
       "sha256": "d514a815fe7cee49d60ffe225bd9484563168cca41254b29aa6b44d107f62067",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/mitsubishi-i-miev/top-shade.png",
+      "bytes": 53774,
+      "sha256": "a2fd623217e5d393690d198ae64583965a8e2320ee4764b1b3d90ea002834f7a",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/mitsubishi-i-miev/top-light.png",
+      "bytes": 45659,
+      "sha256": "63ee744648d23074fb2e4c6a1f7a7613eb62f24d0967565a7179743a6f6f9b25",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/mitsubishi-i-miev/map-image.png",
-      "bytes": 11590,
-      "sha256": "e1908b67ba97193006061419d6210bd68aa2fb16b728e9c55e7d80a629c95df0",
+      "bytes": 8757,
+      "sha256": "a84a6b87451d9d638bde4715b186f3514d9fdccc18742118e57e4d98e3d55f3b",
       "width": 100,
       "height": 100
      },
@@ -875,6 +1379,20 @@
       "path": "vehicles/mitsubishi-i-miev/map-mask.png",
       "bytes": 12303,
       "sha256": "2530be2af3bf3396f3abcc92f6b9315cf88d1576a88898ea645e69e1ae2783f6",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/mitsubishi-i-miev/map-shade.png",
+      "bytes": 2750,
+      "sha256": "85deac15f15f0d1a12c218fd1be947ddd59e9958c5f24ae0871b7db57167f96b",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/mitsubishi-i-miev/map-light.png",
+      "bytes": 2573,
+      "sha256": "8de921a24c47c4ce84e636c5ccaa6269950737ebdd990823a29351a8cc84be66",
       "width": 100,
       "height": 100
      }
@@ -898,8 +1416,8 @@
     "side": {
      "image": {
       "path": "vehicles/nissan-e-nv200/side-image.png",
-      "bytes": 178388,
-      "sha256": "bfd8f555b14491a8f18b2e33bd27e5ce6d4bd2738a482292357653751d6fd3cd",
+      "bytes": 170105,
+      "sha256": "cb6eb633917f288a4434137779109a13cec4d54ff7242ef895c1eb9aa261b811",
       "width": 600,
       "height": 300
      },
@@ -909,13 +1427,27 @@
       "sha256": "4c4d9ba6b73bd745fe8ef4eceefa7c5d50071b9ac15a2c4980deade8d29423ad",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/nissan-e-nv200/side-shade.png",
+      "bytes": 38787,
+      "sha256": "3726f75f3c1240601c2d38ce569b602a204a7c6f071fed33b66071f700f9b021",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/nissan-e-nv200/side-light.png",
+      "bytes": 37315,
+      "sha256": "fea83a51c7033715dba1c03ef8315f337bdd8d4d84a5a8ce85fe355a440b9658",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
      "image": {
       "path": "vehicles/nissan-e-nv200/top-image.png",
-      "bytes": 64985,
-      "sha256": "2f7b481bf46918f9c8a0cb9e782ba699b72d934ab47170ebc0a32a66e676e815",
+      "bytes": 59739,
+      "sha256": "68cfef70a6406f3220a7f86db3f5e6e0778f3f099ef398c25962f95dec35dea8",
       "width": 300,
       "height": 600
      },
@@ -925,13 +1457,27 @@
       "sha256": "1ba9c3578d5d943f2c0c27d4f3cd24689fb8c0369ff5a821563257ff42db1f29",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/nissan-e-nv200/top-shade.png",
+      "bytes": 28183,
+      "sha256": "4485783f4bfe45c64e1654b396c3b53900ab25988a7048afc12980100d1a5a9e",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/nissan-e-nv200/top-light.png",
+      "bytes": 29800,
+      "sha256": "c9a3562b07a111ea7ddfe5dfa1716f33c70c3cc9be26623dea9abecfe0189dd6",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/nissan-e-nv200/map-image.png",
-      "bytes": 8036,
-      "sha256": "07ed47faad85c9a7ea573cbc584c82b19fce30c143a5e627023bf3b2af734c3a",
+      "bytes": 5055,
+      "sha256": "1e0ab83bcfae390199f246dc19090de7f91b7c93ec13737afc6cdb526bd1e3cb",
       "width": 100,
       "height": 100
      },
@@ -939,6 +1485,20 @@
       "path": "vehicles/nissan-e-nv200/map-mask.png",
       "bytes": 6752,
       "sha256": "175b38bf3b5e99b3713934c7a068e4cbd52d6ba386252e4dde88ce6543ac7188",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/nissan-e-nv200/map-shade.png",
+      "bytes": 1809,
+      "sha256": "b6b0aab0ed20fa4efd6d026b3e9388a0f39e94dde66d803e35dad787bc3a6180",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/nissan-e-nv200/map-light.png",
+      "bytes": 1871,
+      "sha256": "26ff65186c3c8eafe006bffff3cca83b903f3165bb3f9a1135d25323ba6fabca",
       "width": 100,
       "height": 100
      }
@@ -993,8 +1553,8 @@
     "side": {
      "image": {
       "path": "vehicles/nissan-leaf/side-image.png",
-      "bytes": 181914,
-      "sha256": "916369a6ba782de5e4a8def3949c08edc112be5161f324839abc8511f9fcb20e",
+      "bytes": 174582,
+      "sha256": "1728768e3317a6c410bf21895bb9d0d22c54f3f2d92ec93f62649cd875a4e51c",
       "width": 600,
       "height": 300
      },
@@ -1002,6 +1562,20 @@
       "path": "vehicles/nissan-leaf/side-mask.png",
       "bytes": 102052,
       "sha256": "af49480cf1d5392b14044aface6f9bf7e1805976a0266ec190a027cb876d1ca0",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/nissan-leaf/side-shade.png",
+      "bytes": 37776,
+      "sha256": "81fcdcc58153d77fab0f0c263472c278f107df0b47b3b555e02bda5b3adfd35b",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/nissan-leaf/side-light.png",
+      "bytes": 36088,
+      "sha256": "87328c161b4388788f0b618391ac1fc874dc1034e78de44c732e011f3a42da1e",
       "width": 600,
       "height": 300
      }
@@ -1020,13 +1594,27 @@
       "sha256": "0b30ca9a787b9b53b641b63f6854dd994073db192a986368aa8f03bb3b41dffc",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/nissan-leaf/top-shade.png",
+      "bytes": 44648,
+      "sha256": "03074f5ed98e38a84c345564177a4971d5e651207ac257a1f8d04ff5f4d8658e",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/nissan-leaf/top-light.png",
+      "bytes": 50859,
+      "sha256": "be5bf5cff2340a3576ed51b14c9386839888f810285fa7e3ef0553f4a6e46708",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/nissan-leaf/map-image.png",
-      "bytes": 12286,
-      "sha256": "493bb4ac79b42b4845d37b87f20a56eff9e89d76646d7568b890aa39540cbe65",
+      "bytes": 9373,
+      "sha256": "d24c64beee3637992144c98ede5aa02449806ef96c708b85caa044cb5a8b9bd7",
       "width": 100,
       "height": 100
      },
@@ -1034,6 +1622,20 @@
       "path": "vehicles/nissan-leaf/map-mask.png",
       "bytes": 10480,
       "sha256": "68391066505845a511ac155d113cc35ac0679d174870b0a596f568bdd6d30045",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/nissan-leaf/map-shade.png",
+      "bytes": 2854,
+      "sha256": "c872d68ed7e40145b1b8bcf7d44ae029a544d971c60b79c0035f5bab37701a7d",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/nissan-leaf/map-light.png",
+      "bytes": 2866,
+      "sha256": "cb219fc234586603aef68bce7f3de565cb629ab29107f7b26de2a8d80d4454f4",
       "width": 100,
       "height": 100
      }
@@ -1048,8 +1650,22 @@
      },
      "mask": {
       "path": "vehicles/nissan-leaf/hero-mask.webp",
-      "bytes": 274176,
-      "sha256": "03c1b7312032f65f2241ee891b73eee68ca691e1330e02b913d228d3fe72a299",
+      "bytes": 190566,
+      "sha256": "f5debfcb24282fc20bd056e1109323b2886a4eca1375beaa4200a9ec5fe558f4",
+      "width": 1100,
+      "height": 580
+     },
+     "shade": {
+      "path": "vehicles/nissan-leaf/hero-shade.webp",
+      "bytes": 56338,
+      "sha256": "fee4f385fa3e003446074711209897291f2c574f48d5ab9b5569b14d7a33d110",
+      "width": 1100,
+      "height": 580
+     },
+     "light": {
+      "path": "vehicles/nissan-leaf/hero-light.webp",
+      "bytes": 84604,
+      "sha256": "02e5a7837d66ec092cd87a355861103e3dd8bed07cf93161a19b164543ba5aeb",
       "width": 1100,
       "height": 580
      }
@@ -1111,6 +1727,20 @@
       "sha256": "396005e3d8c051a627b647a4b0add5bad535a965d80e9f8b3f2e5b2b42a232ec",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/opel-ampera/side-shade.png",
+      "bytes": 31204,
+      "sha256": "b93f99ce37268126e261d4479c661ad96f5b5c2829704a140208da6c19d024af",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/opel-ampera/side-light.png",
+      "bytes": 22363,
+      "sha256": "98da02e20780f9593f513d11bb023ad7485c3139cdec6cc2baab198b6addc951",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
@@ -1127,13 +1757,27 @@
       "sha256": "4486509cf9483dbfbfd10b96ad536691fac02ebd2dc0808694ec239ae8cc2a47",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/opel-ampera/top-shade.png",
+      "bytes": 20844,
+      "sha256": "974192ba55d94f6fdb1aef30f2bebeee8224733cabeb8be016c4a8519ab06d82",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/opel-ampera/top-light.png",
+      "bytes": 17180,
+      "sha256": "a07c2276010646045490f14cc225791eabdd22d20800021622ac3d00798e8107",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/opel-ampera/map-image.png",
-      "bytes": 7665,
-      "sha256": "45e939c50c06509fce2e34dcd6a1d762c9134845e8353c96ffbee7b0ce9786fa",
+      "bytes": 5025,
+      "sha256": "8c64c3152f9579f02324e4ae21ece0cd358eef3f80d988fe25c61c53df1def08",
       "width": 100,
       "height": 100
      },
@@ -1141,6 +1785,20 @@
       "path": "vehicles/opel-ampera/map-mask.png",
       "bytes": 7384,
       "sha256": "033dea0aa42032f1427cc0905226d153aa7cde4bd4c858540ca21ca31039178a",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/opel-ampera/map-shade.png",
+      "bytes": 1987,
+      "sha256": "a1d98489713a916a50d4c6e2a5c1f60af09b8c4ea946aec9d687440fad0ca789",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/opel-ampera/map-light.png",
+      "bytes": 2039,
+      "sha256": "0931a0bb69717fe3f0c451f70614fce18efc9b87027884ddcacc35039b2c7a6c",
       "width": 100,
       "height": 100
      }
@@ -1184,8 +1842,8 @@
     "side": {
      "image": {
       "path": "vehicles/renault-kangoo/side-image.png",
-      "bytes": 143909,
-      "sha256": "0dc29847dbe046283de2e6867bd4268e2fd44437044b2ca3622610b0825a7c0a",
+      "bytes": 139542,
+      "sha256": "d6a829e900a2d0cb75779c8e3b15a6986cffc508a34251b3c8887433a43c545c",
       "width": 600,
       "height": 300
      },
@@ -1193,6 +1851,20 @@
       "path": "vehicles/renault-kangoo/side-mask.png",
       "bytes": 49102,
       "sha256": "61df5d53316f12240fa8e29b1cb9102f2ad894d47152ba67f0f129a279837f87",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/renault-kangoo/side-shade.png",
+      "bytes": 16916,
+      "sha256": "a95b3f152d5fae4164ca0c847c2b269b32e820122020c556e380080ec89224fe",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/renault-kangoo/side-light.png",
+      "bytes": 15354,
+      "sha256": "07a8e32672d013f9034af4ea5f9d8658276f9f2cae09e825287bc8233fe683f1",
       "width": 600,
       "height": 300
      }
@@ -1211,6 +1883,20 @@
       "sha256": "ca3bf254c59ea2008e6d2d12649636c161d986e38c08dd5059825ff997692ee0",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/renault-kangoo/top-shade.png",
+      "bytes": 41135,
+      "sha256": "be4ebbb0dbbd6c79143ae5dcf0ba4066b835fc7c92836290cdf7dd1e8dd5996b",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/renault-kangoo/top-light.png",
+      "bytes": 35905,
+      "sha256": "e94ac0fa07c75ca270a9c52844b9d942f07654761d7ae14d8f44ed3d632c3b25",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
@@ -1225,6 +1911,20 @@
       "path": "vehicles/renault-kangoo/map-mask.png",
       "bytes": 9205,
       "sha256": "11b1a1312adc96a91478c8cb329effdf03de71561b8149b18f79fef962ccef74",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/renault-kangoo/map-shade.png",
+      "bytes": 3091,
+      "sha256": "716fbfd15eecfd69d42724494b21aa4d30f80a54765f13153e4c4ea9ca93732e",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/renault-kangoo/map-light.png",
+      "bytes": 2394,
+      "sha256": "3472638b837200049361ccd928b2ec3f80e457f42b342786d3ffe47742588dea",
       "width": 100,
       "height": 100
      }
@@ -1252,6 +1952,20 @@
       "sha256": "dbd7161add60b28ff18176def7a7c0df5f3965f6d07996a5679a5ab9e2de5722",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/renault-twizy/side-shade.png",
+      "bytes": 15706,
+      "sha256": "56ae1f01a103f44adbd011a9cac97134d86c36b62d6f0337e1d08a93b5cf45f5",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/renault-twizy/side-light.png",
+      "bytes": 12140,
+      "sha256": "104b9799d3a7b26f15efb57720115b086adc92016e7ff1905f2a4a1a4aef89bd",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
@@ -1268,6 +1982,20 @@
       "sha256": "43e4eddf3dc82e9b12a13fec6bc4e16c19c0d9f5c631ee23e48bb85b32321ed0",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/renault-twizy/top-shade.png",
+      "bytes": 19019,
+      "sha256": "827e0f7be03aa51ac790101046b4b68260b1eedd59715a351157c750c1c1c481",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/renault-twizy/top-light.png",
+      "bytes": 14664,
+      "sha256": "7743ec7380986ec7ffec02792ba29d0ad54f1923fa4ff1646548bb4bce6ac18b",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
@@ -1282,6 +2010,20 @@
       "path": "vehicles/renault-twizy/map-mask.png",
       "bytes": 8619,
       "sha256": "ffebceb463945f6b3ca1e92a6da9e3a622d076f1339b99e695b4facfa6dc3a0c",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/renault-twizy/map-shade.png",
+      "bytes": 1438,
+      "sha256": "9c6a81f1af74516f753c052cb04aee0be41ae6c515035a75da67eefd5ebfe85c",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/renault-twizy/map-light.png",
+      "bytes": 986,
+      "sha256": "43aeb4bce848b970ad8847e98a94641eb692bf98af6c03df69cd2684bf3fa338",
       "width": 100,
       "height": 100
      }
@@ -1310,13 +2052,27 @@
       "sha256": "1d0d07e95558cb6cddf20b42f408041d34426e88209aa8e2b5e723873c5f2a8c",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/renault-zoe/side-shade.png",
+      "bytes": 30449,
+      "sha256": "c874d2431aff830c9d76b01a39adf23507e66a0b96cf3fe2601ddaeb4b181288",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/renault-zoe/side-light.png",
+      "bytes": 24345,
+      "sha256": "1a0fc710c453d64d450ab4cb4f5061bb55a9019875d252e6ee61fe195cf725a3",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
      "image": {
       "path": "vehicles/renault-zoe/top-image.png",
-      "bytes": 92371,
-      "sha256": "c6a6f89eca9e8e6708b7cca8a1d166d84b930055b92aff1ed35273cf6648f6ad",
+      "bytes": 87560,
+      "sha256": "e8bea9fb0c4655876b7db233a0290d173dff9054627cd7784e86286eda662b73",
       "width": 300,
       "height": 600
      },
@@ -1326,13 +2082,27 @@
       "sha256": "462d6e11643c57aea41bcdbb26e4e2a172f85790a0128d9436c9f489dbe1ee15",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/renault-zoe/top-shade.png",
+      "bytes": 40259,
+      "sha256": "6c67aae87db28d54185d1f000572ee3b7fd355a7d947fc9fc5f6284fbe945bb4",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/renault-zoe/top-light.png",
+      "bytes": 36295,
+      "sha256": "118ba1a2b8a0dacc85c59b5271ef0334d4dd7eb25848b84aed36b4676c04df02",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/renault-zoe/map-image.png",
-      "bytes": 10784,
-      "sha256": "fc2b5e0369c1de06261b6e989eeb6ca17fa0304881e5db7b127d6279929755f4",
+      "bytes": 8765,
+      "sha256": "1330d52a72d42800c7a0a12b97e7276723e3f0e5c813579dd4c26866c8a7dd9b",
       "width": 100,
       "height": 100
      },
@@ -1340,6 +2110,20 @@
       "path": "vehicles/renault-zoe/map-mask.png",
       "bytes": 9128,
       "sha256": "cfda5872812919b65f50a67e91d590319f49a2b404ee050e5e8eb80b8be84a9e",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/renault-zoe/map-shade.png",
+      "bytes": 2656,
+      "sha256": "764394d42cd25e807c3e05ebfa36ddfb813e2a5d015e20097b42942617cf0fc5",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/renault-zoe/map-light.png",
+      "bytes": 2172,
+      "sha256": "67edf78dafaac53a7ca03adfdc7886498e8f2c5742e852dba4613c745eb950f1",
       "width": 100,
       "height": 100
      }
@@ -1389,6 +2173,20 @@
       "sha256": "3e844b59505a66a0d08f6c28c7d96d09e9b431c5c111ec867a536bc9ffb38b16",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/smart-ed/side-shade.png",
+      "bytes": 37344,
+      "sha256": "5c128c31eb8fa2cb061b3b1cb9d70fe0f2ed5361a8acdf0f18bcdf557a51404f",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/smart-ed/side-light.png",
+      "bytes": 33971,
+      "sha256": "a95cddd98157b14049e2b7bf4712e15d9e11d1f084ee0efe9f7d67eb56d067e3",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
@@ -1403,6 +2201,20 @@
       "path": "vehicles/smart-ed/top-mask.png",
       "bytes": 84262,
       "sha256": "1a92217576c61500622c22d2ba207e28777a34b69b68b98f34246c0da2209f62",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/smart-ed/top-shade.png",
+      "bytes": 40145,
+      "sha256": "67740b9d8454b6db5319aa7cfa52c5abccd221a4c6c859cbcc199bdb84dd9468",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/smart-ed/top-light.png",
+      "bytes": 30099,
+      "sha256": "c9e3ef9b8e961319cc8cb21e7932a74326b922de7bb47e19c79ae1d2efdaacac",
       "width": 300,
       "height": 600
      }
@@ -1421,6 +2233,20 @@
       "sha256": "514a5e2681fed7c3c81a81c9840719890d210dee8e1265076f75ad4d16ce5b90",
       "width": 100,
       "height": 100
+     },
+     "shade": {
+      "path": "vehicles/smart-ed/map-shade.png",
+      "bytes": 2836,
+      "sha256": "0abb147b217362266dc4b2f527142dc28b1a2dfc682d3a4737be3e4d0a79af42",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/smart-ed/map-light.png",
+      "bytes": 2631,
+      "sha256": "4d3c5bb5d8f521943479a27f940f5795c4d973be1b90e71602ebfd71f7f68d38",
+      "width": 100,
+      "height": 100
      }
     }
    }
@@ -1435,8 +2261,8 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-model-3/side-image.png",
-      "bytes": 193337,
-      "sha256": "79ce1e185de8fbaa1551dc48de72737d0bd9594a4d5ce53c2688917c3413664c",
+      "bytes": 185041,
+      "sha256": "7df870e1b2da220362759675888b223081bae5aa81ae25a6577ee03450edecbb",
       "width": 600,
       "height": 300
      },
@@ -1446,13 +2272,27 @@
       "sha256": "132f4d3d0c32a2ccbcf8902d3ae91de995188ed0ff14700c715188f44d5afb37",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-3/side-shade.png",
+      "bytes": 37440,
+      "sha256": "1e99e89ac6b9bb99bf773eb94526a98c7ba6a54138bfe2bdbd011f5b00f18a6c",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/tesla-model-3/side-light.png",
+      "bytes": 34059,
+      "sha256": "20459a9c79ac64c5d4169ec51b9a3a679a4cfe41b5216d86367ca385212f2e44",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
      "image": {
       "path": "vehicles/tesla-model-3/top-image.png",
-      "bytes": 142703,
-      "sha256": "d8695723466562d560805fade27410a72f5b9295d84c437f9c5246ee6f5ba651",
+      "bytes": 143428,
+      "sha256": "6e8549b07e2d5d1a847125c126f731c96b5179368c13f02c174ef296d4b6e237",
       "width": 300,
       "height": 600
      },
@@ -1462,13 +2302,27 @@
       "sha256": "76f2b748342e08644e1daa2eec6db1f21a5ea6647576f7450bfecae6f49be16b",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-3/top-shade.png",
+      "bytes": 30230,
+      "sha256": "43326427ab2610fd97257b51e559d3d6034c030507baafaf2d96862f2b08d750",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/tesla-model-3/top-light.png",
+      "bytes": 27208,
+      "sha256": "6a1346b87843bc9433faa4515a11bccb72986f8381993a2cd171a8b14b44d760",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/tesla-model-3/map-image.png",
-      "bytes": 11252,
-      "sha256": "dedf0e622d735cc50b51837b46d516a2e5ac822fd4f88b2bb419a08e1d1946a4",
+      "bytes": 7686,
+      "sha256": "cb48a8d0a903c71923481db2b7161b5f24c56ca0f5363d71073c0ecae871ea48",
       "width": 100,
       "height": 100
      },
@@ -1476,6 +2330,20 @@
       "path": "vehicles/tesla-model-3/map-mask.png",
       "bytes": 9045,
       "sha256": "116170724c2778e674388afbbe0c30864b092952403af3e3141642be28793bc9",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-3/map-shade.png",
+      "bytes": 2292,
+      "sha256": "bc8b166e8dd337f195bb727cb55520d71a34c62413c55c1fea77649f7b7b8444",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/tesla-model-3/map-light.png",
+      "bytes": 1627,
+      "sha256": "e1e4d58217bede959c027062563fd7fcd386c04db6b874510391564e8753041d",
       "width": 100,
       "height": 100
      }
@@ -1514,8 +2382,8 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-model-s/side-image.png",
-      "bytes": 173778,
-      "sha256": "0078116b19347d018caf10f40eab9c59660e57800f749fdc844a538301ac84ae",
+      "bytes": 164210,
+      "sha256": "57180e75022105681d93b1dec698155b194fba32b0722e193e1989718742bb0f",
       "width": 600,
       "height": 300
      },
@@ -1525,13 +2393,27 @@
       "sha256": "34311d6c3fb7ee2da4f7ab9eabb7ec3d2cf85b7ba47ad39f4527ddb82c1372c7",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-s/side-shade.png",
+      "bytes": 37559,
+      "sha256": "ffaa4da08dd6528fecd01a9fafffa084e7d029a2f3ef00a36b953bdee8250c6f",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/tesla-model-s/side-light.png",
+      "bytes": 33663,
+      "sha256": "c3ab6194598317262bf37ca029101015749e51fc75752536df26f387e6f139b1",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
      "image": {
       "path": "vehicles/tesla-model-s/top-image.png",
-      "bytes": 134034,
-      "sha256": "7f294ddb0d1de476de7a9668f12dbce93aa5f00215c71ed14451651812bf43e8",
+      "bytes": 130563,
+      "sha256": "4872df5cbdfcb55ebf2decfbc9c2eaf80c93fc989dcead33e09bb481ab9c701c",
       "width": 300,
       "height": 600
      },
@@ -1541,13 +2423,27 @@
       "sha256": "eeac4a00cc5770e58e8afb59317bbd9ba688dccc47b0d2fb664f58f3d5f2e8a8",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-s/top-shade.png",
+      "bytes": 30590,
+      "sha256": "89d435a315b12645b13f7cd38cb10f40ecfee8acee4c55da8ff28b26412a557d",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/tesla-model-s/top-light.png",
+      "bytes": 24788,
+      "sha256": "ebafd6d2de9adb41bb432045ad180117a6770993741f04a9eac2d1d689571fb9",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/tesla-model-s/map-image.png",
-      "bytes": 10857,
-      "sha256": "0ead8778ec734a104efbb0a0452073c0b1fda983fe4d3cd00c029b4d0310e417",
+      "bytes": 6729,
+      "sha256": "fd81a7f2e302262ee8e7915570a8c76ab0f6a11209781c6ed05ae3f727796669",
       "width": 100,
       "height": 100
      },
@@ -1555,6 +2451,20 @@
       "path": "vehicles/tesla-model-s/map-mask.png",
       "bytes": 7941,
       "sha256": "b047cb8885d6758fd52862087c8262c0d86081c1c5adf6cd61714ef1dd9c59dd",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-s/map-shade.png",
+      "bytes": 2030,
+      "sha256": "4ec43333aafa2ac1ea90f7200c1e8e3b6f9728eaa458759ddf01297b5136a29b",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/tesla-model-s/map-light.png",
+      "bytes": 1593,
+      "sha256": "5e9c8ce342f1bee3fc1481bc2f50104b6980ae03de3fd563a65fb1cf4731677d",
       "width": 100,
       "height": 100
      }
@@ -1574,7 +2484,7 @@
     },
     {
      "name": "Blue",
-     "hex": "#1e4fc4"
+     "hex": "#07287a"
     },
     {
      "name": "Red",
@@ -1593,8 +2503,8 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-model-x/side-image.png",
-      "bytes": 162679,
-      "sha256": "194d15d7cae188239342309552af0d5aa346c654623d4ea9bb586205c0af8b68",
+      "bytes": 168245,
+      "sha256": "f2815c88c602be2aaf4968c23ed5b6ec7cebfff72598d03da51394e4b3d59f10",
       "width": 600,
       "height": 300
      },
@@ -1604,13 +2514,27 @@
       "sha256": "0752ca9df9fc37216b81f7693a7c58fc915ed163515f803c16ab9553d1b0004d",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-x/side-shade.png",
+      "bytes": 32889,
+      "sha256": "b04f4478cb3b270363906a57e08d6a8c6a503bf54673ff016f8dc0c8a8a3c927",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/tesla-model-x/side-light.png",
+      "bytes": 31770,
+      "sha256": "4e8408d8625d6318c94b314e4f8ff7d57e60c612756ec6ad7542fd936f35ae46",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
      "image": {
       "path": "vehicles/tesla-model-x/top-image.png",
-      "bytes": 144717,
-      "sha256": "03fcab251065a400cd87eddfee8248b4c163706c2acbd798f007c4d5bb2784ea",
+      "bytes": 150261,
+      "sha256": "ef265119b2b76b0ee97c2d32aa1661b0fcd884f6557746f16dff4d2b16d84b01",
       "width": 300,
       "height": 600
      },
@@ -1620,13 +2544,27 @@
       "sha256": "8708fe4deacc8cbf71e7a115b08fb1fcc329ee0591c31a03bca33b67c850b097",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-x/top-shade.png",
+      "bytes": 32507,
+      "sha256": "90774ceb8777bbd4f5d04caead92061feafd435b56ebb844a60471a3b49a07b7",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/tesla-model-x/top-light.png",
+      "bytes": 27812,
+      "sha256": "22065719a1681848fd2a0ce115c135d1177cf52101b1cd1d7b4b55f0a43ef123",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/tesla-model-x/map-image.png",
-      "bytes": 9177,
-      "sha256": "6cc3d97d3297c102c325a256b3b60ca696d4fdd586422ae4bc5fb7f256347497",
+      "bytes": 6837,
+      "sha256": "f447329d9f363b9ec1f1f07f881646bf19a9baa50570fd6131731d7fd468d70a",
       "width": 100,
       "height": 100
      },
@@ -1636,6 +2574,50 @@
       "sha256": "ead7df68eb01578d84db798b6762429a3b8e73b59bc178c5da9506a3b943f131",
       "width": 100,
       "height": 100
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-x/map-shade.png",
+      "bytes": 1925,
+      "sha256": "50086157fc211794df2638f1944fb17c5ba2d9145eaaa96f5225ef144216ab34",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/tesla-model-x/map-light.png",
+      "bytes": 1379,
+      "sha256": "fbc9581e99a8b1fc22d8e459643a492beac01d21d1af21f8741ea5904030413c",
+      "width": 100,
+      "height": 100
+     }
+    },
+    "hero": {
+     "image": {
+      "path": "vehicles/tesla-model-x/hero-image.webp",
+      "bytes": 76702,
+      "sha256": "eb1e95c254d5ef20a03780af64cf6b6af4fa0988934e6f8b96a64a5933344017",
+      "width": 1100,
+      "height": 591
+     },
+     "mask": {
+      "path": "vehicles/tesla-model-x/hero-mask.webp",
+      "bytes": 227136,
+      "sha256": "cfdbdb87f0fd24867d3dabd3697fd586c7547963509ee42c0afe13d41bb3e39e",
+      "width": 1100,
+      "height": 591
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-x/hero-shade.webp",
+      "bytes": 51736,
+      "sha256": "947c28ff42bf8d09410c380a5beace816f2731e39f409d0a86e54450f106c840",
+      "width": 1100,
+      "height": 591
+     },
+     "light": {
+      "path": "vehicles/tesla-model-x/hero-light.webp",
+      "bytes": 101230,
+      "sha256": "90e522166f6fcc51c86bdf6dd6dd2e6fb615d3ff349c32ba87aee76b0fb2014b",
+      "width": 1100,
+      "height": 591
      }
     }
    }
@@ -1650,8 +2632,8 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-model-y/side-image.png",
-      "bytes": 142051,
-      "sha256": "4d3f2bb6ed59b675726f94005eeb5d27c23416617f01291a72b03d315bc9f97f",
+      "bytes": 148452,
+      "sha256": "96df90fbe3495c99634656ba1be4abfeccd49a57538450b63fab45661e95b6b1",
       "width": 600,
       "height": 300
      },
@@ -1661,13 +2643,27 @@
       "sha256": "a8d76e8208ee4a76126bf44969bfeb927a38d09e03f0a91d9366e4c8594b8532",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-y/side-shade.png",
+      "bytes": 29961,
+      "sha256": "ab06323811504ad581aa38137e9f356019fb944750fe42b57197d65d1b0d78c6",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/tesla-model-y/side-light.png",
+      "bytes": 26259,
+      "sha256": "391a6f8c1b5c5969ee98cfcbfb1ed6e7356b81d3945c63be40e213650a0f0cac",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
      "image": {
       "path": "vehicles/tesla-model-y/top-image.png",
-      "bytes": 118415,
-      "sha256": "9aa67417a03bf1774d86bffe7d2a0dbb34814d64aac443b44a7db1df82d2ca18",
+      "bytes": 109076,
+      "sha256": "ac3fce3a679325db9d99cb2a56be841ea0da1608bd430ebdd38ee06f7acf0eb0",
       "width": 300,
       "height": 600
      },
@@ -1677,13 +2673,27 @@
       "sha256": "0a7095ed247b6fbfd662c29329fd37a9cf89a9b20ffccaf8f65ae2c797d6ed12",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-y/top-shade.png",
+      "bytes": 36484,
+      "sha256": "8f833735466fde03da6d41ac19286ddb1c7d75489ae697cb6c63fc336546716f",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/tesla-model-y/top-light.png",
+      "bytes": 29959,
+      "sha256": "d590e6a6761e032cd8352a686f4a7bdd58527bb64d0426d4d50adb9703a028d0",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/tesla-model-y/map-image.png",
-      "bytes": 10363,
-      "sha256": "a24e18abffb994a4869fa221c3eebb93fe56d3e91bb76e448ff1a1f6720977c2",
+      "bytes": 7334,
+      "sha256": "9d2cf5dad222c2b369b58c97035a1c0e2d76cc85f0a55c4aaaca1aa9efa17ed5",
       "width": 100,
       "height": 100
      },
@@ -1691,6 +2701,20 @@
       "path": "vehicles/tesla-model-y/map-mask.png",
       "bytes": 10049,
       "sha256": "c2cbdf832f2d1ad27c3ad161068950073a5fa01fcc6eea31b1f31aa3f4cd9abf",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/tesla-model-y/map-shade.png",
+      "bytes": 1809,
+      "sha256": "4c90e53f9a7ec6846353aa780ee56b4f04c4c9fbda9cc65a83a0ed1e106ed27c",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/tesla-model-y/map-light.png",
+      "bytes": 1257,
+      "sha256": "9fbd12b65ecd0e881dd9f46ad5af4a6668683a23014cd9fa234e32609177bd30",
       "width": 100,
       "height": 100
      }
@@ -1763,7 +2787,7 @@
     },
     {
      "name": "Very orange",
-     "hex": "#e2711d"
+     "hex": "#fca407"
     }
    ],
    "views": {
@@ -1779,6 +2803,20 @@
       "path": "vehicles/tesla-roadster/side-mask.png",
       "bytes": 90476,
       "sha256": "e45755478d64d476a11b8108ac99f0cfff6da91e10a583fcf279e875df64f4b8",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/tesla-roadster/side-shade.png",
+      "bytes": 41314,
+      "sha256": "8d0ad83d2bb34393a10b5d230432e6a49d1cd927afb537bc9abc85bb70ad3019",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/tesla-roadster/side-light.png",
+      "bytes": 31830,
+      "sha256": "3d213388675e244928e75cdeca5530006961af8f0758f149511bc52e4ae08941",
       "width": 600,
       "height": 300
      }
@@ -1797,6 +2835,20 @@
       "sha256": "6b8e47e61e02959c29fd5d3e5ee82027afb045b4285fd63a4948b1155301efcc",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/tesla-roadster/top-shade.png",
+      "bytes": 40140,
+      "sha256": "2ce2bffef5ac82328d4c54454f48e659c279120d19a3e048dce07664b2b97e5a",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/tesla-roadster/top-light.png",
+      "bytes": 32468,
+      "sha256": "9888c2a8c16376b6b4524fae90f92b9876c70d380214a1bf4a9f4f0f46f6be3b",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
@@ -1813,6 +2865,20 @@
       "sha256": "f2bbe0d89e48299a301651c9058925859b7d15bd129d1710da1c7b0374f0d8d2",
       "width": 100,
       "height": 100
+     },
+     "shade": {
+      "path": "vehicles/tesla-roadster/map-shade.png",
+      "bytes": 2372,
+      "sha256": "252712218ba34e7ee1cb58b1bac1392756568a320e1fffbf352de545bb012023",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/tesla-roadster/map-light.png",
+      "bytes": 1474,
+      "sha256": "c99875d9266ba91064bd0ace936ebd0fe06fba0888b7b23259cebc41db74e9e8",
+      "width": 100,
+      "height": 100
      }
     },
     "hero": {
@@ -1825,8 +2891,22 @@
      },
      "mask": {
       "path": "vehicles/tesla-roadster/hero-mask.webp",
-      "bytes": 213450,
-      "sha256": "2d7a91eb9967f0e762b9b76abb1730f80c641b40b32da7b0723c4d93571317d4",
+      "bytes": 172662,
+      "sha256": "9d8902646b10447e0a2576af445f5c61195c855c830ea1e34e588426b98278ae",
+      "width": 1096,
+      "height": 495
+     },
+     "shade": {
+      "path": "vehicles/tesla-roadster/hero-shade.webp",
+      "bytes": 53746,
+      "sha256": "f55cd538e9f9810a3327ff81f0eb25c4ce21d3d7cd7dd34f072274506fb0839c",
+      "width": 1096,
+      "height": 495
+     },
+     "light": {
+      "path": "vehicles/tesla-roadster/hero-light.webp",
+      "bytes": 74146,
+      "sha256": "4d709f35e6fe70c8ce50bc4b5e370477c2caa2ea7487d7f0ccb16a180dc68a78",
       "width": 1096,
       "height": 495
      }
@@ -1872,6 +2952,20 @@
       "sha256": "693206486b92e7cba12c16d1a09ca2e406b8d725e7479d079e5b3ba35aff6b05",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/think-city/side-shade.png",
+      "bytes": 23793,
+      "sha256": "f8f29fed29bc868ec9033fceff2d70b0e5592ac1641f2797318e76d190d659be",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/think-city/side-light.png",
+      "bytes": 20971,
+      "sha256": "c925468dba2471aee7697cbd6318d9d61e9c2476905aa49532ec315c2683a43e",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
@@ -1888,6 +2982,20 @@
       "sha256": "6f69499042098a95c0a6cf0152529389bd7cd4eeaed1e94f71524759837e4f70",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/think-city/top-shade.png",
+      "bytes": 32232,
+      "sha256": "ab59ff666718f8898a753a01834b576ce36a6165b1435b67cb22c38d9bdd1b67",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/think-city/top-light.png",
+      "bytes": 35143,
+      "sha256": "396b35d47f7a8d761d386a2f0e78a3582c54aa4ab06b51f053056070f00eebb6",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
@@ -1902,6 +3010,20 @@
       "path": "vehicles/think-city/map-mask.png",
       "bytes": 9024,
       "sha256": "12922f576ff666185392eb44e4fa837caa41097e099f3fb1a036e61948f23a54",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/think-city/map-shade.png",
+      "bytes": 2260,
+      "sha256": "8f6da672fe815e3030ec09dd3b62488ef0fa427d3bee8a7b5b3bffc4b1479522",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/think-city/map-light.png",
+      "bytes": 2119,
+      "sha256": "7b2f95bd4d75ead479ca36c03cbfd60fe5a62253678803b00ec957532a7ebb0c",
       "width": 100,
       "height": 100
      }
@@ -1944,8 +3066,8 @@
     "side": {
      "image": {
       "path": "vehicles/volkswagen-e-up/side-image.png",
-      "bytes": 146838,
-      "sha256": "c7bcd417e2ffc4e198175391016c7fe4be12fdcbcb1e1f0f0b3962ef18b8c55e",
+      "bytes": 140199,
+      "sha256": "761763352c7fdf042b81f9454aa84dfc355370b478f61c8e9aa134088d25a84a",
       "width": 600,
       "height": 300
      },
@@ -1955,13 +3077,27 @@
       "sha256": "3bde557c787f2f192cfc3c3f6cd92e2a57069233d89de12bf330c56a6040a2b2",
       "width": 600,
       "height": 300
+     },
+     "shade": {
+      "path": "vehicles/volkswagen-e-up/side-shade.png",
+      "bytes": 30934,
+      "sha256": "2211dde0a9b379360eb08b188bd2a635a6e27177d6f13cf728b12fd43f6ea808",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/volkswagen-e-up/side-light.png",
+      "bytes": 28451,
+      "sha256": "d35fe562de8675ff7e7e2ec0225228aa95914207598eebb3b54d2a90259b8404",
+      "width": 600,
+      "height": 300
      }
     },
     "top": {
      "image": {
       "path": "vehicles/volkswagen-e-up/top-image.png",
-      "bytes": 118415,
-      "sha256": "9aa67417a03bf1774d86bffe7d2a0dbb34814d64aac443b44a7db1df82d2ca18",
+      "bytes": 109076,
+      "sha256": "ac3fce3a679325db9d99cb2a56be841ea0da1608bd430ebdd38ee06f7acf0eb0",
       "width": 300,
       "height": 600
      },
@@ -1971,13 +3107,27 @@
       "sha256": "0a7095ed247b6fbfd662c29329fd37a9cf89a9b20ffccaf8f65ae2c797d6ed12",
       "width": 300,
       "height": 600
+     },
+     "shade": {
+      "path": "vehicles/volkswagen-e-up/top-shade.png",
+      "bytes": 36484,
+      "sha256": "8f833735466fde03da6d41ac19286ddb1c7d75489ae697cb6c63fc336546716f",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/volkswagen-e-up/top-light.png",
+      "bytes": 29959,
+      "sha256": "d590e6a6761e032cd8352a686f4a7bdd58527bb64d0426d4d50adb9703a028d0",
+      "width": 300,
+      "height": 600
      }
     },
     "map": {
      "image": {
       "path": "vehicles/volkswagen-e-up/map-image.png",
-      "bytes": 10873,
-      "sha256": "4d6973d270a96bbebc8af3003ca8daf8cdaf4aef27060db1bdbc40ff1d8fc48e",
+      "bytes": 7901,
+      "sha256": "6b486939d63de0c7bb19c5c297d41b106f64d9a90b3c87a167186e281c268205",
       "width": 100,
       "height": 100
      },
@@ -1985,6 +3135,20 @@
       "path": "vehicles/volkswagen-e-up/map-mask.png",
       "bytes": 9513,
       "sha256": "e8b21ac648a19656658b7040f66033256862c943602ac8c27c02d6f534e82bd2",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/volkswagen-e-up/map-shade.png",
+      "bytes": 2660,
+      "sha256": "b7854be9a32c20270db8ae354c1902c34b63c96225d81abd5a3acc9d35ee2499",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/volkswagen-e-up/map-light.png",
+      "bytes": 2020,
+      "sha256": "e0b40ae84b15441de6d5aa07cb03b1edb5d8598c412fd7523a196f537d50a699",
       "width": 100,
       "height": 100
      }
