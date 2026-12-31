@@ -1,6 +1,6 @@
 # Contributing
 
-Send a pull request. Only add artwork that you made or have the right to share.
+Send a pull request. Only add artwork that you made or have the right to share. Code and panels are accepted under the MIT licence.
 
 ## Add a vehicle
 

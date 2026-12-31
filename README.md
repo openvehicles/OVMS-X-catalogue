@@ -43,3 +43,7 @@ A panel is a list of widgets, placed in order at `half` or `full` width. Metrics
 - Ignore widget types and fields you do not know.
 - `version` rises only for a change that an existing app cannot read.
 - Folder and panel names are permanent once published, because apps store them.
+
+## Licence
+
+The code, the panels and the catalogue format are under the [MIT licence](LICENSE). The vehicle pictures are not covered by it: they come from the OVMS-X prototype and their origin is not fully recorded. A car's `credit` field names the source where it is known.
