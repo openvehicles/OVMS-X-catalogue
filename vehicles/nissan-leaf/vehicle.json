@@ -2,5 +2,43 @@
   "name": "Nissan Leaf",
   "types": [
     "NL"
+  ],
+  "paints": [
+    {
+      "name": "Coulis red",
+      "hex": "#a3141c"
+    },
+    {
+      "name": "Deep blue",
+      "hex": "#1f3fa3"
+    },
+    {
+      "name": "Forged bronze",
+      "hex": "#5a4a42"
+    },
+    {
+      "name": "Gun metallic",
+      "hex": "#55575a"
+    },
+    {
+      "name": "Jade frost metallic",
+      "hex": "#a9b59c"
+    },
+    {
+      "name": "Pearl white",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Planet blue",
+      "hex": "#4aa8cf"
+    },
+    {
+      "name": "Super black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Vivid blue",
+      "hex": "#1f78c1"
+    }
   ]
 }

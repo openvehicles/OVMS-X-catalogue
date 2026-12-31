@@ -2,5 +2,23 @@
   "name": "BMW i3",
   "types": [
     "BMWI3"
+  ],
+  "paints": [
+    {
+      "name": "Light blue",
+      "hex": "#2f86ad"
+    },
+    {
+      "name": "Dark blue",
+      "hex": "#1d2947"
+    },
+    {
+      "name": "Grey",
+      "hex": "#5c5550"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    }
   ]
 }

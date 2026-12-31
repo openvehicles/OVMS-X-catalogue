@@ -2,5 +2,31 @@
   "name": "Mitsubishi i-MiEV",
   "types": [
     "MI"
+  ],
+  "paints": [
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Blue",
+      "hex": "#2a93d1"
+    },
+    {
+      "name": "Cherry brown",
+      "hex": "#8c1f55"
+    },
+    {
+      "name": "Cool silver",
+      "hex": "#b4b7bd"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Red",
+      "hex": "#d01f27"
+    }
   ]
 }

@@ -2,5 +2,27 @@
   "name": "Smart ED",
   "types": [
     "SE"
+  ],
+  "paints": [
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Red",
+      "hex": "#a81c26"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Grey",
+      "hex": "#4d4f52"
+    },
+    {
+      "name": "Lava orange",
+      "hex": "#d8561c"
+    }
   ]
 }

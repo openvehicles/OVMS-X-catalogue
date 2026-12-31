@@ -3,5 +3,27 @@
   "types": [
     "KN"
   ],
-  "alternative": true
+  "alternative": true,
+  "paints": [
+    {
+      "name": "Blue",
+      "hex": "#7fb0b4"
+    },
+    {
+      "name": "Grey",
+      "hex": "#5d5a5e"
+    },
+    {
+      "name": "Red",
+      "hex": "#c93426"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Yellow",
+      "hex": "#c5d21d"
+    }
+  ]
 }

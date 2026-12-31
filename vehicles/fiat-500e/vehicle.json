@@ -2,5 +2,11 @@
   "name": "Fiat 500e",
   "types": [
     "FT5E"
+  ],
+  "paints": [
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    }
   ]
 }

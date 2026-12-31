@@ -2,5 +2,23 @@
   "name": "Kia Soul",
   "types": [
     "KS"
+  ],
+  "paints": [
+    {
+      "name": "Caribbean blue",
+      "hex": "#2563b8"
+    },
+    {
+      "name": "Cherry black",
+      "hex": "#231b1c"
+    },
+    {
+      "name": "Clear white",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Titanium silver",
+      "hex": "#8f9194"
+    }
   ]
 }

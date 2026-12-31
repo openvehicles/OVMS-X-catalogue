@@ -2,5 +2,39 @@
   "name": "Opel Ampera",
   "types": [
     "OA"
+  ],
+  "paints": [
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Crystal red",
+      "hex": "#7d1f2b"
+    },
+    {
+      "name": "Cyber grey",
+      "hex": "#4a4c55"
+    },
+    {
+      "name": "Lithium white",
+      "hex": "#e4e2d6"
+    },
+    {
+      "name": "Power blue",
+      "hex": "#2c3f8f"
+    },
+    {
+      "name": "Silver topas",
+      "hex": "#9aa5ad"
+    },
+    {
+      "name": "Sovereign silver",
+      "hex": "#c3c6c9"
+    },
+    {
+      "name": "Summit white",
+      "hex": "#eceeed"
+    }
   ]
 }

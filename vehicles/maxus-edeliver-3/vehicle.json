@@ -2,5 +2,11 @@
   "name": "Maxus eDeliver 3",
   "types": [
     "MED3"
+  ],
+  "paints": [
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    }
   ]
 }

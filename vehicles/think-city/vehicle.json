@@ -2,5 +2,23 @@
   "name": "Think City",
   "types": [
     "TGTC"
+  ],
+  "paints": [
+    {
+      "name": "Bright red",
+      "hex": "#d63a3f"
+    },
+    {
+      "name": "Citrus yellow",
+      "hex": "#e8c51c"
+    },
+    {
+      "name": "Classic black",
+      "hex": "#2a2b2c"
+    },
+    {
+      "name": "Sky blue",
+      "hex": "#2fa6da"
+    }
   ]
 }

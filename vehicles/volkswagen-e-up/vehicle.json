@@ -2,5 +2,31 @@
   "name": "Volkswagen e-up!",
   "types": [
     "VWUP"
+  ],
+  "paints": [
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Blue",
+      "hex": "#5fb4cc"
+    },
+    {
+      "name": "Red",
+      "hex": "#b81e27"
+    },
+    {
+      "name": "Silver",
+      "hex": "#858580"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Yellow",
+      "hex": "#a8982a"
+    }
   ]
 }

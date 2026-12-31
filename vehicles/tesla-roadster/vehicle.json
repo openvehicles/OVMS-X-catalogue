@@ -7,5 +7,63 @@
     "TR2S",
     "TRDM",
     "DEMO"
+  ],
+  "paints": [
+    {
+      "name": "Arctic white",
+      "hex": "#e9ebea"
+    },
+    {
+      "name": "Brilliant yellow",
+      "hex": "#f2b90f"
+    },
+    {
+      "name": "Electric blue",
+      "hex": "#1b78c8"
+    },
+    {
+      "name": "Fusion red",
+      "hex": "#d3151b"
+    },
+    {
+      "name": "Glacier blue",
+      "hex": "#7f93ad"
+    },
+    {
+      "name": "Jet black",
+      "hex": "#141516"
+    },
+    {
+      "name": "Lightning green",
+      "hex": "#3f9a2a"
+    },
+    {
+      "name": "Obsidian black",
+      "hex": "#1b1d21"
+    },
+    {
+      "name": "Racing green",
+      "hex": "#0d4a2e"
+    },
+    {
+      "name": "Radiant red",
+      "hex": "#97141f"
+    },
+    {
+      "name": "Sterling silver",
+      "hex": "#b9bcbf"
+    },
+    {
+      "name": "Thunder grey",
+      "hex": "#5b6068"
+    },
+    {
+      "name": "Twilight blue",
+      "hex": "#15306f"
+    },
+    {
+      "name": "Very orange",
+      "hex": "#e2711d"
+    }
   ]
 }

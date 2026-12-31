@@ -2,5 +2,35 @@
   "name": "Kia Niro",
   "types": [
     "KN"
+  ],
+  "paints": [
+    {
+      "name": "Aurora black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Clear white",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Graphite",
+      "hex": "#55575c"
+    },
+    {
+      "name": "Gravity blue",
+      "hex": "#26364f"
+    },
+    {
+      "name": "Runway red",
+      "hex": "#ad2118"
+    },
+    {
+      "name": "Silky silver",
+      "hex": "#a3a7ab"
+    },
+    {
+      "name": "Snow pearl",
+      "hex": "#dfe1e2"
+    }
   ]
 }

@@ -8,6 +8,24 @@
    "types": [
     "BMWI3"
    ],
+   "paints": [
+    {
+     "name": "Light blue",
+     "hex": "#2f86ad"
+    },
+    {
+     "name": "Dark blue",
+     "hex": "#1d2947"
+    },
+    {
+     "name": "Grey",
+     "hex": "#5c5550"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -82,6 +100,12 @@
     "CBOLTEV",
     "CBOLT"
    ],
+   "paints": [
+    {
+     "name": "Summit white",
+     "hex": "#eceeed"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -139,6 +163,28 @@
    "types": [
     "VA"
    ],
+   "paints": [
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Crystal claret",
+     "hex": "#a81e2c"
+    },
+    {
+     "name": "Silver nitrate",
+     "hex": "#b9bbc0"
+    },
+    {
+     "name": "Urban fresh",
+     "hex": "#c5d0d0"
+    },
+    {
+     "name": "White diamond",
+     "hex": "#e9e6da"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -195,6 +241,12 @@
    "name": "Fiat 500e",
    "types": [
     "FT5E"
+   ],
+   "paints": [
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    }
    ],
    "views": {
     "side": {
@@ -366,6 +418,28 @@
     "KN"
    ],
    "alternative": true,
+   "paints": [
+    {
+     "name": "Blue",
+     "hex": "#7fb0b4"
+    },
+    {
+     "name": "Grey",
+     "hex": "#5d5a5e"
+    },
+    {
+     "name": "Red",
+     "hex": "#c93426"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Yellow",
+     "hex": "#c5d21d"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -422,6 +496,36 @@
    "name": "Kia Niro",
    "types": [
     "KN"
+   ],
+   "paints": [
+    {
+     "name": "Aurora black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Clear white",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Graphite",
+     "hex": "#55575c"
+    },
+    {
+     "name": "Gravity blue",
+     "hex": "#26364f"
+    },
+    {
+     "name": "Runway red",
+     "hex": "#ad2118"
+    },
+    {
+     "name": "Silky silver",
+     "hex": "#a3a7ab"
+    },
+    {
+     "name": "Snow pearl",
+     "hex": "#dfe1e2"
+    }
    ],
    "views": {
     "side": {
@@ -480,6 +584,24 @@
    "types": [
     "KS"
    ],
+   "paints": [
+    {
+     "name": "Caribbean blue",
+     "hex": "#2563b8"
+    },
+    {
+     "name": "Cherry black",
+     "hex": "#231b1c"
+    },
+    {
+     "name": "Clear white",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Titanium silver",
+     "hex": "#8f9194"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -536,6 +658,12 @@
    "name": "Maxus eDeliver 3",
    "types": [
     "MED3"
+   ],
+   "paints": [
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    }
    ],
    "views": {
     "side": {
@@ -597,6 +725,28 @@
     "MGB",
     "MGD"
    ],
+   "paints": [
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Blue",
+     "hex": "#245f9e"
+    },
+    {
+     "name": "Light blue",
+     "hex": "#5a9cc0"
+    },
+    {
+     "name": "Red",
+     "hex": "#b51c2a"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -653,6 +803,32 @@
    "name": "Mitsubishi i-MiEV",
    "types": [
     "MI"
+   ],
+   "paints": [
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Blue",
+     "hex": "#2a93d1"
+    },
+    {
+     "name": "Cherry brown",
+     "hex": "#8c1f55"
+    },
+    {
+     "name": "Cool silver",
+     "hex": "#b4b7bd"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Red",
+     "hex": "#d01f27"
+    }
    ],
    "views": {
     "side": {
@@ -712,6 +888,12 @@
     "NL"
    ],
    "alternative": true,
+   "paints": [
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -768,6 +950,44 @@
    "name": "Nissan Leaf",
    "types": [
     "NL"
+   ],
+   "paints": [
+    {
+     "name": "Coulis red",
+     "hex": "#a3141c"
+    },
+    {
+     "name": "Deep blue",
+     "hex": "#1f3fa3"
+    },
+    {
+     "name": "Forged bronze",
+     "hex": "#5a4a42"
+    },
+    {
+     "name": "Gun metallic",
+     "hex": "#55575a"
+    },
+    {
+     "name": "Jade frost metallic",
+     "hex": "#a9b59c"
+    },
+    {
+     "name": "Pearl white",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Planet blue",
+     "hex": "#4aa8cf"
+    },
+    {
+     "name": "Super black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Vivid blue",
+     "hex": "#1f78c1"
+    }
    ],
    "views": {
     "side": {
@@ -842,6 +1062,40 @@
    "types": [
     "OA"
    ],
+   "paints": [
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Crystal red",
+     "hex": "#7d1f2b"
+    },
+    {
+     "name": "Cyber grey",
+     "hex": "#4a4c55"
+    },
+    {
+     "name": "Lithium white",
+     "hex": "#e4e2d6"
+    },
+    {
+     "name": "Power blue",
+     "hex": "#2c3f8f"
+    },
+    {
+     "name": "Silver topas",
+     "hex": "#9aa5ad"
+    },
+    {
+     "name": "Sovereign silver",
+     "hex": "#c3c6c9"
+    },
+    {
+     "name": "Summit white",
+     "hex": "#eceeed"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -900,6 +1154,32 @@
     "RZ"
    ],
    "alternative": true,
+   "paints": [
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Blue",
+     "hex": "#3c5f7d"
+    },
+    {
+     "name": "Brown",
+     "hex": "#4b3d30"
+    },
+    {
+     "name": "Grey",
+     "hex": "#6c7271"
+    },
+    {
+     "name": "Red",
+     "hex": "#b3202a"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -1072,6 +1352,28 @@
    "types": [
     "SE"
    ],
+   "paints": [
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Red",
+     "hex": "#a81c26"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Grey",
+     "hex": "#4d4f52"
+    },
+    {
+     "name": "Lava orange",
+     "hex": "#d8561c"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -1186,6 +1488,28 @@
    "types": [
     "TS"
    ],
+   "paints": [
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Blue",
+     "hex": "#1e4fc4"
+    },
+    {
+     "name": "Red",
+     "hex": "#b31a1e"
+    },
+    {
+     "name": "Silver",
+     "hex": "#6f7278"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -1242,6 +1566,28 @@
    "name": "Tesla Model X",
    "types": [
     "TX"
+   ],
+   "paints": [
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Blue",
+     "hex": "#1e4fc4"
+    },
+    {
+     "name": "Red",
+     "hex": "#b31a1e"
+    },
+    {
+     "name": "Silver",
+     "hex": "#6f7278"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    }
    ],
    "views": {
     "side": {
@@ -1362,6 +1708,64 @@
     "TRDM",
     "DEMO"
    ],
+   "paints": [
+    {
+     "name": "Arctic white",
+     "hex": "#e9ebea"
+    },
+    {
+     "name": "Brilliant yellow",
+     "hex": "#f2b90f"
+    },
+    {
+     "name": "Electric blue",
+     "hex": "#1b78c8"
+    },
+    {
+     "name": "Fusion red",
+     "hex": "#d3151b"
+    },
+    {
+     "name": "Glacier blue",
+     "hex": "#7f93ad"
+    },
+    {
+     "name": "Jet black",
+     "hex": "#141516"
+    },
+    {
+     "name": "Lightning green",
+     "hex": "#3f9a2a"
+    },
+    {
+     "name": "Obsidian black",
+     "hex": "#1b1d21"
+    },
+    {
+     "name": "Racing green",
+     "hex": "#0d4a2e"
+    },
+    {
+     "name": "Radiant red",
+     "hex": "#97141f"
+    },
+    {
+     "name": "Sterling silver",
+     "hex": "#b9bcbf"
+    },
+    {
+     "name": "Thunder grey",
+     "hex": "#5b6068"
+    },
+    {
+     "name": "Twilight blue",
+     "hex": "#15306f"
+    },
+    {
+     "name": "Very orange",
+     "hex": "#e2711d"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -1435,6 +1839,24 @@
    "types": [
     "TGTC"
    ],
+   "paints": [
+    {
+     "name": "Bright red",
+     "hex": "#d63a3f"
+    },
+    {
+     "name": "Citrus yellow",
+     "hex": "#e8c51c"
+    },
+    {
+     "name": "Classic black",
+     "hex": "#2a2b2c"
+    },
+    {
+     "name": "Sky blue",
+     "hex": "#2fa6da"
+    }
+   ],
    "views": {
     "side": {
      "image": {
@@ -1491,6 +1913,32 @@
    "name": "Volkswagen e-up!",
    "types": [
     "VWUP"
+   ],
+   "paints": [
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Blue",
+     "hex": "#5fb4cc"
+    },
+    {
+     "name": "Red",
+     "hex": "#b81e27"
+    },
+    {
+     "name": "Silver",
+     "hex": "#858580"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Yellow",
+     "hex": "#a8982a"
+    }
    ],
    "views": {
     "side": {

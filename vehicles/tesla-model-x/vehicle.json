@@ -2,5 +2,27 @@
   "name": "Tesla Model X",
   "types": [
     "TX"
+  ],
+  "paints": [
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Blue",
+      "hex": "#1e4fc4"
+    },
+    {
+      "name": "Red",
+      "hex": "#b31a1e"
+    },
+    {
+      "name": "Silver",
+      "hex": "#6f7278"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    }
   ]
 }

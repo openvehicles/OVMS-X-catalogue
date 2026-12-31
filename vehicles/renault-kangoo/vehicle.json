@@ -3,5 +3,31 @@
   "types": [
     "RZ"
   ],
-  "alternative": true
+  "alternative": true,
+  "paints": [
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Blue",
+      "hex": "#3c5f7d"
+    },
+    {
+      "name": "Brown",
+      "hex": "#4b3d30"
+    },
+    {
+      "name": "Grey",
+      "hex": "#6c7271"
+    },
+    {
+      "name": "Red",
+      "hex": "#b3202a"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    }
+  ]
 }

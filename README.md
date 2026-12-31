@@ -34,6 +34,8 @@ The `hero` mask carries more: green is the light on the paint, red is the reflec
 
 `types` are the codes a car reports in the metric `v.type`. The app looks for an exact match, then for the longest code that the reported type starts with, and otherwise shows the `generic` car. A car marked `alternative` shares its code with another one. The owner can choose it, but the app never picks it by itself.
 
+`paints` lists the factory colours, with approximate screen values: a picture cannot show metallic paint exactly. Most names come from the pictures of the older Android and iOS apps. Corrections are welcome.
+
 ## Panels
 
 A panel is a list of widgets, placed in order at `half` or `full` width. Metrics have their standard OVMS names. A panel without `types` suits any car. The app copies a panel when the user adds it, so later changes here do not alter it.

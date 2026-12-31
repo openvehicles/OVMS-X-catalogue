@@ -2,5 +2,27 @@
   "name": "Chevrolet Volt",
   "types": [
     "VA"
+  ],
+  "paints": [
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Crystal claret",
+      "hex": "#a81e2c"
+    },
+    {
+      "name": "Silver nitrate",
+      "hex": "#b9bbc0"
+    },
+    {
+      "name": "Urban fresh",
+      "hex": "#c5d0d0"
+    },
+    {
+      "name": "White diamond",
+      "hex": "#e9e6da"
+    }
   ]
 }

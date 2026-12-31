@@ -3,5 +3,11 @@
   "types": [
     "NL"
   ],
-  "alternative": true
+  "alternative": true,
+  "paints": [
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    }
+  ]
 }

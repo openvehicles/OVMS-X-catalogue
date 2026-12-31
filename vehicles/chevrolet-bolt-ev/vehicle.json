@@ -3,5 +3,11 @@
   "types": [
     "CBOLTEV",
     "CBOLT"
+  ],
+  "paints": [
+    {
+      "name": "Summit white",
+      "hex": "#eceeed"
+    }
   ]
 }

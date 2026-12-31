@@ -5,5 +5,27 @@
     "MGA",
     "MGB",
     "MGD"
+  ],
+  "paints": [
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Blue",
+      "hex": "#245f9e"
+    },
+    {
+      "name": "Light blue",
+      "hex": "#5a9cc0"
+    },
+    {
+      "name": "Red",
+      "hex": "#b51c2a"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    }
   ]
 }
