@@ -10,19 +10,32 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 problems = []
 
 
+def webp_size(data):
+    if data[12:16] == b"VP8X":
+        return 1 + int.from_bytes(data[24:27], "little"), 1 + int.from_bytes(data[27:30], "little")
+    if data[12:16] == b"VP8L":
+        bits = int.from_bytes(data[21:25], "little")
+        return 1 + (bits & 0x3FFF), 1 + (bits >> 14 & 0x3FFF)
+    sys.exit("a hero picture needs transparency")
+
+
 def entry(path):
     data = path.read_bytes()
     out = {"path": path.relative_to(ROOT).as_posix(), "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
     if path.suffix == ".png":
         out["width"], out["height"] = struct.unpack(">II", data[16:24])
+    if path.suffix == ".webp":
+        out["width"], out["height"] = webp_size(data)
     return out
 
 
 vehicles, owner = [], {}
 for folder in sorted(p for p in (ROOT / "vehicles").iterdir() if p.is_dir()):
     car = {"id": folder.name, **json.loads((folder / "vehicle.json").read_text(encoding="utf-8")), "views": {}}
-    for view in ("side", "top", "map"):
-        files = {part: folder / f"{view}-{part}.png" for part in ("image", "mask")}
+    for view in ("side", "top", "map", "hero"):
+        files = {part: folder / f"{view}-{part}.{'webp' if view == 'hero' else 'png'}" for part in ("image", "mask")}
+        if view == "hero" and not any(f.exists() for f in files.values()):
+            continue
         missing = [f.name for f in files.values() if not f.exists()]
         if missing:
             problems.append(f"{folder.name}: missing {', '.join(missing)}")

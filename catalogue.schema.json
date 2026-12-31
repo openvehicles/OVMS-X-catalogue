@@ -73,6 +73,10 @@
               },
               "map": {
                 "$ref": "#/$defs/view"
+              },
+              "hero": {
+                "$ref": "#/$defs/view",
+                "description": "Optional sharp picture for the main screen. In its mask, green is the light on the paint and red is the reflection."
               }
             }
           },

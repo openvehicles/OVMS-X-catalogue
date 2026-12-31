@@ -58,7 +58,7 @@ async function start() {
     card.append(views, make('b', v.name), make('p', v.id + (v.alternative ? ', alternative' : '')), make('code', v.types.join(', ') || 'shown when no code matches'))
     if (v.credit) card.append(make('p', v.credit))
     document.querySelector('#vehicles').append(card)
-    for (const [name, view] of Object.entries(v.views)) {
+    for (const [name, view] of Object.entries(v.views).filter(([name]) => name !== "hero")) {
       const canvas = Object.assign(make('canvas', '', name), { width: view.image.width, height: view.image.height })
       views.append(canvas)
       const [image, mask] = await Promise.all([load(view.image), load(view.mask)])

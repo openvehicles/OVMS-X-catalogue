@@ -56,6 +56,22 @@
       "width": 100,
       "height": 100
      }
+    },
+    "hero": {
+     "image": {
+      "path": "vehicles/bmw-i3/hero-image.webp",
+      "bytes": 127818,
+      "sha256": "8e661b748e9702f815d79f8a6b68e65ba417695bab555e6d3c5e8a92ac7f1ef5",
+      "width": 1100,
+      "height": 728
+     },
+     "mask": {
+      "path": "vehicles/bmw-i3/hero-mask.webp",
+      "bytes": 216982,
+      "sha256": "098dfe06954e136aa5e8da12e61001ee16b70899f4bbb8816526cbf772a61ed5",
+      "width": 1100,
+      "height": 728
+     }
     }
    }
   },
@@ -801,6 +817,22 @@
       "width": 100,
       "height": 100
      }
+    },
+    "hero": {
+     "image": {
+      "path": "vehicles/nissan-leaf/hero-image.webp",
+      "bytes": 94526,
+      "sha256": "c9d7f678831c30c524ef26386d44c5baac809c34dab78ff59ccdaf8a1c15e48c",
+      "width": 1100,
+      "height": 657
+     },
+     "mask": {
+      "path": "vehicles/nissan-leaf/hero-mask.webp",
+      "bytes": 282042,
+      "sha256": "f483244e97f942caad529ef1e6dafb65208cc12888982352f6c5159fad75de07",
+      "width": 1100,
+      "height": 657
+     }
     }
    }
   },
@@ -1377,6 +1409,22 @@
       "sha256": "f2bbe0d89e48299a301651c9058925859b7d15bd129d1710da1c7b0374f0d8d2",
       "width": 100,
       "height": 100
+     }
+    },
+    "hero": {
+     "image": {
+      "path": "vehicles/tesla-roadster/hero-image.webp",
+      "bytes": 120046,
+      "sha256": "b74ac42f084fcf287df60c33f342514aee37414cb86bdc461c616e57ad5da725",
+      "width": 1100,
+      "height": 592
+     },
+     "mask": {
+      "path": "vehicles/tesla-roadster/hero-mask.webp",
+      "bytes": 231582,
+      "sha256": "49631c30dee5016dd068fd3b35b82496cd5745e5cd0dfa825c1475edacdfa429",
+      "width": 1100,
+      "height": 592
      }
     }
    }

@@ -19,15 +19,18 @@ To add or change something, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Vehicles
 
-Each car has three views, each with a picture and a mask of the same size.
+Each car has three views, and may have a fourth, each with a picture and a mask of the same size.
 
 | View | Usual size | Used for |
 |:--|:--|:--|
 | `side` | 600 x 300 | Main picture |
 | `top` | 300 x 600 | Tyres, doors and other status from above |
 | `map` | 100 x 100 | Map marker |
+| `hero` | 1100 wide, WebP | Optional. The main screen shows it instead of `side` |
 
 The mask holds only the painted panels, in grey, and is transparent elsewhere. The app tints the mask with the owner's colour and draws it over the picture.
+
+The `hero` mask carries more: green is the light on the paint, red is the reflection. With a paint `p` (each channel 0 to 1), `lum = 0.3r + 0.59g + 0.11b` and `lift = 0.1 + 0.25 (1 - lum)`, a channel is `(1.4p + 0.143 lift) green + (1 + lift)(0.55 + 0.45 lum) red`. This keeps reflections white on any colour.
 
 `types` are the codes a car reports in the metric `v.type`. The app looks for an exact match, then for the longest code that the reported type starts with, and otherwise shows the `generic` car. A car marked `alternative` shares its code with another one. The owner can choose it, but the app never picks it by itself.
 
@@ -46,4 +49,4 @@ A panel is a list of widgets, placed in order at `half` or `full` width. Metrics
 
 ## Licence
 
-The code, the panels and the catalogue format are under the [MIT licence](LICENSE). The vehicle pictures are not covered by it: they come from the OVMS-X prototype and their origin is not fully recorded. A car's `credit` field names the source where it is known.
+The code, the panels and the catalogue format are under the [MIT licence](LICENSE). The vehicle pictures are not covered by it: they come from the OVMS-X prototype and their origin is not fully recorded. The `hero` pictures are AI-generated renders made for this project. A car's `credit` field names the source where it is known.
