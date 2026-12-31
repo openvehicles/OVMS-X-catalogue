@@ -213,16 +213,24 @@
           "enum": [
             "speedometer",
             "gauge",
-            "battery",
+            "ring",
+            "power",
+            "compass",
             "value",
             "bar",
+            "battery",
+            "thermometer",
             "list",
             "history",
             "barchart",
-            "status",
+            "charging",
+            "doors",
             "tyres",
+            "status",
             "map",
-            "button"
+            "signal",
+            "button",
+            "heading"
           ]
         },
         "size": {

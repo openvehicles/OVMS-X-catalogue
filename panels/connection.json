@@ -1,0 +1,32 @@
+{
+  "name": "Connection",
+  "description": "Phone signal, satellites and position",
+  "widgets": [
+    {
+      "type": "signal",
+      "size": "half"
+    },
+    {
+      "type": "compass",
+      "size": "half"
+    },
+    {
+      "type": "status",
+      "metrics": [
+        "v.p.gpslock"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "value",
+      "metrics": [
+        "v.p.satcount"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "map",
+      "size": "full"
+    }
+  ]
+}

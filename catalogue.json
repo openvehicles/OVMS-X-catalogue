@@ -1996,19 +1996,53 @@
   {
    "id": "battery",
    "name": "Battery",
-   "description": "Charge, cells and voltage",
+   "description": "Charge, health, cells and temperatures",
    "widgets": [
     {
-     "type": "battery",
+     "type": "ring",
      "metrics": [
       "v.b.soc"
+     ],
+     "size": "full",
+     "min": 0,
+     "max": 100
+    },
+    {
+     "type": "history",
+     "metrics": [
+      "v.b.soc"
+     ],
+     "size": "full",
+     "span": "7d"
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.b.soh"
      ],
      "size": "half"
     },
     {
      "type": "value",
      "metrics": [
-      "v.b.12v.voltage"
+      "v.b.voltage"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "thermometer",
+     "metrics": [
+      "v.b.temp"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 60,
+     "warn": 48
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.b.cac"
      ],
      "size": "half"
     },
@@ -2022,95 +2056,21 @@
     {
      "type": "history",
      "metrics": [
-      "v.b.voltage"
+      "v.b.temp"
      ],
      "size": "full",
-     "span": "1h"
-    },
-    {
-     "type": "bar",
-     "metrics": [
-      "v.b.p.temp.max"
-     ],
-     "size": "half",
-     "min": 0,
-     "max": 60,
-     "warn": 48
-    },
-    {
-     "type": "bar",
-     "metrics": [
-      "v.b.p.temp.min"
-     ],
-     "size": "half",
-     "min": 0,
-     "max": 60
+     "span": "7d"
     }
    ]
   },
   {
-   "id": "charge",
-   "name": "Charge",
-   "description": "Power, energy added and controls",
+   "id": "car",
+   "name": "Car",
+   "description": "Doors, locks, tyres and climate",
    "widgets": [
     {
-     "type": "gauge",
-     "metrics": [
-      "v.c.power"
-     ],
-     "size": "full",
-     "min": 0,
-     "max": 22
-    },
-    {
-     "type": "battery",
-     "metrics": [
-      "v.b.soc"
-     ],
-     "size": "half"
-    },
-    {
-     "type": "value",
-     "metrics": [
-      "v.c.kwh"
-     ],
-     "size": "half"
-    },
-    {
-     "type": "history",
-     "metrics": [
-      "v.b.soc"
-     ],
-     "size": "full",
-     "span": "24h"
-    },
-    {
-     "type": "button",
-     "label": "Charge now",
-     "command": "charge start",
-     "size": "half"
-    },
-    {
-     "type": "button",
-     "label": "Stop charging",
-     "command": "charge stop",
-     "size": "half"
-    }
-   ]
-  },
-  {
-   "id": "comfort",
-   "name": "Comfort",
-   "description": "Cabin, doors, climate and tyres",
-   "widgets": [
-    {
-     "type": "gauge",
-     "metrics": [
-      "v.e.cabintemp"
-     ],
-     "size": "full",
-     "min": 0,
-     "max": 50
+     "type": "doors",
+     "size": "full"
     },
     {
      "type": "status",
@@ -2131,16 +2091,114 @@
      "size": "full"
     },
     {
+     "type": "thermometer",
+     "metrics": [
+      "v.e.cabintemp"
+     ],
+     "size": "half",
+     "min": -10,
+     "max": 50
+    },
+    {
+     "type": "thermometer",
+     "metrics": [
+      "v.e.temp"
+     ],
+     "size": "half",
+     "min": -20,
+     "max": 50
+    },
+    {
      "type": "button",
+     "size": "half",
      "label": "Climate on",
-     "command": "climatecontrol on",
+     "command": "climatecontrol on"
+    },
+    {
+     "type": "button",
+     "size": "half",
+     "label": "Climate off",
+     "command": "climatecontrol off"
+    }
+   ]
+  },
+  {
+   "id": "charge",
+   "name": "Charge",
+   "description": "Charging now, the last day and controls",
+   "widgets": [
+    {
+     "type": "charging",
+     "size": "full"
+    },
+    {
+     "type": "history",
+     "metrics": [
+      "v.b.soc"
+     ],
+     "size": "full",
+     "span": "24h"
+    },
+    {
+     "type": "gauge",
+     "metrics": [
+      "v.c.power"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 22
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.c.kwh"
+     ],
      "size": "half"
     },
     {
      "type": "button",
-     "label": "Wake",
-     "command": "wakeup",
+     "size": "half",
+     "label": "Charge now",
+     "command": "charge start"
+    },
+    {
+     "type": "button",
+     "size": "half",
+     "label": "Stop charging",
+     "command": "charge stop"
+    }
+   ]
+  },
+  {
+   "id": "connection",
+   "name": "Connection",
+   "description": "Phone signal, satellites and position",
+   "widgets": [
+    {
+     "type": "signal",
      "size": "half"
+    },
+    {
+     "type": "compass",
+     "size": "half"
+    },
+    {
+     "type": "status",
+     "metrics": [
+      "v.p.gpslock"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.p.satcount"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "map",
+     "size": "full"
     }
    ]
   },
@@ -2160,14 +2218,29 @@
      "warn": 130
     },
     {
-     "type": "gauge",
+     "type": "power",
      "metrics": [
       "v.b.power"
      ],
-     "size": "half",
+     "size": "full",
      "min": -60,
-     "max": 240,
-     "warn": 200
+     "max": 200
+    },
+    {
+     "type": "ring",
+     "metrics": [
+      "v.b.soc"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 100
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.b.range.est"
+     ],
+     "size": "half"
     },
     {
      "type": "bar",
@@ -2179,7 +2252,11 @@
      "max": 340
     },
     {
-     "type": "bar",
+     "type": "compass",
+     "size": "half"
+    },
+    {
+     "type": "thermometer",
      "metrics": [
       "v.b.temp"
      ],
@@ -2189,7 +2266,7 @@
      "warn": 48
     },
     {
-     "type": "bar",
+     "type": "thermometer",
      "metrics": [
       "v.m.temp"
      ],
@@ -2373,6 +2450,20 @@
     {
      "type": "value",
      "metrics": [
+      "v.p.odometer"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.p.trip"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "value",
+     "metrics": [
       "v.b.range.est"
      ],
      "size": "half"
@@ -2381,6 +2472,58 @@
      "type": "value",
      "metrics": [
       "v.b.consumption"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "history",
+     "metrics": [
+      "v.b.range.est"
+     ],
+     "size": "full",
+     "span": "7d"
+    }
+   ]
+  },
+  {
+   "id": "twelve-volt",
+   "name": "12 volt",
+   "description": "The small battery, over a day and a month",
+   "widgets": [
+    {
+     "type": "value",
+     "metrics": [
+      "v.b.12v.voltage"
+     ],
+     "size": "full"
+    },
+    {
+     "type": "history",
+     "metrics": [
+      "v.b.12v.voltage"
+     ],
+     "size": "full",
+     "span": "24h"
+    },
+    {
+     "type": "history",
+     "metrics": [
+      "v.b.12v.voltage"
+     ],
+     "size": "full",
+     "span": "30d"
+    },
+    {
+     "type": "value",
+     "metrics": [
+      "v.b.12v.current"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "status",
+     "metrics": [
+      "v.e.charging12v"
      ],
      "size": "half"
     }

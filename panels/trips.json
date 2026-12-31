@@ -17,6 +17,20 @@
     {
       "type": "value",
       "metrics": [
+        "v.p.odometer"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "value",
+      "metrics": [
+        "v.p.trip"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "value",
+      "metrics": [
         "v.b.range.est"
       ],
       "size": "half"
@@ -27,6 +41,14 @@
         "v.b.consumption"
       ],
       "size": "half"
+    },
+    {
+      "type": "history",
+      "metrics": [
+        "v.b.range.est"
+      ],
+      "size": "full",
+      "span": "7d"
     }
   ]
 }

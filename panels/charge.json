@@ -1,29 +1,10 @@
 {
   "name": "Charge",
-  "description": "Power, energy added and controls",
+  "description": "Charging now, the last day and controls",
   "widgets": [
     {
-      "type": "gauge",
-      "metrics": [
-        "v.c.power"
-      ],
-      "size": "full",
-      "min": 0,
-      "max": 22
-    },
-    {
-      "type": "battery",
-      "metrics": [
-        "v.b.soc"
-      ],
-      "size": "half"
-    },
-    {
-      "type": "value",
-      "metrics": [
-        "v.c.kwh"
-      ],
-      "size": "half"
+      "type": "charging",
+      "size": "full"
     },
     {
       "type": "history",
@@ -34,16 +15,32 @@
       "span": "24h"
     },
     {
-      "type": "button",
-      "label": "Charge now",
-      "command": "charge start",
+      "type": "gauge",
+      "metrics": [
+        "v.c.power"
+      ],
+      "size": "half",
+      "min": 0,
+      "max": 22
+    },
+    {
+      "type": "value",
+      "metrics": [
+        "v.c.kwh"
+      ],
       "size": "half"
     },
     {
       "type": "button",
+      "size": "half",
+      "label": "Charge now",
+      "command": "charge start"
+    },
+    {
+      "type": "button",
+      "size": "half",
       "label": "Stop charging",
-      "command": "charge stop",
-      "size": "half"
+      "command": "charge stop"
     }
   ]
 }

@@ -1,18 +1,52 @@
 {
   "name": "Battery",
-  "description": "Charge, cells and voltage",
+  "description": "Charge, health, cells and temperatures",
   "widgets": [
     {
-      "type": "battery",
+      "type": "ring",
       "metrics": [
         "v.b.soc"
+      ],
+      "size": "full",
+      "min": 0,
+      "max": 100
+    },
+    {
+      "type": "history",
+      "metrics": [
+        "v.b.soc"
+      ],
+      "size": "full",
+      "span": "7d"
+    },
+    {
+      "type": "value",
+      "metrics": [
+        "v.b.soh"
       ],
       "size": "half"
     },
     {
       "type": "value",
       "metrics": [
-        "v.b.12v.voltage"
+        "v.b.voltage"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "thermometer",
+      "metrics": [
+        "v.b.temp"
+      ],
+      "size": "half",
+      "min": 0,
+      "max": 60,
+      "warn": 48
+    },
+    {
+      "type": "value",
+      "metrics": [
+        "v.b.cac"
       ],
       "size": "half"
     },
@@ -26,29 +60,10 @@
     {
       "type": "history",
       "metrics": [
-        "v.b.voltage"
+        "v.b.temp"
       ],
       "size": "full",
-      "span": "1h"
-    },
-    {
-      "type": "bar",
-      "metrics": [
-        "v.b.p.temp.max"
-      ],
-      "size": "half",
-      "min": 0,
-      "max": 60,
-      "warn": 48
-    },
-    {
-      "type": "bar",
-      "metrics": [
-        "v.b.p.temp.min"
-      ],
-      "size": "half",
-      "min": 0,
-      "max": 60
+      "span": "7d"
     }
   ]
 }

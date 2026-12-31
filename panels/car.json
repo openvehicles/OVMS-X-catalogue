@@ -1,0 +1,58 @@
+{
+  "name": "Car",
+  "description": "Doors, locks, tyres and climate",
+  "widgets": [
+    {
+      "type": "doors",
+      "size": "full"
+    },
+    {
+      "type": "status",
+      "metrics": [
+        "v.e.locked"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "status",
+      "metrics": [
+        "v.e.hvac"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "tyres",
+      "size": "full"
+    },
+    {
+      "type": "thermometer",
+      "metrics": [
+        "v.e.cabintemp"
+      ],
+      "size": "half",
+      "min": -10,
+      "max": 50
+    },
+    {
+      "type": "thermometer",
+      "metrics": [
+        "v.e.temp"
+      ],
+      "size": "half",
+      "min": -20,
+      "max": 50
+    },
+    {
+      "type": "button",
+      "size": "half",
+      "label": "Climate on",
+      "command": "climatecontrol on"
+    },
+    {
+      "type": "button",
+      "size": "half",
+      "label": "Climate off",
+      "command": "climatecontrol off"
+    }
+  ]
+}

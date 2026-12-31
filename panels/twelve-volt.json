@@ -1,0 +1,43 @@
+{
+  "name": "12 volt",
+  "description": "The small battery, over a day and a month",
+  "widgets": [
+    {
+      "type": "value",
+      "metrics": [
+        "v.b.12v.voltage"
+      ],
+      "size": "full"
+    },
+    {
+      "type": "history",
+      "metrics": [
+        "v.b.12v.voltage"
+      ],
+      "size": "full",
+      "span": "24h"
+    },
+    {
+      "type": "history",
+      "metrics": [
+        "v.b.12v.voltage"
+      ],
+      "size": "full",
+      "span": "30d"
+    },
+    {
+      "type": "value",
+      "metrics": [
+        "v.b.12v.current"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "status",
+      "metrics": [
+        "v.e.charging12v"
+      ],
+      "size": "half"
+    }
+  ]
+}
