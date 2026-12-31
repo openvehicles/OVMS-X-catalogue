@@ -60,17 +60,17 @@
     "hero": {
      "image": {
       "path": "vehicles/bmw-i3/hero-image.webp",
-      "bytes": 127818,
-      "sha256": "8e661b748e9702f815d79f8a6b68e65ba417695bab555e6d3c5e8a92ac7f1ef5",
-      "width": 1100,
-      "height": 728
+      "bytes": 86764,
+      "sha256": "41caeda7636f8ce82616601daa9cffb8b1e707f58ac02486ae0e05036a82495e",
+      "width": 1095,
+      "height": 623
      },
      "mask": {
       "path": "vehicles/bmw-i3/hero-mask.webp",
-      "bytes": 216982,
-      "sha256": "098dfe06954e136aa5e8da12e61001ee16b70899f4bbb8816526cbf772a61ed5",
-      "width": 1100,
-      "height": 728
+      "bytes": 213604,
+      "sha256": "470871906454b044f701b3a68d2f4da16a053140fe9c809e5d5a56efa109cf55",
+      "width": 1095,
+      "height": 623
      }
     }
    }
@@ -821,17 +821,17 @@
     "hero": {
      "image": {
       "path": "vehicles/nissan-leaf/hero-image.webp",
-      "bytes": 94526,
-      "sha256": "c9d7f678831c30c524ef26386d44c5baac809c34dab78ff59ccdaf8a1c15e48c",
+      "bytes": 81540,
+      "sha256": "64cb17ca2b509003d13114f779827058ced38d4e03446fb1ee553838bfff4f32",
       "width": 1100,
-      "height": 657
+      "height": 580
      },
      "mask": {
       "path": "vehicles/nissan-leaf/hero-mask.webp",
-      "bytes": 282042,
-      "sha256": "f483244e97f942caad529ef1e6dafb65208cc12888982352f6c5159fad75de07",
+      "bytes": 274176,
+      "sha256": "03c1b7312032f65f2241ee891b73eee68ca691e1330e02b913d228d3fe72a299",
       "width": 1100,
-      "height": 657
+      "height": 580
      }
     }
    }
@@ -1414,17 +1414,17 @@
     "hero": {
      "image": {
       "path": "vehicles/tesla-roadster/hero-image.webp",
-      "bytes": 120046,
-      "sha256": "b74ac42f084fcf287df60c33f342514aee37414cb86bdc461c616e57ad5da725",
-      "width": 1100,
-      "height": 592
+      "bytes": 69240,
+      "sha256": "c03b4adebe65137fb235a8cbd3ac76e137e98cadf195ddfd08d64094d35f5b2f",
+      "width": 1096,
+      "height": 495
      },
      "mask": {
       "path": "vehicles/tesla-roadster/hero-mask.webp",
-      "bytes": 231582,
-      "sha256": "49631c30dee5016dd068fd3b35b82496cd5745e5cd0dfa825c1475edacdfa429",
-      "width": 1100,
-      "height": 592
+      "bytes": 213450,
+      "sha256": "2d7a91eb9967f0e762b9b76abb1730f80c641b40b32da7b0723c4d93571317d4",
+      "width": 1096,
+      "height": 495
      }
     }
    }
