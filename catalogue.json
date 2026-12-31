@@ -2261,8 +2261,8 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-model-3/side-image.png",
-      "bytes": 185041,
-      "sha256": "7df870e1b2da220362759675888b223081bae5aa81ae25a6577ee03450edecbb",
+      "bytes": 185761,
+      "sha256": "a691501ab04f0314dc6ff9d4805de6766207dc15aa3fcde440e05dc48e00f81d",
       "width": 600,
       "height": 300
      },
@@ -2291,8 +2291,8 @@
     "top": {
      "image": {
       "path": "vehicles/tesla-model-3/top-image.png",
-      "bytes": 143428,
-      "sha256": "6e8549b07e2d5d1a847125c126f731c96b5179368c13f02c174ef296d4b6e237",
+      "bytes": 139326,
+      "sha256": "cea0301fa6e68bda3b087d677d9faf0f45e9e53cbc0ebffeffd619cdda0a0564",
       "width": 300,
       "height": 600
      },
@@ -2321,8 +2321,8 @@
     "map": {
      "image": {
       "path": "vehicles/tesla-model-3/map-image.png",
-      "bytes": 7686,
-      "sha256": "cb48a8d0a903c71923481db2b7161b5f24c56ca0f5363d71073c0ecae871ea48",
+      "bytes": 7504,
+      "sha256": "a94119ca5674c4bfec70b87b305dec9426b64382732317914e24f82e8ba29369",
       "width": 100,
       "height": 100
      },
@@ -2382,8 +2382,8 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-model-s/side-image.png",
-      "bytes": 164210,
-      "sha256": "57180e75022105681d93b1dec698155b194fba32b0722e193e1989718742bb0f",
+      "bytes": 158871,
+      "sha256": "470f30383066beef1f5572289f6e9bc9e12ea70b7c67a253894e1ba193604087",
       "width": 600,
       "height": 300
      },
@@ -2412,8 +2412,8 @@
     "top": {
      "image": {
       "path": "vehicles/tesla-model-s/top-image.png",
-      "bytes": 130563,
-      "sha256": "4872df5cbdfcb55ebf2decfbc9c2eaf80c93fc989dcead33e09bb481ab9c701c",
+      "bytes": 123674,
+      "sha256": "2095e4aef37996abd685bbdb471850c958c6a4636c1d2317aa280b361e6961e6",
       "width": 300,
       "height": 600
      },
@@ -2442,8 +2442,8 @@
     "map": {
      "image": {
       "path": "vehicles/tesla-model-s/map-image.png",
-      "bytes": 6729,
-      "sha256": "fd81a7f2e302262ee8e7915570a8c76ab0f6a11209781c6ed05ae3f727796669",
+      "bytes": 6642,
+      "sha256": "ac3868457124b73832a474234894494984d052264687f5b950c8c7c15c237c8b",
       "width": 100,
       "height": 100
      },
@@ -2503,8 +2503,8 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-model-x/side-image.png",
-      "bytes": 168245,
-      "sha256": "f2815c88c602be2aaf4968c23ed5b6ec7cebfff72598d03da51394e4b3d59f10",
+      "bytes": 164517,
+      "sha256": "8783d39b341c6bcb546d9f193f567fc82fa97525b033a6031c2c8b9ac261688d",
       "width": 600,
       "height": 300
      },
@@ -2533,8 +2533,8 @@
     "top": {
      "image": {
       "path": "vehicles/tesla-model-x/top-image.png",
-      "bytes": 150261,
-      "sha256": "ef265119b2b76b0ee97c2d32aa1661b0fcd884f6557746f16dff4d2b16d84b01",
+      "bytes": 144938,
+      "sha256": "68875a848d237610fade623398a53b34e95a6a6a6d20fec9bf9109f8741451b7",
       "width": 300,
       "height": 600
      },
@@ -2563,8 +2563,8 @@
     "map": {
      "image": {
       "path": "vehicles/tesla-model-x/map-image.png",
-      "bytes": 6837,
-      "sha256": "f447329d9f363b9ec1f1f07f881646bf19a9baa50570fd6131731d7fd468d70a",
+      "bytes": 6635,
+      "sha256": "a64220c31e37208ac029859fa9e6baf1e6d0d4afe389b970157bd9110b675ba6",
       "width": 100,
       "height": 100
      },
@@ -2632,8 +2632,8 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-model-y/side-image.png",
-      "bytes": 148452,
-      "sha256": "96df90fbe3495c99634656ba1be4abfeccd49a57538450b63fab45661e95b6b1",
+      "bytes": 145772,
+      "sha256": "3b1a85e2b86e3ac19442dbabb830cbebd4e7e260abfabff1eb7155c09e636c83",
       "width": 600,
       "height": 300
      },
@@ -2662,8 +2662,8 @@
     "top": {
      "image": {
       "path": "vehicles/tesla-model-y/top-image.png",
-      "bytes": 109076,
-      "sha256": "ac3fce3a679325db9d99cb2a56be841ea0da1608bd430ebdd38ee06f7acf0eb0",
+      "bytes": 109087,
+      "sha256": "0780ad6642b765096d990e3a54848b1a7adddcf622aa2432e2ebd32e49ddea84",
       "width": 300,
       "height": 600
      },
@@ -2692,8 +2692,8 @@
     "map": {
      "image": {
       "path": "vehicles/tesla-model-y/map-image.png",
-      "bytes": 7334,
-      "sha256": "9d2cf5dad222c2b369b58c97035a1c0e2d76cc85f0a55c4aaaca1aa9efa17ed5",
+      "bytes": 7067,
+      "sha256": "9b9a6e1bcb1cd0efcde7981d7758813eaf97bda51ca1b79cf5c65717618fbbae",
       "width": 100,
       "height": 100
      },
