@@ -1,4 +1,9 @@
 {
   "name": "Generic car",
-  "types": []
+  "types": [],
+  "wheels": [
+    "silver",
+    "black",
+    "covers"
+  ]
 }

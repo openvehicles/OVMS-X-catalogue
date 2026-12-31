@@ -2,5 +2,10 @@
   "name": "Tesla Model 3",
   "types": [
     "T3"
+  ],
+  "wheels": [
+    "silver",
+    "black",
+    "covers"
   ]
 }

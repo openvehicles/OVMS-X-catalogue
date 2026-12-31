@@ -46,6 +46,8 @@ So the flat parts have exactly the chosen colour. The other two colours are work
 
 The code is in `index.html`.
 
+`wheels` lists the finishes an owner can choose: `silver`, `black` and, for cars that were sold with them, `covers`. The main picture (`hero`, or `side` without one) has a transparent file for each, drawn last. Without a choice the wheels stay as pictured. `tools/wheels.py` makes the files from the rim outlines in `tools/wheels.json`. The covers are drawn in the style of a factory cover and are not exact copies.
+
 `types` are the codes a car reports in the metric `v.type`. The app looks for an exact match, then for the longest code that the reported type starts with, and otherwise shows the `generic` car. A car marked `alternative` shares its code with another one. The owner can choose it, but the app never picks it by itself.
 
 `paints` lists the factory colours, with approximate screen values: a picture cannot show metallic paint exactly. Most names come from the pictures of the older Android and iOS apps. Corrections are welcome.

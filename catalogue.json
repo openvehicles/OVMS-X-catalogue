@@ -26,6 +26,10 @@
      "hex": "#eceeed"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -145,6 +149,22 @@
       "sha256": "42bb1a2d4ef265429595004b8d04275782844a87611b7c212b57fbdcf8fd6028",
       "width": 1095,
       "height": 623
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/bmw-i3/hero-wheels-silver.webp",
+       "bytes": 28392,
+       "sha256": "5fa910a9adb6b72b88690b6b0be80fbaa217e501b2dc85ea40231a4463e5e087",
+       "width": 1095,
+       "height": 623
+      },
+      "black": {
+       "path": "vehicles/bmw-i3/hero-wheels-black.webp",
+       "bytes": 22614,
+       "sha256": "22de146152d2d675c6d0f3c80f39826cd84eb8d994a8abab0fabf77282e8f4f3",
+       "width": 1095,
+       "height": 623
+      }
      }
     }
    }
@@ -161,6 +181,10 @@
      "name": "Summit white",
      "hex": "#eceeed"
     }
+   ],
+   "wheels": [
+    "silver",
+    "black"
    ],
    "views": {
     "side": {
@@ -191,6 +215,22 @@
       "sha256": "3187bdddee1c2ba2332e1b5452d4334ff67fbc6cfdfde74fb6dceee4eeb4e2cf",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/chevrolet-bolt-ev/side-wheels-silver.webp",
+       "bytes": 9558,
+       "sha256": "175e2fe6057212171c7605007b740ab0fda30e10e25b8d482bcc180bb79646eb",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/chevrolet-bolt-ev/side-wheels-black.webp",
+       "bytes": 7320,
+       "sha256": "411acf264d65151db19a5fc87729c489fe07d622d2372b3d5653741d4291ff12",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -283,6 +323,10 @@
      "hex": "#e9e6da"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -312,6 +356,22 @@
       "sha256": "db8ec41588972792daad58dc3b87d79a7631976529fddde64bdd91955aa3ae75",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/chevrolet-volt/side-wheels-silver.webp",
+       "bytes": 7952,
+       "sha256": "2d64ef4e538d768325719a474188f84f3555caa83d7ff290c63eaabec842bfd5",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/chevrolet-volt/side-wheels-black.webp",
+       "bytes": 6416,
+       "sha256": "f98e89857fb80e18da3e5e018f3c8e678714e6918f35668d50fde10ad0dcff9b",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -388,6 +448,10 @@
      "hex": "#17181a"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -417,6 +481,22 @@
       "sha256": "fe1adae12cbfd61e3ca484fedf365abe67e71a7e98917d353854786f64618622",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/fiat-500e/side-wheels-silver.webp",
+       "bytes": 6546,
+       "sha256": "cfb1ad80ae20af3f4c271691cd7a45a5fe96af69f8da8f30a37eff11a01a954c",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/fiat-500e/side-wheels-black.webp",
+       "bytes": 5558,
+       "sha256": "19c2914ef53acbcb9d830aaf028d5657304cbffb0953d9293f45567a381e1c48",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -485,6 +565,11 @@
    "id": "generic",
    "name": "Generic car",
    "types": [],
+   "wheels": [
+    "silver",
+    "black",
+    "covers"
+   ],
    "views": {
     "side": {
      "image": {
@@ -514,6 +599,29 @@
       "sha256": "5f43906676a41a516b5dae50ada816be720ea045b1733d8dc65a26cd7c47cda6",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/generic/side-wheels-silver.webp",
+       "bytes": 8020,
+       "sha256": "57e505737a7f115baf46ecbcb2683523dba1ebf9923fc45eb122bb012d776b93",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/generic/side-wheels-black.webp",
+       "bytes": 6440,
+       "sha256": "85e409ca6152ecb03696c441330d46dc62202cecf09fb98220d0eb8c60b32de2",
+       "width": 600,
+       "height": 300
+      },
+      "covers": {
+       "path": "vehicles/generic/side-wheels-covers.webp",
+       "bytes": 7164,
+       "sha256": "7112c85f6a3a08b6a12243e8fecaf4c8acca5417e06dfe25ee7c266f8b2b3842",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -584,6 +692,10 @@
    "types": [
     "HIONVFL"
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -613,6 +725,22 @@
       "sha256": "6bd5b235ae704c587be53581f490bef4df4a8af19186438f4c46fee761ac7b43",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/hyundai-ioniq-electric/side-wheels-silver.webp",
+       "bytes": 8848,
+       "sha256": "bda01d0397ac3a066114e78abc0eb2c9ac24173c2ebcd4addf86193afbe46cc2",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/hyundai-ioniq-electric/side-wheels-black.webp",
+       "bytes": 6800,
+       "sha256": "4cd8f37aa172db2913f645ac6ca325703b5604b4688733a44c1ae9c7a1152d94",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -706,6 +834,10 @@
      "hex": "#c5d21d"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -735,6 +867,22 @@
       "sha256": "82f1e0e79539aef74ab2bc37f42294fefef0fe9aac40b6693430ac0492da397b",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/hyundai-kona/side-wheels-silver.webp",
+       "bytes": 9292,
+       "sha256": "0e5378279716ff55b240ba79655fac30ac2c6d143b34b1da5278a8fc064d468a",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/hyundai-kona/side-wheels-black.webp",
+       "bytes": 7342,
+       "sha256": "d97895e0c4c5f3a8912e1ce89deb372312b91c59b57ea4735421242dcbbfa1a7",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -835,6 +983,10 @@
      "hex": "#dfe1e2"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -864,6 +1016,22 @@
       "sha256": "020e0d1bd8e644426ebe4963f1a8b2123e4f2d00e0da4d54b948e7c124adc739",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/kia-niro/side-wheels-silver.webp",
+       "bytes": 7000,
+       "sha256": "95940398836465d93adf58135e48d6dc28948fc65cf2c482b2fd8abca84adcdd",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/kia-niro/side-wheels-black.webp",
+       "bytes": 5688,
+       "sha256": "2e7e83d53514086e1a2257f1ad29c4c67c82352d60670f0f50eb330e6dc9b7c4",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -952,6 +1120,10 @@
      "hex": "#8f9194"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -981,6 +1153,22 @@
       "sha256": "af84e98c12bf43303b6f4a29c25988ab62f07f85ab26ba2bbc169fc33817cf41",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/kia-soul/side-wheels-silver.webp",
+       "bytes": 7342,
+       "sha256": "dbe9bcfe1e16b1dfa63254492c83d71af11b2cbdda532c80a99f347bedfadcc0",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/kia-soul/side-wheels-black.webp",
+       "bytes": 5780,
+       "sha256": "a453623ab91c1b2e9f993896db2e479cddfe67dc4c708305bb4b5a549c5c1e66",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -1057,6 +1245,11 @@
      "hex": "#eceeed"
     }
    ],
+   "wheels": [
+    "silver",
+    "black",
+    "covers"
+   ],
    "views": {
     "side": {
      "image": {
@@ -1086,6 +1279,29 @@
       "sha256": "6fd569bd185f9be63192716f299200ed2fdad438af2ffd5d84de35ce64f29bf5",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/maxus-edeliver-3/side-wheels-silver.webp",
+       "bytes": 4270,
+       "sha256": "9341c08effecd687f2098ea4af33ce8604dbf698017ea33afa8b2a10279e501a",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/maxus-edeliver-3/side-wheels-black.webp",
+       "bytes": 3572,
+       "sha256": "92aaaa6da14ef1f47ea66179d66021db60171ae37fe452bcbc0c9f8456c1c2ef",
+       "width": 600,
+       "height": 300
+      },
+      "covers": {
+       "path": "vehicles/maxus-edeliver-3/side-wheels-covers.webp",
+       "bytes": 4154,
+       "sha256": "e77a930c6b1e5eb8449ec0b4d34ae57203b7b165b3a285c65d31ad80c6ef4a3b",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -1181,6 +1397,10 @@
      "hex": "#eceeed"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -1210,6 +1430,22 @@
       "sha256": "b58c0cb7ed2daa879d9c9a38bcb537d5738f013e887f1a48e4a3ac4357f2c73e",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/mg-zs-ev/side-wheels-silver.webp",
+       "bytes": 9332,
+       "sha256": "2d4ca1985f0018f33a7bb141a967bdfd30dcfabfc288626431833f3bb72050b3",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/mg-zs-ev/side-wheels-black.webp",
+       "bytes": 7450,
+       "sha256": "2535819fb2a31d9a0334cab46be0dd2e822fd160fac75f9ca9d6e719eb49c901",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -1306,6 +1542,11 @@
      "hex": "#d01f27"
     }
    ],
+   "wheels": [
+    "silver",
+    "black",
+    "covers"
+   ],
    "views": {
     "side": {
      "image": {
@@ -1335,6 +1576,29 @@
       "sha256": "edc82c997380575800b06608757969b0d52fd16992c0041b22481e099a758191",
       "width": 691,
       "height": 396
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/mitsubishi-i-miev/side-wheels-silver.webp",
+       "bytes": 10574,
+       "sha256": "e724cac052858881fb2fc9452a42e57b72811c0248e749955fab6f5934b590a0",
+       "width": 691,
+       "height": 396
+      },
+      "black": {
+       "path": "vehicles/mitsubishi-i-miev/side-wheels-black.webp",
+       "bytes": 8244,
+       "sha256": "29bff60dbc9ead56ebb805a05fe4b6384355917fb88ec1f7c0194c7ca10fd7ab",
+       "width": 691,
+       "height": 396
+      },
+      "covers": {
+       "path": "vehicles/mitsubishi-i-miev/side-wheels-covers.webp",
+       "bytes": 9366,
+       "sha256": "e696c8510d781b85b9b29a663367fa765a28a6f1b12aa0ec84b8ac26105460a4",
+       "width": 691,
+       "height": 396
+      }
      }
     },
     "top": {
@@ -1412,6 +1676,10 @@
      "hex": "#eceeed"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -1441,6 +1709,22 @@
       "sha256": "fea83a51c7033715dba1c03ef8315f337bdd8d4d84a5a8ce85fe355a440b9658",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/nissan-e-nv200/side-wheels-silver.webp",
+       "bytes": 5542,
+       "sha256": "521c6b0deaacb2c129a2f0595e78dcf89ebd30a2489a60215be936401cb8c23b",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/nissan-e-nv200/side-wheels-black.webp",
+       "bytes": 4456,
+       "sha256": "12716e8bf89a7da38db1d0ef761978239916e5c6a7862c2245a351f3459aa2f2",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -1548,6 +1832,11 @@
      "name": "Vivid blue",
      "hex": "#1f78c1"
     }
+   ],
+   "wheels": [
+    "silver",
+    "black",
+    "covers"
    ],
    "views": {
     "side": {
@@ -1668,6 +1957,29 @@
       "sha256": "02e5a7837d66ec092cd87a355861103e3dd8bed07cf93161a19b164543ba5aeb",
       "width": 1100,
       "height": 580
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/nissan-leaf/hero-wheels-silver.webp",
+       "bytes": 22036,
+       "sha256": "a060375d0c47831081dc5bb15a7459dc9a9ae0684c489be7e1984b856bd9365f",
+       "width": 1100,
+       "height": 580
+      },
+      "black": {
+       "path": "vehicles/nissan-leaf/hero-wheels-black.webp",
+       "bytes": 16906,
+       "sha256": "f94b443fc150ba08b77a9c81478a98d52b3f4df66af231399de91a77d2de88db",
+       "width": 1100,
+       "height": 580
+      },
+      "covers": {
+       "path": "vehicles/nissan-leaf/hero-wheels-covers.webp",
+       "bytes": 16702,
+       "sha256": "af5c4c43f881bdc376bd28d72f9e52f51b15e26ebe32da541b6762172a138486",
+       "width": 1100,
+       "height": 580
+      }
      }
     }
    }
@@ -1712,6 +2024,10 @@
      "hex": "#eceeed"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -1741,6 +2057,22 @@
       "sha256": "98da02e20780f9593f513d11bb023ad7485c3139cdec6cc2baab198b6addc951",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/opel-ampera/side-wheels-silver.webp",
+       "bytes": 8006,
+       "sha256": "0ebde74d428ad04270802bde84c32f6bb533022fe7524f86fb8025c4d7aad4d3",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/opel-ampera/side-wheels-black.webp",
+       "bytes": 6192,
+       "sha256": "a61a0d9cb1524e2cf330c88ad295af76c71d2741db1f5b0fcee32f56decf57c0",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -1838,6 +2170,10 @@
      "hex": "#eceeed"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -1867,6 +2203,22 @@
       "sha256": "07a8e32672d013f9034af4ea5f9d8658276f9f2cae09e825287bc8233fe683f1",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/renault-kangoo/side-wheels-silver.webp",
+       "bytes": 2838,
+       "sha256": "c744e50dc35bf919474c5aef77acae3d5a21aa129953f8ec2a6278d72dbc716d",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/renault-kangoo/side-wheels-black.webp",
+       "bytes": 2416,
+       "sha256": "9449887e307a78a81adede116743b8cee437a7cd44eb79b8ed44fc3c967d5b4e",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -1937,6 +2289,11 @@
    "types": [
     "RT"
    ],
+   "wheels": [
+    "silver",
+    "black",
+    "covers"
+   ],
    "views": {
     "side": {
      "image": {
@@ -1966,6 +2323,29 @@
       "sha256": "104b9799d3a7b26f15efb57720115b086adc92016e7ff1905f2a4a1a4aef89bd",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/renault-twizy/side-wheels-silver.webp",
+       "bytes": 5656,
+       "sha256": "fefa8fc227a64aa29b49987ebc4733ed765114624c1f3f67af00f9de6953e62b",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/renault-twizy/side-wheels-black.webp",
+       "bytes": 4900,
+       "sha256": "eb149ee75514be5198871515834bf1b19d208831fbda15b861025f98cd72f098",
+       "width": 600,
+       "height": 300
+      },
+      "covers": {
+       "path": "vehicles/renault-twizy/side-wheels-covers.webp",
+       "bytes": 5674,
+       "sha256": "d8ddb82748f44a67dc16a3d412b22dc3c3591707c486afe5d62b4f3c7c515e98",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -2037,6 +2417,11 @@
     "RZ",
     "RZ2"
    ],
+   "wheels": [
+    "silver",
+    "black",
+    "covers"
+   ],
    "views": {
     "side": {
      "image": {
@@ -2066,6 +2451,29 @@
       "sha256": "1a0fc710c453d64d450ab4cb4f5061bb55a9019875d252e6ee61fe195cf725a3",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/renault-zoe/side-wheels-silver.webp",
+       "bytes": 6480,
+       "sha256": "ad1ec9baf940a35b6e5a89d0f5ef233a6ee2fa08a20e92bb529acfbced188888",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/renault-zoe/side-wheels-black.webp",
+       "bytes": 5164,
+       "sha256": "e479a3bc6e1aefea5076b384f92f8575963e96da622bdeb96c748ee41645b634",
+       "width": 600,
+       "height": 300
+      },
+      "covers": {
+       "path": "vehicles/renault-zoe/side-wheels-covers.webp",
+       "bytes": 5780,
+       "sha256": "88242125524046ef66e04d831468e8f3ea9455a6b2a6fa00457c5ae85d986d03",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -2158,6 +2566,10 @@
      "hex": "#d8561c"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -2187,6 +2599,22 @@
       "sha256": "a95cddd98157b14049e2b7bf4712e15d9e11d1f084ee0efe9f7d67eb56d067e3",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/smart-ed/side-wheels-silver.webp",
+       "bytes": 7634,
+       "sha256": "95e5b31c9f5558e64393ca787a2fd33223b7864d4daf95585c8f2f00c8a8eb4a",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/smart-ed/side-wheels-black.webp",
+       "bytes": 6026,
+       "sha256": "807424dc3e14ac8016bcbec6fe0f472d3917a736c7d22a494b3449e9670585e4",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -2257,6 +2685,11 @@
    "types": [
     "T3"
    ],
+   "wheels": [
+    "silver",
+    "black",
+    "covers"
+   ],
    "views": {
     "side": {
      "image": {
@@ -2286,6 +2719,29 @@
       "sha256": "20459a9c79ac64c5d4169ec51b9a3a679a4cfe41b5216d86367ca385212f2e44",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/tesla-model-3/side-wheels-silver.webp",
+       "bytes": 8074,
+       "sha256": "55799342a8e2c6c6beed11e2a10d9eeca65af1dd14edafe182eb0ed9dc05d7fc",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/tesla-model-3/side-wheels-black.webp",
+       "bytes": 6194,
+       "sha256": "3e27aaeba551f5782d083b18da069877005e028c6d960f8eee655b6aed697f92",
+       "width": 600,
+       "height": 300
+      },
+      "covers": {
+       "path": "vehicles/tesla-model-3/side-wheels-covers.webp",
+       "bytes": 5954,
+       "sha256": "00af4b29cfd69d3e7e0b7ae60d5f98324de5e182e6e240c8d87eaa0683a8b579",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -2378,6 +2834,11 @@
      "hex": "#eceeed"
     }
    ],
+   "wheels": [
+    "silver",
+    "black",
+    "covers"
+   ],
    "views": {
     "side": {
      "image": {
@@ -2407,6 +2868,29 @@
       "sha256": "c3ab6194598317262bf37ca029101015749e51fc75752536df26f387e6f139b1",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/tesla-model-s/side-wheels-silver.webp",
+       "bytes": 8968,
+       "sha256": "cc41a15aec90b67374d20f0fc7c5ef588a96b50a56c2f3aca2119937df9fc05a",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/tesla-model-s/side-wheels-black.webp",
+       "bytes": 7164,
+       "sha256": "f257a0ce5ebffe1659224cf985f1751d1ff5ae023fe723a30b965733e9dc5d7e",
+       "width": 600,
+       "height": 300
+      },
+      "covers": {
+       "path": "vehicles/tesla-model-s/side-wheels-covers.webp",
+       "bytes": 6800,
+       "sha256": "ac002f53e1b76e1b3f9e9a391bc0c5dd8928c133b4ae8993e25c7a2f6992cf43",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -2498,6 +2982,11 @@
      "name": "White",
      "hex": "#eceeed"
     }
+   ],
+   "wheels": [
+    "silver",
+    "black",
+    "covers"
    ],
    "views": {
     "side": {
@@ -2618,6 +3107,29 @@
       "sha256": "90e522166f6fcc51c86bdf6dd6dd2e6fb615d3ff349c32ba87aee76b0fb2014b",
       "width": 1100,
       "height": 591
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/tesla-model-x/hero-wheels-silver.webp",
+       "bytes": 32222,
+       "sha256": "3c8c562f2d615cf75ac1bc32cf8adb9eb7b59bcc593be8411baad137c2c44278",
+       "width": 1100,
+       "height": 591
+      },
+      "black": {
+       "path": "vehicles/tesla-model-x/hero-wheels-black.webp",
+       "bytes": 23966,
+       "sha256": "73d8e7e755a8118113c66142dba3f5aa368d3adec0a4fcd6ff6ebf4d06b4a395",
+       "width": 1100,
+       "height": 591
+      },
+      "covers": {
+       "path": "vehicles/tesla-model-x/hero-wheels-covers.webp",
+       "bytes": 19580,
+       "sha256": "f1d39210e17ce209dd7d8c2e3f6a15c2ad4f71b8304be4d90c83879043ae11f0",
+       "width": 1100,
+       "height": 591
+      }
      }
     }
    }
@@ -2627,6 +3139,11 @@
    "name": "Tesla Model Y",
    "types": [
     "TY"
+   ],
+   "wheels": [
+    "silver",
+    "black",
+    "covers"
    ],
    "views": {
     "side": {
@@ -2657,6 +3174,29 @@
       "sha256": "391a6f8c1b5c5969ee98cfcbfb1ed6e7356b81d3945c63be40e213650a0f0cac",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/tesla-model-y/side-wheels-silver.webp",
+       "bytes": 6702,
+       "sha256": "19d6d29ba00db573334cf1bc69ad2dfc2f606e0e2430825be9698237be9deeaa",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/tesla-model-y/side-wheels-black.webp",
+       "bytes": 5198,
+       "sha256": "326ca4f954e7a2dd40b9c47544a31e92c9f14d4b73440f5654c2709b5b99d7d3",
+       "width": 600,
+       "height": 300
+      },
+      "covers": {
+       "path": "vehicles/tesla-model-y/side-wheels-covers.webp",
+       "bytes": 5248,
+       "sha256": "09c09f8cb0fc6d6fb8d7116dbfbf554b81ea455447f7b5ab7468016d6a916b11",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -2790,6 +3330,10 @@
      "hex": "#fca407"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -2909,6 +3453,22 @@
       "sha256": "4d709f35e6fe70c8ce50bc4b5e370477c2caa2ea7487d7f0ccb16a180dc68a78",
       "width": 1096,
       "height": 495
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/tesla-roadster/hero-wheels-silver.webp",
+       "bytes": 28712,
+       "sha256": "d0c76b9755e0af4df534276bc3657d3486bbc10dcc9d7ce62aa51db6b3cf711e",
+       "width": 1096,
+       "height": 495
+      },
+      "black": {
+       "path": "vehicles/tesla-roadster/hero-wheels-black.webp",
+       "bytes": 21554,
+       "sha256": "bb79c0acad8a975abd7485d7bed4b3aa00c4690862eea78c779733f9297e6f11",
+       "width": 1096,
+       "height": 495
+      }
      }
     }
    }
@@ -2936,6 +3496,10 @@
      "name": "Sky blue",
      "hex": "#2fa6da"
     }
+   ],
+   "wheels": [
+    "silver",
+    "black"
    ],
    "views": {
     "side": {
@@ -2966,6 +3530,22 @@
       "sha256": "c925468dba2471aee7697cbd6318d9d61e9c2476905aa49532ec315c2683a43e",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/think-city/side-wheels-silver.webp",
+       "bytes": 5392,
+       "sha256": "ee1111f2f0d3feb734072e87b8ca7f89356008fdc396dd1f0c5602661bfa2759",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/think-city/side-wheels-black.webp",
+       "bytes": 4194,
+       "sha256": "f4cf33ca8f58d5e69c49617d92f88800bdc811542afaf932e4d6ae0c509415f1",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {
@@ -3062,6 +3642,10 @@
      "hex": "#a8982a"
     }
    ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
    "views": {
     "side": {
      "image": {
@@ -3091,6 +3675,22 @@
       "sha256": "d35fe562de8675ff7e7e2ec0225228aa95914207598eebb3b54d2a90259b8404",
       "width": 600,
       "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/volkswagen-e-up/side-wheels-silver.webp",
+       "bytes": 7722,
+       "sha256": "1cde29f4d7f6b62631decf4f2e2606df17417a99c33f9d4c9ad047a323cd8a67",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/volkswagen-e-up/side-wheels-black.webp",
+       "bytes": 5886,
+       "sha256": "e9fbb259fbbd0e4729c452c5aa3117fcb6fea2e1a71f4f9feecdc362e4b76b5a",
+       "width": 600,
+       "height": 300
+      }
      }
     },
     "top": {

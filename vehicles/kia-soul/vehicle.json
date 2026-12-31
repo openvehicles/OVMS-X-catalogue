@@ -20,5 +20,9 @@
       "name": "Titanium silver",
       "hex": "#8f9194"
     }
+  ],
+  "wheels": [
+    "silver",
+    "black"
   ]
 }

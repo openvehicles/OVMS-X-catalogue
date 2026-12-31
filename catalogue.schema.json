@@ -106,6 +106,19 @@
                 }
               }
             }
+          },
+          "wheels": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "description": "The wheel finishes the owner can choose.",
+            "items": {
+              "enum": [
+                "silver",
+                "black",
+                "covers"
+              ]
+            }
           }
         }
       }
@@ -170,6 +183,20 @@
         "light": {
           "$ref": "#/$defs/file",
           "description": "Where the paint is brighter. Only its transparency counts."
+        },
+        "wheels": {
+          "type": "object",
+          "description": "Wheel finishes, each a transparent picture drawn over everything else. Only on the main picture.",
+          "propertyNames": {
+            "enum": [
+              "silver",
+              "black",
+              "covers"
+            ]
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/file"
+          }
         }
       }
     },

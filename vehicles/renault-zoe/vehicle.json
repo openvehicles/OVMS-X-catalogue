@@ -3,5 +3,10 @@
   "types": [
     "RZ",
     "RZ2"
+  ],
+  "wheels": [
+    "silver",
+    "black",
+    "covers"
   ]
 }

@@ -24,5 +24,9 @@
       "name": "White diamond",
       "hex": "#e9e6da"
     }
+  ],
+  "wheels": [
+    "silver",
+    "black"
   ]
 }

@@ -28,5 +28,10 @@
       "name": "Red",
       "hex": "#d01f27"
     }
+  ],
+  "wheels": [
+    "silver",
+    "black",
+    "covers"
   ]
 }

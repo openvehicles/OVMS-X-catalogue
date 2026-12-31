@@ -65,5 +65,9 @@
       "name": "Very orange",
       "hex": "#fca407"
     }
+  ],
+  "wheels": [
+    "silver",
+    "black"
   ]
 }

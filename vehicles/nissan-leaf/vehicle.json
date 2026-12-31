@@ -40,5 +40,10 @@
       "name": "Vivid blue",
       "hex": "#1f78c1"
     }
+  ],
+  "wheels": [
+    "silver",
+    "black",
+    "covers"
   ]
 }

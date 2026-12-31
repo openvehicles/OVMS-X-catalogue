@@ -5,7 +5,7 @@ Send a pull request. Only add artwork that you made or have the right to share. 
 ## Add a vehicle
 
 1. Make `vehicles/<maker-model>/`, in lower case with hyphens.
-2. Add six PNG files: `side`, `top` and `map`, each as `<view>-image.png` and `<view>-mask.png`. Cut out the background. The picture and its mask must have the same size. Then run `python3 tools/shade.py <your-car>`, which adds the `shade` and `light` files. Commit those too.
+2. Add six PNG files: `side`, `top` and `map`, each as `<view>-image.png` and `<view>-mask.png`. Cut out the background. The picture and its mask must have the same size. Then run `python3 tools/shade.py <your-car>`, which adds the `shade` and `light` files. Commit those too. For the wheels, add the outlines of both rims to `tools/wheels.json`, list the finishes as `wheels` in `vehicle.json`, and run `python3 tools/wheels.py <your-car>`.
 3. Add `vehicle.json`:
 
    ```json

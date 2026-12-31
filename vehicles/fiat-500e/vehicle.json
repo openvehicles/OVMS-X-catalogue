@@ -8,5 +8,9 @@
       "name": "Black",
       "hex": "#17181a"
     }
+  ],
+  "wheels": [
+    "silver",
+    "black"
   ]
 }

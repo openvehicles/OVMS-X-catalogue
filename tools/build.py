@@ -45,7 +45,16 @@ for folder in sorted(p for p in (ROOT / "vehicles").iterdir() if p.is_dir()):
             problems.append(f"{folder.name}: the {view} mask is a copy of the image, so paint would cover everything")
         if len({(part["width"], part["height"]) for part in pair.values()}) > 1:
             problems.append(f"{folder.name}: the {view} files differ in size")
+        for finish in car.get("wheels", []):
+            path = folder / f"{view}-wheels-{finish}.webp"
+            if path.exists():
+                pair.setdefault("wheels", {})[finish] = entry(path)
+                if entry(path)["width"] != pair["image"]["width"]:
+                    problems.append(f"{folder.name}: {path.name} differs in size from the picture")
         car["views"][view] = pair
+    main = car["views"].get("hero") or car["views"].get("side", {})
+    if set(car.get("wheels", [])) != set(main.get("wheels", {})):
+        problems.append(f"{folder.name}: run tools/wheels.py, the wheel finishes do not match vehicle.json")
     if (folder / "model.glb").exists():
         car["model"] = entry(folder / "model.glb")
     if not car.get("alternative"):

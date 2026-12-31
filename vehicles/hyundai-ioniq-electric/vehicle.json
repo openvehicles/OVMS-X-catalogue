@@ -2,5 +2,9 @@
   "name": "Hyundai Ioniq Electric",
   "types": [
     "HIONVFL"
+  ],
+  "wheels": [
+    "silver",
+    "black"
   ]
 }
