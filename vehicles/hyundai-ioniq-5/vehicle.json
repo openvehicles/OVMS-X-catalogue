@@ -1,0 +1,32 @@
+{
+  "name": "Hyundai Ioniq 5",
+  "types": [
+    "I5"
+  ],
+  "paints": [
+    {
+      "name": "Cyber grey",
+      "hex": "#7d8084"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Digital teal",
+      "hex": "#2c4a4f"
+    },
+    {
+      "name": "Gravity gold",
+      "hex": "#a39a86"
+    }
+  ],
+  "wheels": [
+    "silver",
+    "black"
+  ]
+}

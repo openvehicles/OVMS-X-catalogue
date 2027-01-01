@@ -1,0 +1,22 @@
+{
+  "name": "Energica Eva Ribelle",
+  "types": [
+    "NR",
+    "EN",
+    "NRJK"
+  ],
+  "paints": [
+    {
+      "name": "Red",
+      "hex": "#a3141c"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    }
+  ]
+}

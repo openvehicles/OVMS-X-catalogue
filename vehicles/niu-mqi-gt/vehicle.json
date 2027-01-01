@@ -1,0 +1,24 @@
+{
+  "name": "NIU MQi GT EVO",
+  "types": [
+    "NEVO"
+  ],
+  "paints": [
+    {
+      "name": "Orange",
+      "hex": "#e0581a"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Silver",
+      "hex": "#a3a6aa"
+    },
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    }
+  ]
+}

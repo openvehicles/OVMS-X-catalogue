@@ -1,0 +1,27 @@
+{
+  "name": "Energica Eva EsseEsse9",
+  "types": [
+    "NR",
+    "EN",
+    "NRJK"
+  ],
+  "alternative": true,
+  "paints": [
+    {
+      "name": "Orange",
+      "hex": "#b5501f"
+    },
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Red",
+      "hex": "#a3141c"
+    }
+  ]
+}

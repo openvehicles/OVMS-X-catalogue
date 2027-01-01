@@ -1,0 +1,29 @@
+{
+  "name": "Smart EQ fortwo cabrio",
+  "types": [
+    "SQ"
+  ],
+  "alternative": true,
+  "paints": [
+    {
+      "name": "Lava orange",
+      "hex": "#d8561c"
+    },
+    {
+      "name": "Crystal white",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Grey",
+      "hex": "#4d4f52"
+    },
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    }
+  ],
+  "wheels": [
+    "silver",
+    "black"
+  ]
+}

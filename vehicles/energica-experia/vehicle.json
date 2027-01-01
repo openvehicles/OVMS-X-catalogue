@@ -1,0 +1,27 @@
+{
+  "name": "Energica Experia",
+  "types": [
+    "NR",
+    "EN",
+    "NRJK"
+  ],
+  "alternative": true,
+  "paints": [
+    {
+      "name": "Grey",
+      "hex": "#8b8e92"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Red",
+      "hex": "#a3141c"
+    }
+  ]
+}

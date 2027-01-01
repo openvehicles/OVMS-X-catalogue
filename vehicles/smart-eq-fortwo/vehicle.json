@@ -1,0 +1,24 @@
+{
+  "name": "Smart EQ fortwo",
+  "types": [
+    "SQ"
+  ],
+  "paints": [
+    {
+      "name": "Red",
+      "hex": "#b01c28"
+    },
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    }
+  ],
+  "wheels": [
+    "silver",
+    "black"
+  ]
+}

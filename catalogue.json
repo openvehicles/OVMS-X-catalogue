@@ -438,6 +438,469 @@
    }
   },
   {
+   "id": "energica-ego",
+   "name": "Energica Ego",
+   "types": [
+    "NR",
+    "EN",
+    "NRJK"
+   ],
+   "alternative": true,
+   "paints": [
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    }
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/energica-ego/side-image.png",
+      "bytes": 157074,
+      "sha256": "c878ccb22b914330286cf26117e725392ef5022f42dee2d679fe98c71b5c511b",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/energica-ego/side-mask.png",
+      "bytes": 777,
+      "sha256": "4e7e777bfde8fda99eceb524c4f74fe041af4d5974342ee47385de794cbabe2f",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/energica-ego/side-shade.png",
+      "bytes": 810,
+      "sha256": "006a9f7a5ce132d9c3c4ef033d89ae7f4c1175d9b1153c954f8fbd1939853297",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/energica-ego/side-light.png",
+      "bytes": 810,
+      "sha256": "006a9f7a5ce132d9c3c4ef033d89ae7f4c1175d9b1153c954f8fbd1939853297",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/energica-ego/top-image.png",
+      "bytes": 109002,
+      "sha256": "38befec9168556ad8792407123fb9d0058e6c1456760d02067c5130468939e37",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/energica-ego/top-mask.png",
+      "bytes": 777,
+      "sha256": "86fe8f8d155ba18fbff40c5e89bb6a4e6ddb9d5fba292bb13959656608f964da",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/energica-ego/top-shade.png",
+      "bytes": 1111,
+      "sha256": "c9909ea022ed519bef1575209b70e90c72a1105fa015815006e8131ae563a58e",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/energica-ego/top-light.png",
+      "bytes": 1111,
+      "sha256": "c9909ea022ed519bef1575209b70e90c72a1105fa015815006e8131ae563a58e",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/energica-ego/map-image.png",
+      "bytes": 9301,
+      "sha256": "f5df24a65428fb775c0c01f7d3c835952b54c1421632e1fe87ab4785dab36e2a",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/energica-ego/map-mask.png",
+      "bytes": 119,
+      "sha256": "46a42303f8d329f8f0902007fbf69799d461993ca88476b766bca97d47efa9b8",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/energica-ego/map-shade.png",
+      "bytes": 163,
+      "sha256": "ad148c08628a3031d433e58f334e8eae6294d6ce59e0de7ecf5c4b2c1028213c",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/energica-ego/map-light.png",
+      "bytes": 163,
+      "sha256": "ad148c08628a3031d433e58f334e8eae6294d6ce59e0de7ecf5c4b2c1028213c",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "energica-eva-esseesse9",
+   "name": "Energica Eva EsseEsse9",
+   "types": [
+    "NR",
+    "EN",
+    "NRJK"
+   ],
+   "alternative": true,
+   "paints": [
+    {
+     "name": "Orange",
+     "hex": "#b5501f"
+    },
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Red",
+     "hex": "#a3141c"
+    }
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/energica-eva-esseesse9/side-image.png",
+      "bytes": 158698,
+      "sha256": "349d292901558963c6454b23345683c1b6e287349acab7b0ceb122d81da60d8d",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/energica-eva-esseesse9/side-mask.png",
+      "bytes": 21513,
+      "sha256": "6db21ef494fd41631094fa7778331cc236166abca88968c6aac418e4c04902c0",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/energica-eva-esseesse9/side-shade.png",
+      "bytes": 7620,
+      "sha256": "5b20c643c29b6803c9c4390cf18b5a584b98be43bdcfdf0012b80c9258dfe39f",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/energica-eva-esseesse9/side-light.png",
+      "bytes": 5516,
+      "sha256": "ff05d71ca45a1c3135c32d67886d8e0eaab7094ebd3eb37002f80fc0c0ee71b1",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/energica-eva-esseesse9/top-image.png",
+      "bytes": 106911,
+      "sha256": "ae0b9fda0c3bf8cd52b241b1572023052a227683c796e7a726cea6996f9302c3",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/energica-eva-esseesse9/top-mask.png",
+      "bytes": 7732,
+      "sha256": "db58f5e1d2f53460fec409e79e8dafb439ac4b8706f04dfced33b414e8df98b7",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/energica-eva-esseesse9/top-shade.png",
+      "bytes": 5097,
+      "sha256": "bb11946c9b6cf814f23617b9664f22b23ab041a9cb772687e42cdc4759f75bdc",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/energica-eva-esseesse9/top-light.png",
+      "bytes": 4709,
+      "sha256": "0101ef32834ce5c82a490526e5c70618c0f817dc242b0fe753bde5256c3727a7",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/energica-eva-esseesse9/map-image.png",
+      "bytes": 9344,
+      "sha256": "bd7b7aa62e580471a4ffa6283c84be5d214a68a44ff1e98f9c62d68883465d55",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/energica-eva-esseesse9/map-mask.png",
+      "bytes": 1209,
+      "sha256": "dca08193dfd365c302804f027f34156f33f74a0ef425c68628377d56ba8664ca",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/energica-eva-esseesse9/map-shade.png",
+      "bytes": 538,
+      "sha256": "3f229cff1aca877df25028450d14e890ec117f6d05681d3c8edcfee9588e7cb7",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/energica-eva-esseesse9/map-light.png",
+      "bytes": 447,
+      "sha256": "9292948f2840d249b7ed5cf4c836eadb26087ddab1868fe2341565fbdf6a55e2",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "energica-eva-ribelle",
+   "name": "Energica Eva Ribelle",
+   "types": [
+    "NR",
+    "EN",
+    "NRJK"
+   ],
+   "paints": [
+    {
+     "name": "Red",
+     "hex": "#a3141c"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    }
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/energica-eva-ribelle/side-image.png",
+      "bytes": 144694,
+      "sha256": "e81d8dba7029c3a7d90186a660209b1714b818981f9d40fa053fa23466d9e672",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/energica-eva-ribelle/side-mask.png",
+      "bytes": 30864,
+      "sha256": "17f1fbd794f9522fa2b66aef2ae784be0af1223dd71840d20687bcab454d698b",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/energica-eva-ribelle/side-shade.png",
+      "bytes": 11144,
+      "sha256": "83735272cd73e1b083d80ca29af8444064d6428f66c8478a6a079f11b7a9878f",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/energica-eva-ribelle/side-light.png",
+      "bytes": 8036,
+      "sha256": "8d8a05e25a7ae7e9acb8c39917818bdfe269983b64b8ea6ba457f5dcbde9103a",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/energica-eva-ribelle/top-image.png",
+      "bytes": 106911,
+      "sha256": "ae0b9fda0c3bf8cd52b241b1572023052a227683c796e7a726cea6996f9302c3",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/energica-eva-ribelle/top-mask.png",
+      "bytes": 7732,
+      "sha256": "db58f5e1d2f53460fec409e79e8dafb439ac4b8706f04dfced33b414e8df98b7",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/energica-eva-ribelle/top-shade.png",
+      "bytes": 5097,
+      "sha256": "bb11946c9b6cf814f23617b9664f22b23ab041a9cb772687e42cdc4759f75bdc",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/energica-eva-ribelle/top-light.png",
+      "bytes": 4709,
+      "sha256": "0101ef32834ce5c82a490526e5c70618c0f817dc242b0fe753bde5256c3727a7",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/energica-eva-ribelle/map-image.png",
+      "bytes": 9344,
+      "sha256": "bd7b7aa62e580471a4ffa6283c84be5d214a68a44ff1e98f9c62d68883465d55",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/energica-eva-ribelle/map-mask.png",
+      "bytes": 1209,
+      "sha256": "dca08193dfd365c302804f027f34156f33f74a0ef425c68628377d56ba8664ca",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/energica-eva-ribelle/map-shade.png",
+      "bytes": 538,
+      "sha256": "3f229cff1aca877df25028450d14e890ec117f6d05681d3c8edcfee9588e7cb7",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/energica-eva-ribelle/map-light.png",
+      "bytes": 447,
+      "sha256": "9292948f2840d249b7ed5cf4c836eadb26087ddab1868fe2341565fbdf6a55e2",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "energica-experia",
+   "name": "Energica Experia",
+   "types": [
+    "NR",
+    "EN",
+    "NRJK"
+   ],
+   "alternative": true,
+   "paints": [
+    {
+     "name": "Grey",
+     "hex": "#8b8e92"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Red",
+     "hex": "#a3141c"
+    }
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/energica-experia/side-image.png",
+      "bytes": 149227,
+      "sha256": "6ca0cc740784655f6b9f9f7b35d4b41b2d49403cf3954cfce08971c9a4cc52dc",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/energica-experia/side-mask.png",
+      "bytes": 20002,
+      "sha256": "8ac91510c84130e9cd7cdcf56bd168c2c17ccbb4d1ff03e0876789b48814ef92",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/energica-experia/side-shade.png",
+      "bytes": 7278,
+      "sha256": "bc16a9d1e21e98e8054254adcd86186a5c4cde9667b8c837bbcff6eb693e5541",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/energica-experia/side-light.png",
+      "bytes": 4675,
+      "sha256": "03fc705baf65bc998b787537904b7104555c52fe9bcf98ad48e0153ad6ba152b",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/energica-experia/top-image.png",
+      "bytes": 106911,
+      "sha256": "ae0b9fda0c3bf8cd52b241b1572023052a227683c796e7a726cea6996f9302c3",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/energica-experia/top-mask.png",
+      "bytes": 7732,
+      "sha256": "db58f5e1d2f53460fec409e79e8dafb439ac4b8706f04dfced33b414e8df98b7",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/energica-experia/top-shade.png",
+      "bytes": 5097,
+      "sha256": "bb11946c9b6cf814f23617b9664f22b23ab041a9cb772687e42cdc4759f75bdc",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/energica-experia/top-light.png",
+      "bytes": 4709,
+      "sha256": "0101ef32834ce5c82a490526e5c70618c0f817dc242b0fe753bde5256c3727a7",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/energica-experia/map-image.png",
+      "bytes": 9344,
+      "sha256": "bd7b7aa62e580471a4ffa6283c84be5d214a68a44ff1e98f9c62d68883465d55",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/energica-experia/map-mask.png",
+      "bytes": 1209,
+      "sha256": "dca08193dfd365c302804f027f34156f33f74a0ef425c68628377d56ba8664ca",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/energica-experia/map-shade.png",
+      "bytes": 538,
+      "sha256": "3f229cff1aca877df25028450d14e890ec117f6d05681d3c8edcfee9588e7cb7",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/energica-experia/map-light.png",
+      "bytes": 447,
+      "sha256": "9292948f2840d249b7ed5cf4c836eadb26087ddab1868fe2341565fbdf6a55e2",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
    "id": "fiat-500e",
    "name": "Fiat 500e",
    "types": [
@@ -681,6 +1144,147 @@
       "path": "vehicles/generic/map-light.png",
       "bytes": 2130,
       "sha256": "182eb24405936e6683de1401baa88b763d6795c7e85dc96259097ae3104df850",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "hyundai-ioniq-5",
+   "name": "Hyundai Ioniq 5",
+   "types": [
+    "I5"
+   ],
+   "paints": [
+    {
+     "name": "Cyber grey",
+     "hex": "#7d8084"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Digital teal",
+     "hex": "#2c4a4f"
+    },
+    {
+     "name": "Gravity gold",
+     "hex": "#a39a86"
+    }
+   ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/hyundai-ioniq-5/side-image.png",
+      "bytes": 171110,
+      "sha256": "091b7dd7760bc7d07283a813ad6a83660036e5e2c1debdbbc3d74cf7c030b3e1",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/hyundai-ioniq-5/side-mask.png",
+      "bytes": 90106,
+      "sha256": "e5177bf615dd1b43110238fcc57d85c5c2ddb800a0523e9ec2364e9a85773a33",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/hyundai-ioniq-5/side-shade.png",
+      "bytes": 38756,
+      "sha256": "86d654506e2d507c3eadff86cece983d117d88f9bdff8fd5b95c2c88e5f05167",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/hyundai-ioniq-5/side-light.png",
+      "bytes": 27740,
+      "sha256": "c64a5f8649c904c0de82381e71cc4210f24d62c9f8e91046e56d1bf259ce241b",
+      "width": 600,
+      "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/hyundai-ioniq-5/side-wheels-silver.webp",
+       "bytes": 11572,
+       "sha256": "6a67b2f526707b4ae002f4f5672f82fb6ab7be7541591ab56f86fc74db3e3e97",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/hyundai-ioniq-5/side-wheels-black.webp",
+       "bytes": 8660,
+       "sha256": "83e26e040902c7a93394516e72c56e9d62592127d9daae830f525427565869ab",
+       "width": 600,
+       "height": 300
+      }
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/hyundai-ioniq-5/top-image.png",
+      "bytes": 143497,
+      "sha256": "8e088a5508b70a0c881de434b08cb4e69058b2331b9d6cc81d4b5c540068b0a4",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/hyundai-ioniq-5/top-mask.png",
+      "bytes": 39214,
+      "sha256": "56bb1a8e35b04d3c439c4d60802a0be311461633f534f2d928390171153356be",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/hyundai-ioniq-5/top-shade.png",
+      "bytes": 29916,
+      "sha256": "2047989b03c4faf59ad93c3df18743024074c36f17fd62b9d5c8795725d1070d",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/hyundai-ioniq-5/top-light.png",
+      "bytes": 22797,
+      "sha256": "145a328d0863d239f1383c55494fb4fcd91020c20534f53d9e95969555e74f66",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/hyundai-ioniq-5/map-image.png",
+      "bytes": 9019,
+      "sha256": "1f014c2bb98a2f912004a825f6e50f2ede7a3cc215e4a4683e971fe8230ba7aa",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/hyundai-ioniq-5/map-mask.png",
+      "bytes": 6427,
+      "sha256": "86a5c4fd483ca6d4d63310c9d2df29d28afd8b70cd92f10b482aa6f4e107813d",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/hyundai-ioniq-5/map-shade.png",
+      "bytes": 2545,
+      "sha256": "f47fc82361431413458760c33b49fdcaaf4d1500c50c63b27d828919b998f938",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/hyundai-ioniq-5/map-light.png",
+      "bytes": 1483,
+      "sha256": "cce275e072f8cf93e32f122cae85fe1c5b6db542391da6203b5969d7498d0be0",
       "width": 100,
       "height": 100
      }
@@ -942,6 +1546,148 @@
       "path": "vehicles/hyundai-kona/map-light.png",
       "bytes": 2304,
       "sha256": "c053292f46f0bfeec8b6c391343a99cfdc784d0c123c1fd410b9fbd1efc7ee1c",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "kia-ev6",
+   "name": "Kia EV6",
+   "types": [
+    "I5"
+   ],
+   "alternative": true,
+   "paints": [
+    {
+     "name": "Snow white pearl",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Aurora black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Runway red",
+     "hex": "#b0161d"
+    },
+    {
+     "name": "Yacht blue",
+     "hex": "#1f3656"
+    },
+    {
+     "name": "Interstellar grey",
+     "hex": "#5d6063"
+    }
+   ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/kia-ev6/side-image.png",
+      "bytes": 135972,
+      "sha256": "97fbad947b9813284e95fd3be73d56001cde8118be7b94b8870822868f429840",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/kia-ev6/side-mask.png",
+      "bytes": 54973,
+      "sha256": "835311f4dae0df65a041f2de8e4878f2253a1d054276cae2826bf9f1e2618e66",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/kia-ev6/side-shade.png",
+      "bytes": 29047,
+      "sha256": "dda388a77d536917742376caffcb2b31e3284c7d0609c247bb06fa7bd76c707e",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/kia-ev6/side-light.png",
+      "bytes": 25200,
+      "sha256": "96ade3cef89d59c998306b5a9f6b464e22dd2ea6e5406c901c88eb5031fc177c",
+      "width": 600,
+      "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/kia-ev6/side-wheels-silver.webp",
+       "bytes": 9230,
+       "sha256": "5cfede6e430025748d7dc45ded02109d238052ead83e8cc51a0851315fbe33aa",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/kia-ev6/side-wheels-black.webp",
+       "bytes": 7264,
+       "sha256": "68b071c0c72c91d46f94a5f61fe4bb00a1d0129d7aea8c2b352bb2d5ef3edc4d",
+       "width": 600,
+       "height": 300
+      }
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/kia-ev6/top-image.png",
+      "bytes": 143497,
+      "sha256": "8e088a5508b70a0c881de434b08cb4e69058b2331b9d6cc81d4b5c540068b0a4",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/kia-ev6/top-mask.png",
+      "bytes": 39214,
+      "sha256": "56bb1a8e35b04d3c439c4d60802a0be311461633f534f2d928390171153356be",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/kia-ev6/top-shade.png",
+      "bytes": 29916,
+      "sha256": "2047989b03c4faf59ad93c3df18743024074c36f17fd62b9d5c8795725d1070d",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/kia-ev6/top-light.png",
+      "bytes": 22797,
+      "sha256": "145a328d0863d239f1383c55494fb4fcd91020c20534f53d9e95969555e74f66",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/kia-ev6/map-image.png",
+      "bytes": 9019,
+      "sha256": "1f014c2bb98a2f912004a825f6e50f2ede7a3cc215e4a4683e971fe8230ba7aa",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/kia-ev6/map-mask.png",
+      "bytes": 6427,
+      "sha256": "86a5c4fd483ca6d4d63310c9d2df29d28afd8b70cd92f10b482aa6f4e107813d",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/kia-ev6/map-shade.png",
+      "bytes": 2545,
+      "sha256": "f47fc82361431413458760c33b49fdcaaf4d1500c50c63b27d828919b998f938",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/kia-ev6/map-light.png",
+      "bytes": 1483,
+      "sha256": "cce275e072f8cf93e32f122cae85fe1c5b6db542391da6203b5969d7498d0be0",
       "width": 100,
       "height": 100
      }
@@ -1986,6 +2732,265 @@
    }
   },
   {
+   "id": "nissan-leaf-2018",
+   "name": "Nissan Leaf (from 2018)",
+   "types": [
+    "NL"
+   ],
+   "alternative": true,
+   "paints": [
+    {
+     "name": "Vivid blue",
+     "hex": "#1f78c1"
+    },
+    {
+     "name": "Pearl white",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Gun metallic",
+     "hex": "#55575a"
+    },
+    {
+     "name": "Jade frost metallic",
+     "hex": "#a9b59c"
+    },
+    {
+     "name": "Super black",
+     "hex": "#17181a"
+    }
+   ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/nissan-leaf-2018/side-image.png",
+      "bytes": 156148,
+      "sha256": "0bfb358ae9e7795ce2d3019e54c92a9e5693455fd9aa276ffdba531f824b05c9",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/nissan-leaf-2018/side-mask.png",
+      "bytes": 95553,
+      "sha256": "391578d1274e4a1576fc94d0cd3730afbe1d625a6e060beab7e4e866104b6407",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/nissan-leaf-2018/side-shade.png",
+      "bytes": 43047,
+      "sha256": "46ccb39f37df79bdfe24ebaf24f20f688d65e7c4e160f39ce3ba6d65686529d3",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/nissan-leaf-2018/side-light.png",
+      "bytes": 30871,
+      "sha256": "c32ae75d296f2c110f6b92875ac7d2ba0d9d41ddcfa7b0a0fa42651bc5247f73",
+      "width": 600,
+      "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/nissan-leaf-2018/side-wheels-silver.webp",
+       "bytes": 8002,
+       "sha256": "c9365ae619cb77dc3fa576578b4f0e7a009c54b2bc91ffd769dcc816df137087",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/nissan-leaf-2018/side-wheels-black.webp",
+       "bytes": 6392,
+       "sha256": "40eba02b59ca677064e98260cfd8c123f60c253d9ef2db5f26a943bb255802b2",
+       "width": 600,
+       "height": 300
+      }
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/nissan-leaf-2018/top-image.png",
+      "bytes": 119005,
+      "sha256": "18f60d5c35a1a0a1d495bbc7b1214330d26f22c8346510c5725dff455032d805",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/nissan-leaf-2018/top-mask.png",
+      "bytes": 51881,
+      "sha256": "8db951ff0afd7fc0ea03e66c86f53b49164f5255bc164dffc08cb9aa59468ac0",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/nissan-leaf-2018/top-shade.png",
+      "bytes": 35409,
+      "sha256": "2a4f22709a413cb2b1dd3160b961fa913e2fb31e76c68e5e14f0969fb7cdce2d",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/nissan-leaf-2018/top-light.png",
+      "bytes": 28574,
+      "sha256": "60f00deaf70705120a2a8cc66191dfd7b9747123835dc5ea2bc087d963471b99",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/nissan-leaf-2018/map-image.png",
+      "bytes": 6941,
+      "sha256": "fb3ba268b9eb0151f209e4c3a07511ea2e34525b913e71ededc244a7d255de24",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/nissan-leaf-2018/map-mask.png",
+      "bytes": 6095,
+      "sha256": "a8c52034d4de95166cc4bd9625f62daed6c9b6c1b7a24312d7f6c6b34ab4c8c5",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/nissan-leaf-2018/map-shade.png",
+      "bytes": 2508,
+      "sha256": "3731aa4ed456d3c7732a3a729ded61c388f4895cbcebf6571e29871bc6c1d285",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/nissan-leaf-2018/map-light.png",
+      "bytes": 1498,
+      "sha256": "fcf43989aa62936e0664fffad7c385cf6e98770f1fe99460ac482b02ba0f0b99",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "niu-mqi-gt",
+   "name": "NIU MQi GT EVO",
+   "types": [
+    "NEVO"
+   ],
+   "paints": [
+    {
+     "name": "Orange",
+     "hex": "#e0581a"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Silver",
+     "hex": "#a3a6aa"
+    },
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    }
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/niu-mqi-gt/side-image.png",
+      "bytes": 104588,
+      "sha256": "017af7373cf0a52f6c4571a429e99c77f43bf262f71bd219d1f852ba92e818d0",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/niu-mqi-gt/side-mask.png",
+      "bytes": 37307,
+      "sha256": "3f5f32b7f2338ea6c646575e12f05351e245e1851d7c92d9d3eb91b410943343",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/niu-mqi-gt/side-shade.png",
+      "bytes": 15940,
+      "sha256": "45a6bc908738c0b329df3ec5d0b85e519c8076755fc1197a3c15136f2ef49d13",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/niu-mqi-gt/side-light.png",
+      "bytes": 11845,
+      "sha256": "7253c20a48367ee09b0f992294868d5364f40b3f2922eca3ee2a32c7b9fb18c6",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/niu-mqi-gt/top-image.png",
+      "bytes": 142913,
+      "sha256": "6f39a5697049c63ea3d85492db22747e7c4c7f197008cc95a6439ba48c1c0a7e",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/niu-mqi-gt/top-mask.png",
+      "bytes": 12371,
+      "sha256": "77d624dee3343bc0a6332c698071efa088cadbf2cab7481dd15bf5e7bfd9e2dd",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/niu-mqi-gt/top-shade.png",
+      "bytes": 5923,
+      "sha256": "f7083b8856966a8eefa35453290f343d29e6f140cc84727af86034427fc7bfd3",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/niu-mqi-gt/top-light.png",
+      "bytes": 5155,
+      "sha256": "709a9432fe3fdbec43da6ebe94e54816250823337a3eabfc1aaeaf30d063d332",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/niu-mqi-gt/map-image.png",
+      "bytes": 7963,
+      "sha256": "436fe89c2c0f383ec7b78d5567bb4401d4ff53524705890e1f3476c2b2b653af",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/niu-mqi-gt/map-mask.png",
+      "bytes": 1343,
+      "sha256": "177d10345b60a45320bd7a6caf90cee83499408bfbb5705e693a0127181ed9f7",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/niu-mqi-gt/map-shade.png",
+      "bytes": 517,
+      "sha256": "fdd1f0bd9de621d1c6368637577ed7318cf06bb9e800993de0af460a47120f1c",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/niu-mqi-gt/map-light.png",
+      "bytes": 421,
+      "sha256": "ff2424aea1c7fd23625c9d78fe20ad28d992345ecfe808ba9a9d26e62fa9201c",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
    "id": "opel-ampera",
    "name": "Opel Ampera",
    "types": [
@@ -2672,6 +3677,415 @@
      },
      "light": {
       "path": "vehicles/smart-ed/map-light.png",
+      "bytes": 2631,
+      "sha256": "4d3c5bb5d8f521943479a27f940f5795c4d973be1b90e71602ebfd71f7f68d38",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "smart-eq-forfour",
+   "name": "Smart EQ forfour",
+   "types": [
+    "SQ"
+   ],
+   "alternative": true,
+   "paints": [
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    },
+    {
+     "name": "Silver",
+     "hex": "#a3a6aa"
+    },
+    {
+     "name": "Red",
+     "hex": "#b01c28"
+    }
+   ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/smart-eq-forfour/side-image.png",
+      "bytes": 174489,
+      "sha256": "66f92bb53c6bf48b73bb6842b03df22ff619bb8bd395e625bcfc707151124032",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/smart-eq-forfour/side-mask.png",
+      "bytes": 79899,
+      "sha256": "33ca648b6c4b9908cdd528010a81efd52ab863fd2fd787f14a6e43c951f3fa89",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/smart-eq-forfour/side-shade.png",
+      "bytes": 40520,
+      "sha256": "476e7cbf99540682a7844d9920b39fac1c4b3ac8c6d55940267267fff2e6a163",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/smart-eq-forfour/side-light.png",
+      "bytes": 30652,
+      "sha256": "c9528a17e8e9150aab5c253cf2a9b0ba2ab84eeeb6cc5123937fd217b025c0ad",
+      "width": 600,
+      "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/smart-eq-forfour/side-wheels-silver.webp",
+       "bytes": 8298,
+       "sha256": "cadb6646f18a6a0ffa2a7cc2de88fa90f217b5ecb6bce2616bbfed5ab1805087",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/smart-eq-forfour/side-wheels-black.webp",
+       "bytes": 6740,
+       "sha256": "b338d7a97ed8edc86dcf0359efac9f705c581ba43277954d064f23caa41e0e0b",
+       "width": 600,
+       "height": 300
+      }
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/smart-eq-forfour/top-image.png",
+      "bytes": 70365,
+      "sha256": "185013eb73ac810d885560e13407b41704bc50bfd6e56331fbb2de7077613f93",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/smart-eq-forfour/top-mask.png",
+      "bytes": 43309,
+      "sha256": "e9c9c6c1af152bdf72b4cd7b52dc72c9814a468b0f8b4c1195297ae520be7d97",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/smart-eq-forfour/top-shade.png",
+      "bytes": 32278,
+      "sha256": "7fd15ceae7ca7f5ca1704e604711ebde85748660fb3f3856326d740c63456cc6",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/smart-eq-forfour/top-light.png",
+      "bytes": 26466,
+      "sha256": "f7d238ca6fc85f498ba600b8c4f0d68d81f496a0a7a303e970899f4a8b55f080",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/smart-eq-forfour/map-image.png",
+      "bytes": 6498,
+      "sha256": "91138196d020460212dc7d30a89ff1fe43588b5a298c1ce0686a89f4a0ee214b",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/smart-eq-forfour/map-mask.png",
+      "bytes": 5620,
+      "sha256": "6e73d356b0170e97687621043a2e8c1ff9ff5ac806e9831b2d40ebe03274e789",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/smart-eq-forfour/map-shade.png",
+      "bytes": 2697,
+      "sha256": "e6fa4cea8476fb7083fed9d02d1b5ebd669254391c976e0da4f41182127b6fae",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/smart-eq-forfour/map-light.png",
+      "bytes": 1897,
+      "sha256": "30af4124a894eadaa08b301555c2799a7bddd15c85680463f6c6189c1b324b65",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "smart-eq-fortwo",
+   "name": "Smart EQ fortwo",
+   "types": [
+    "SQ"
+   ],
+   "paints": [
+    {
+     "name": "Red",
+     "hex": "#b01c28"
+    },
+    {
+     "name": "White",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    }
+   ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/smart-eq-fortwo/side-image.png",
+      "bytes": 136517,
+      "sha256": "2807509cf223e8b7fe1ced1c96912514df6d0a837d4899b230795bdb15525475",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/smart-eq-fortwo/side-mask.png",
+      "bytes": 58790,
+      "sha256": "c20d4e2cda8ebef0542c32dc3b4aa1baf18b9ffc79a79ba007f35a054b815012",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/smart-eq-fortwo/side-shade.png",
+      "bytes": 28632,
+      "sha256": "b00dd811dec4b5df354f9a768ac0522504085318952ba79a9e7a97b62c4816b9",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/smart-eq-fortwo/side-light.png",
+      "bytes": 21851,
+      "sha256": "7a8ad7f86f7a4ce31e804e4a3dfad257f0cc1dac34770a16341495270cccd23e",
+      "width": 600,
+      "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/smart-eq-fortwo/side-wheels-silver.webp",
+       "bytes": 5014,
+       "sha256": "b2a6c57ff99c44e67abdd954bc1b1cec381704be92fd065b424f7898f536530c",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/smart-eq-fortwo/side-wheels-black.webp",
+       "bytes": 4086,
+       "sha256": "9ae6a94f4ea9c225af09ba9557264590b82db7148fc51026056463473817879c",
+       "width": 600,
+       "height": 300
+      }
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/smart-eq-fortwo/top-image.png",
+      "bytes": 109668,
+      "sha256": "f07bdf340c713868b075e7cecae6a1d7c1648f1d1ca04fa2e53695498bbd9dfb",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/smart-eq-fortwo/top-mask.png",
+      "bytes": 84262,
+      "sha256": "1a92217576c61500622c22d2ba207e28777a34b69b68b98f34246c0da2209f62",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/smart-eq-fortwo/top-shade.png",
+      "bytes": 40145,
+      "sha256": "67740b9d8454b6db5319aa7cfa52c5abccd221a4c6c859cbcc199bdb84dd9468",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/smart-eq-fortwo/top-light.png",
+      "bytes": 30099,
+      "sha256": "c9e3ef9b8e961319cc8cb21e7932a74326b922de7bb47e19c79ae1d2efdaacac",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/smart-eq-fortwo/map-image.png",
+      "bytes": 11466,
+      "sha256": "f739a47a2a45626b0eac134cce2b01ff8bf5d4c20f2bd4c6125466246298c30e",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/smart-eq-fortwo/map-mask.png",
+      "bytes": 10154,
+      "sha256": "514a5e2681fed7c3c81a81c9840719890d210dee8e1265076f75ad4d16ce5b90",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/smart-eq-fortwo/map-shade.png",
+      "bytes": 2836,
+      "sha256": "0abb147b217362266dc4b2f527142dc28b1a2dfc682d3a4737be3e4d0a79af42",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/smart-eq-fortwo/map-light.png",
+      "bytes": 2631,
+      "sha256": "4d3c5bb5d8f521943479a27f940f5795c4d973be1b90e71602ebfd71f7f68d38",
+      "width": 100,
+      "height": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "smart-eq-fortwo-cabrio",
+   "name": "Smart EQ fortwo cabrio",
+   "types": [
+    "SQ"
+   ],
+   "alternative": true,
+   "paints": [
+    {
+     "name": "Lava orange",
+     "hex": "#d8561c"
+    },
+    {
+     "name": "Crystal white",
+     "hex": "#eceeed"
+    },
+    {
+     "name": "Grey",
+     "hex": "#4d4f52"
+    },
+    {
+     "name": "Black",
+     "hex": "#17181a"
+    }
+   ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/smart-eq-fortwo-cabrio/side-image.png",
+      "bytes": 167094,
+      "sha256": "7afacbaa4b2180fca391d8c25cdafa3942e4d961e9270931c619ffec3a447a53",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/smart-eq-fortwo-cabrio/side-mask.png",
+      "bytes": 98014,
+      "sha256": "5c34edd0a50ffa4cb68c4ffab2875277bdf5a419daa64b50b7e6179c475b1f77",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/smart-eq-fortwo-cabrio/side-shade.png",
+      "bytes": 48518,
+      "sha256": "fee64be17df9942224016866d5bd72ba8eb41ea6f6514c79f471db9f11d0727a",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/smart-eq-fortwo-cabrio/side-light.png",
+      "bytes": 38524,
+      "sha256": "c0fa7bce95e9c8f047212e2fd22906b2bf98a39f64aa622685235173ed04bb3e",
+      "width": 600,
+      "height": 300
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/smart-eq-fortwo-cabrio/side-wheels-silver.webp",
+       "bytes": 10544,
+       "sha256": "b2b90400f553ba34723224301a7a3c39c0b1382279dac24e09fd93a8bd6d1217",
+       "width": 600,
+       "height": 300
+      },
+      "black": {
+       "path": "vehicles/smart-eq-fortwo-cabrio/side-wheels-black.webp",
+       "bytes": 8260,
+       "sha256": "eface83dfff94607873c3c55857e5551d73b57a5c32c16c1939c008e959c63ba",
+       "width": 600,
+       "height": 300
+      }
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/smart-eq-fortwo-cabrio/top-image.png",
+      "bytes": 109668,
+      "sha256": "f07bdf340c713868b075e7cecae6a1d7c1648f1d1ca04fa2e53695498bbd9dfb",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/smart-eq-fortwo-cabrio/top-mask.png",
+      "bytes": 84262,
+      "sha256": "1a92217576c61500622c22d2ba207e28777a34b69b68b98f34246c0da2209f62",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/smart-eq-fortwo-cabrio/top-shade.png",
+      "bytes": 40145,
+      "sha256": "67740b9d8454b6db5319aa7cfa52c5abccd221a4c6c859cbcc199bdb84dd9468",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/smart-eq-fortwo-cabrio/top-light.png",
+      "bytes": 30099,
+      "sha256": "c9e3ef9b8e961319cc8cb21e7932a74326b922de7bb47e19c79ae1d2efdaacac",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/smart-eq-fortwo-cabrio/map-image.png",
+      "bytes": 11466,
+      "sha256": "f739a47a2a45626b0eac134cce2b01ff8bf5d4c20f2bd4c6125466246298c30e",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/smart-eq-fortwo-cabrio/map-mask.png",
+      "bytes": 10154,
+      "sha256": "514a5e2681fed7c3c81a81c9840719890d210dee8e1265076f75ad4d16ce5b90",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/smart-eq-fortwo-cabrio/map-shade.png",
+      "bytes": 2836,
+      "sha256": "0abb147b217362266dc4b2f527142dc28b1a2dfc682d3a4737be3e4d0a79af42",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/smart-eq-fortwo-cabrio/map-light.png",
       "bytes": 2631,
       "sha256": "4d3c5bb5d8f521943479a27f940f5795c4d973be1b90e71602ebfd71f7f68d38",
       "width": 100,

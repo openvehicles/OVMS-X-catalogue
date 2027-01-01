@@ -1,0 +1,33 @@
+{
+  "name": "Nissan Leaf (from 2018)",
+  "types": [
+    "NL"
+  ],
+  "alternative": true,
+  "paints": [
+    {
+      "name": "Vivid blue",
+      "hex": "#1f78c1"
+    },
+    {
+      "name": "Pearl white",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Gun metallic",
+      "hex": "#55575a"
+    },
+    {
+      "name": "Jade frost metallic",
+      "hex": "#a9b59c"
+    },
+    {
+      "name": "Super black",
+      "hex": "#17181a"
+    }
+  ],
+  "wheels": [
+    "silver",
+    "black"
+  ]
+}

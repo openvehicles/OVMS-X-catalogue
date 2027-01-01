@@ -1,0 +1,15 @@
+{
+  "name": "Energica Ego",
+  "types": [
+    "NR",
+    "EN",
+    "NRJK"
+  ],
+  "alternative": true,
+  "paints": [
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    }
+  ]
+}

@@ -63,7 +63,10 @@ def save(values, alpha, path):
 for folder in sorted(p for p in ROOT.iterdir() if p.is_dir() and (len(sys.argv) < 2 or p.name in sys.argv[1:])):
     for path in sorted(folder.glob("*-mask.*")):
         mask = np.asarray(Image.open(path).convert("RGBA")).astype(float) / 255
-        shade, light = (from_hero if path.name.startswith("hero") else from_grey)(mask)
+        if mask[..., 3].max() <= SOLID:  # nothing to paint
+            shade = light = np.zeros(mask.shape[:2])
+        else:
+            shade, light = (from_hero if path.name.startswith("hero") else from_grey)(mask)
         save(shade, mask[..., 3], path.with_name(path.name.replace("mask", "shade")))
         save(light, mask[..., 3], path.with_name(path.name.replace("mask", "light")))
     print(folder.name)

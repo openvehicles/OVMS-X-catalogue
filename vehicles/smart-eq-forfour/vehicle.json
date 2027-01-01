@@ -1,0 +1,29 @@
+{
+  "name": "Smart EQ forfour",
+  "types": [
+    "SQ"
+  ],
+  "alternative": true,
+  "paints": [
+    {
+      "name": "White",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Silver",
+      "hex": "#a3a6aa"
+    },
+    {
+      "name": "Red",
+      "hex": "#b01c28"
+    }
+  ],
+  "wheels": [
+    "silver",
+    "black"
+  ]
+}

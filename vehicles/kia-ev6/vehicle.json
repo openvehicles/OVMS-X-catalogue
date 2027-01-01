@@ -1,0 +1,33 @@
+{
+  "name": "Kia EV6",
+  "types": [
+    "I5"
+  ],
+  "alternative": true,
+  "paints": [
+    {
+      "name": "Snow white pearl",
+      "hex": "#eceeed"
+    },
+    {
+      "name": "Aurora black",
+      "hex": "#17181a"
+    },
+    {
+      "name": "Runway red",
+      "hex": "#b0161d"
+    },
+    {
+      "name": "Yacht blue",
+      "hex": "#1f3656"
+    },
+    {
+      "name": "Interstellar grey",
+      "hex": "#5d6063"
+    }
+  ],
+  "wheels": [
+    "silver",
+    "black"
+  ]
+}
