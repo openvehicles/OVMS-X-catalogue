@@ -1,19 +1,20 @@
 # OVMS-X catalogue
 
-Vehicle pictures and standard panels for the OVMS-X app. They are kept outside the app so that it stays small, and so that a car or a panel can be added without an app update.
+Vehicle pictures, standard panels and the abilities of each supported vehicle, for the OVMS-X app. They are kept outside the app so that it stays small, and so that a car or a panel can be added without an app update.
 
-The repository is published as a website with GitHub Pages. The app reads `catalogue.json` and downloads only the files it needs. `index.html` shows every car in any paint colour.
+The repository is published as a website with GitHub Pages. The app reads `catalogue.json` and downloads only the files it needs. `index.html` shows every car in any paint colour, and its manual.
 
 ## Structure
 
 | Path | Content |
 |:--|:--|
 | `vehicles/<maker-model>/` | One car: `vehicle.json`, its pictures and an optional 3D model |
+| `types.json` | Every vehicle type of the OVMS module: its manual and what it can do |
 | `panels/<name>.json` | One standard panel, for any car or for certain types |
 | `catalogue.json` | The list the app reads. Built by `tools/build.py`; do not edit it |
 | `catalogue.schema.json` | The format of `catalogue.json` |
 | `tools/build.py` | Checks everything and builds `catalogue.json` |
-| `index.html` | Preview page |
+| `index.html` | The website |
 
 To add or change something, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -52,13 +53,28 @@ The code is in `index.html`.
 
 `paints` lists the factory colours, with approximate screen values: a picture cannot show metallic paint exactly. Most names come from the pictures of the older Android and iOS apps. Corrections are welcome.
 
+All pictures of `side` and `hero` point to the right and have no shadow on the ground.
+
+## Types
+
+`types.json` lists every type code of the OVMS firmware, also for vehicles without a picture. `docs` is the page of the manual. `can` holds what the firmware does with that vehicle, read from its source code:
+
+| Word | Meaning |
+|:--|:--|
+| `lock`, `valet`, `homelink`, `wake` | These commands work |
+| `climate`, `climateSchedule` | Switch the climate control on and off; weekly timers for it |
+| `chargeStart`, `chargeStop`, `chargeMode`, `chargeCurrent`, `chargeTimer`, `cooldown` | These charging commands work |
+| `tyrePressure`, `tyreTemp`, `cabinTemp`, `ambientTemp`, `doors`, `locked`, `hvac` | The vehicle reports these |
+
+An app hides what a type cannot do, and offers everything for a type that is not listed. Some commands also need a setting in the module, such as write access to the CAN bus.
+
 ## Panels
 
 A panel is a list of widgets, placed in order at `half` or `full` width. Metrics have their standard OVMS names. A panel without `types` suits any car. The app copies a panel when the user adds it, so later changes here do not alter it.
 
 ## Rules for apps
 
-- Read `catalogue.json` at most once a day, and keep downloaded files on the device.
+- Read `catalogue.json` once per start of the app at most, and keep downloaded files on the device.
 - Paths are relative to the address of `catalogue.json`.
 - Add the start of the file's hash to the address, for example `side-image.png?v=a63dc002`, so that a cache cannot return an older file. Check the SHA-256 after the download.
 - Ignore widget types and fields you do not know.
@@ -67,4 +83,4 @@ A panel is a list of widgets, placed in order at `half` or `full` width. Metrics
 
 ## Licence
 
-The code, the panels and the catalogue format are under the [MIT licence](LICENSE). The vehicle pictures are not covered by it: they come from the OVMS-X prototype and their origin is not fully recorded. The `hero` pictures are AI-generated renders made for this project. A car's `credit` field names the source where it is known.
+Everything here is under the [MIT licence](LICENSE): the code, the panels, the catalogue format and the vehicle pictures. The pictures were contributed to the Open Vehicles project under that licence. The `hero` pictures are AI-generated renders made for the project. Vehicle names and badges are trademarks of their makers and only identify the vehicles.

@@ -34,29 +34,29 @@
     "side": {
      "image": {
       "path": "vehicles/bmw-i3/side-image.png",
-      "bytes": 169150,
-      "sha256": "fcb4139c42a5bcc8ee224d5c5e0a4b6d8719abb9f9c8000df6c5834ad43b589e",
+      "bytes": 159337,
+      "sha256": "a2d84329dc8f8b79e584e50dd9c5b3fd8d19683d3dc099fdc984ae826984ae22",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/bmw-i3/side-mask.png",
-      "bytes": 68773,
-      "sha256": "cc574e9661add7a491c137623e01d214982f91c8405fb5f2b0e80252c87ee38b",
+      "bytes": 63491,
+      "sha256": "584a04d811e0f8cbbb0e9860bf512e1144d240f9557ac533d44f70544e48a0d1",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/bmw-i3/side-shade.png",
-      "bytes": 28067,
-      "sha256": "853f9bf4396879132c1bdcea3fbff2c2de5c3cf4af86cd408bfafb0c8606c427",
+      "bytes": 33897,
+      "sha256": "7bf662009c94d4d6b3bb53f2041869702bc97d6c0d9e12fe0ef5986bdc45a37b",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/bmw-i3/side-light.png",
-      "bytes": 24434,
-      "sha256": "b570744755ec71affa0fa6e02d096cae8c9a0000209b76a29d5f7ee9164a35f5",
+      "bytes": 29210,
+      "sha256": "9cfcea54b3b80477b2a718f943c4396465d939dd2efe9e8d11ef4bdc529a6a77",
       "width": 600,
       "height": 300
      }
@@ -124,44 +124,44 @@
     "hero": {
      "image": {
       "path": "vehicles/bmw-i3/hero-image.webp",
-      "bytes": 86764,
-      "sha256": "41caeda7636f8ce82616601daa9cffb8b1e707f58ac02486ae0e05036a82495e",
+      "bytes": 83902,
+      "sha256": "c60c748ede25c8198065e50cd3e2d24f79568746585b31bfc322e093c05feae9",
       "width": 1095,
       "height": 623
      },
      "mask": {
       "path": "vehicles/bmw-i3/hero-mask.webp",
-      "bytes": 158310,
-      "sha256": "00657df0817cccdc535f5012a7252fdbb10814d62a087283949fd6ee5434bdc7",
+      "bytes": 158088,
+      "sha256": "d41f7e34de76afb499730cd2a8f13789c19a489d14bb3af48350e065780c8daf",
       "width": 1095,
       "height": 623
      },
      "shade": {
       "path": "vehicles/bmw-i3/hero-shade.webp",
-      "bytes": 50268,
-      "sha256": "b7c19db712f41e219d60edb454a4a3c0ad416bd71d3093070d6e05d0c069df44",
+      "bytes": 51156,
+      "sha256": "0fc5e9e15374eaaa247e644cca5f2f00a51dac160243453dc7fd42e510b2abc7",
       "width": 1095,
       "height": 623
      },
      "light": {
       "path": "vehicles/bmw-i3/hero-light.webp",
-      "bytes": 69686,
-      "sha256": "42bb1a2d4ef265429595004b8d04275782844a87611b7c212b57fbdcf8fd6028",
+      "bytes": 70744,
+      "sha256": "47d1ef0c7057e9a37d052ff9be939ccc06f6d342faf89f3247d0e0fa800ae4c7",
       "width": 1095,
       "height": 623
      },
      "wheels": {
       "silver": {
        "path": "vehicles/bmw-i3/hero-wheels-silver.webp",
-       "bytes": 28392,
-       "sha256": "5fa910a9adb6b72b88690b6b0be80fbaa217e501b2dc85ea40231a4463e5e087",
+       "bytes": 28216,
+       "sha256": "6d524f5c077be2a465ffd543899e5fae82119acefc7801ff674d0ccfb9460b71",
        "width": 1095,
        "height": 623
       },
       "black": {
        "path": "vehicles/bmw-i3/hero-wheels-black.webp",
-       "bytes": 22614,
-       "sha256": "22de146152d2d675c6d0f3c80f39826cd84eb8d994a8abab0fabf77282e8f4f3",
+       "bytes": 22454,
+       "sha256": "ca6651b3b9a150c66bfb929fe9b17778e6923e1cb1b91af08d0d3c579621c55b",
        "width": 1095,
        "height": 623
       }
@@ -173,8 +173,9 @@
    "id": "chevrolet-bolt-ev",
    "name": "Chevrolet Bolt EV",
    "types": [
-    "CBOLTEV",
-    "CBOLT"
+    "CBOLT",
+    "VBE",
+    "OAE"
    ],
    "paints": [
     {
@@ -190,29 +191,29 @@
     "side": {
      "image": {
       "path": "vehicles/chevrolet-bolt-ev/side-image.png",
-      "bytes": 204711,
-      "sha256": "e7bd1ab67fea898a5a262817fec6a3d61223b3355d829c88e3919b97e82f245a",
+      "bytes": 195742,
+      "sha256": "53c88fa46f86a5b050c458695ddd4279ecadfab1834e3dd2773c758ac7f9a7bd",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/chevrolet-bolt-ev/side-mask.png",
-      "bytes": 91418,
-      "sha256": "2f0f355b6731fdfdd3c6341c4bd7af0b2a378d8d52d31f2826f0612d0621b016",
+      "bytes": 84420,
+      "sha256": "3650ae0d6972054d88bf073255a02ed3f8d0ee07f9da02f44bc587d2fa03ecb5",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/chevrolet-bolt-ev/side-shade.png",
-      "bytes": 36072,
-      "sha256": "a92c6c9e3d241a7656443f3ada6dfb9575da268a8d48f13c7302fa9c473eca8c",
+      "bytes": 42598,
+      "sha256": "36a044e61589a565cd96bdf573212cd71e6e4735586287c6961c1ad7096767e9",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/chevrolet-bolt-ev/side-light.png",
-      "bytes": 30523,
-      "sha256": "3187bdddee1c2ba2332e1b5452d4334ff67fbc6cfdfde74fb6dceee4eeb4e2cf",
+      "bytes": 35996,
+      "sha256": "ee91694978788b10f511de4f6fc7fba2209b5bad788d0764c9db38a8aa7fa5ff",
       "width": 600,
       "height": 300
      },
@@ -331,44 +332,44 @@
     "side": {
      "image": {
       "path": "vehicles/chevrolet-volt/side-image.png",
-      "bytes": 195488,
-      "sha256": "e37e000d0f8498adbcc25738014cee6f2e896b1bd298f4535206e650e4772514",
+      "bytes": 185786,
+      "sha256": "d907ff919ea803466bba0c9b0727bc2285d1fcacd6d8e12ff5c344fcb97ffabc",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/chevrolet-volt/side-mask.png",
-      "bytes": 96870,
-      "sha256": "6d5d0c03a345d835befae2ac813edd3e2c9cc850fc9532067eaa29dbd3f2864f",
+      "bytes": 89988,
+      "sha256": "ae2cd8803cf3083ae850e64b38b54338e7d9db10c80d7f7258fe3871e340cce2",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/chevrolet-volt/side-shade.png",
-      "bytes": 37695,
-      "sha256": "574c321531a74bade730f03addb554a73491a01175b90ace7e517373d69075fa",
+      "bytes": 44063,
+      "sha256": "63a7813d8857942570883f669469bbe2cc4b496b2a70d3b10f39a3fae7ff74ee",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/chevrolet-volt/side-light.png",
-      "bytes": 29720,
-      "sha256": "db8ec41588972792daad58dc3b87d79a7631976529fddde64bdd91955aa3ae75",
+      "bytes": 35011,
+      "sha256": "f831e8a0a95a1022eaa4c688f732b2a38ec9f8e2299630be1aaeb582fd7ff6b7",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/chevrolet-volt/side-wheels-silver.webp",
-       "bytes": 7952,
-       "sha256": "2d64ef4e538d768325719a474188f84f3555caa83d7ff290c63eaabec842bfd5",
+       "bytes": 7814,
+       "sha256": "6444c19f735f3c71d1c8521ebc415deec5818f928c35f24bd4a6736727c9793f",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/chevrolet-volt/side-wheels-black.webp",
-       "bytes": 6416,
-       "sha256": "f98e89857fb80e18da3e5e018f3c8e678714e6918f35668d50fde10ad0dcff9b",
+       "bytes": 6244,
+       "sha256": "9e89537213e5a3ebf40c077c57e70e5c665ea65acab846039daff80340b1282d",
        "width": 600,
        "height": 300
       }
@@ -456,44 +457,44 @@
     "side": {
      "image": {
       "path": "vehicles/fiat-500e/side-image.png",
-      "bytes": 148696,
-      "sha256": "6c4e75ae2a5be259e300d147a2422ece4cb61a138d73521945ab678b4806fcb6",
+      "bytes": 135334,
+      "sha256": "6968b4bbc7147325eb889aac5497d21f0c38d7b21b7d135c833b5cddae31265b",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/fiat-500e/side-mask.png",
-      "bytes": 87491,
-      "sha256": "4494692232c597fe91d55de877f075cd9b19ece0c05a03bd9b0e27ab6c4b759a",
+      "bytes": 81531,
+      "sha256": "02d06b807e86fe2b5ecef92604b90fac3ab8dce357f5d694ca39ef7f4a5cb2da",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/fiat-500e/side-shade.png",
-      "bytes": 36952,
-      "sha256": "c3c7667dfdd6a4641cc596850a0fa64806bfefe2f8cdfae58a34f7099b9c0339",
+      "bytes": 43666,
+      "sha256": "cfe39fe3ef93dfeaf71e775efefd09406315cace5c321f71aef421a8897d5032",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/fiat-500e/side-light.png",
-      "bytes": 33574,
-      "sha256": "fe1adae12cbfd61e3ca484fedf365abe67e71a7e98917d353854786f64618622",
+      "bytes": 39277,
+      "sha256": "a459c4604d80b2d0caf3a9ad226af1f5da10f39e2687c9469eda45510d167fca",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/fiat-500e/side-wheels-silver.webp",
-       "bytes": 6546,
-       "sha256": "cfb1ad80ae20af3f4c271691cd7a45a5fe96af69f8da8f30a37eff11a01a954c",
+       "bytes": 6548,
+       "sha256": "6ac9f6fd1bbff224e4be0bc53430477681b080a20c231f4cbd45e7a3b557642e",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/fiat-500e/side-wheels-black.webp",
-       "bytes": 5558,
-       "sha256": "19c2914ef53acbcb9d830aaf028d5657304cbffb0953d9293f45567a381e1c48",
+       "bytes": 5552,
+       "sha256": "88ee635ae81e863e0f625e941934f2f7871f0cebc0fa6da16b7ac060716c92d6",
        "width": 600,
        "height": 300
       }
@@ -574,51 +575,51 @@
     "side": {
      "image": {
       "path": "vehicles/generic/side-image.png",
-      "bytes": 215865,
-      "sha256": "8ba6144eb5ad5fc88324a437144441073ee62841db7fa609804ae94bb4c79aba",
+      "bytes": 218413,
+      "sha256": "35a2fd9cb7933a5c1e9e50bcec10a307edcf58b85c7502ec7830bb9a77ee08d1",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/generic/side-mask.png",
-      "bytes": 112678,
-      "sha256": "c0fbb6d34107342bbf6658f701e34977e349ec56dfe8270e5213a27c4a654010",
+      "bytes": 107384,
+      "sha256": "d5559036e1b0a1c2e79355d8e0b90f1f3550a3de8c15212dce0580341be7ebed",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/generic/side-shade.png",
-      "bytes": 42020,
-      "sha256": "62dd562c54f087918fa2f73c296d291699547df1c967faa8c154b0522926c013",
+      "bytes": 50924,
+      "sha256": "9e9e459d0e76c669c01e0f4c4eab3c72c3a7308c7624a59c9920fdcc27826648",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/generic/side-light.png",
-      "bytes": 36773,
-      "sha256": "5f43906676a41a516b5dae50ada816be720ea045b1733d8dc65a26cd7c47cda6",
+      "bytes": 43866,
+      "sha256": "de0d4bb12d998f7de947b2bd770abb505b1d7233bdb532f384259dfe0ca0d050",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/generic/side-wheels-silver.webp",
-       "bytes": 8020,
-       "sha256": "57e505737a7f115baf46ecbcb2683523dba1ebf9923fc45eb122bb012d776b93",
+       "bytes": 8288,
+       "sha256": "65e91afaa32f01f3d88bf8236dbeedfb1338ffe6adbc6677db5470278c136f60",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/generic/side-wheels-black.webp",
-       "bytes": 6440,
-       "sha256": "85e409ca6152ecb03696c441330d46dc62202cecf09fb98220d0eb8c60b32de2",
+       "bytes": 6456,
+       "sha256": "7f2e348c7de4a644a95cbdf3ed5c03fc23234eaff7051108bd4654f030b6ff03",
        "width": 600,
        "height": 300
       },
       "covers": {
        "path": "vehicles/generic/side-wheels-covers.webp",
-       "bytes": 7164,
-       "sha256": "7112c85f6a3a08b6a12243e8fecaf4c8acca5417e06dfe25ee7c266f8b2b3842",
+       "bytes": 7290,
+       "sha256": "8ed98145274153cfae39875c7399d4c15ffcd528e31e992dda27b23b20b756b4",
        "width": 600,
        "height": 300
       }
@@ -700,44 +701,44 @@
     "side": {
      "image": {
       "path": "vehicles/hyundai-ioniq-electric/side-image.png",
-      "bytes": 176098,
-      "sha256": "397dcb421148c4514f18921f7fd3fa48e93b43a5655b3571eca44150da717dac",
+      "bytes": 176938,
+      "sha256": "201849a2f4efcd37cde64a18b527551e49417298b8c001100a22f366e510aa9c",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/hyundai-ioniq-electric/side-mask.png",
-      "bytes": 93658,
-      "sha256": "1deba5f4722ace358c22257e64d9a58d18502deb88122f9f635bce39ff7b9d49",
+      "bytes": 87038,
+      "sha256": "e6762b6da7237887781ae184ee2c4576fdfa343d0d4bfa3ac44a5af01a77e074",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/hyundai-ioniq-electric/side-shade.png",
-      "bytes": 37069,
-      "sha256": "e175844bdbd31841da88d1e0c8e949b796d87e12856e9347948acf189af7f226",
+      "bytes": 43510,
+      "sha256": "66774912a9ef64805bfeff54e86b9b3651b716feceed462d8f123d31a425ce58",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/hyundai-ioniq-electric/side-light.png",
-      "bytes": 30832,
-      "sha256": "6bd5b235ae704c587be53581f490bef4df4a8af19186438f4c46fee761ac7b43",
+      "bytes": 35987,
+      "sha256": "86cdb15770791f051a5ad86f8fc735f73d485c3b6ec90a543e5433e6ac07b740",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/hyundai-ioniq-electric/side-wheels-silver.webp",
-       "bytes": 8848,
-       "sha256": "bda01d0397ac3a066114e78abc0eb2c9ac24173c2ebcd4addf86193afbe46cc2",
+       "bytes": 8846,
+       "sha256": "43c4b5d8eef0c3223341af06f532262442af9442e611be4b2018a137c1c3f856",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/hyundai-ioniq-electric/side-wheels-black.webp",
        "bytes": 6800,
-       "sha256": "4cd8f37aa172db2913f645ac6ca325703b5604b4688733a44c1ae9c7a1152d94",
+       "sha256": "25262b5d2a5600184c5507179a04229a0b884de33297655012ef2a562a5c2ab7",
        "width": 600,
        "height": 300
       }
@@ -842,44 +843,44 @@
     "side": {
      "image": {
       "path": "vehicles/hyundai-kona/side-image.png",
-      "bytes": 143288,
-      "sha256": "b7ac6ba50db5408d7cdb16de14160269dec9c091fca8249b1b784da38305bbc1",
+      "bytes": 142891,
+      "sha256": "641e0b846614cd687b05856a55f871c4dade2b7080d5d2bfc513855b9aa74c42",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/hyundai-kona/side-mask.png",
-      "bytes": 52452,
-      "sha256": "64f7647a9786fc115e9d62bb1899deddeb5675d9fbc35d4ffb38efac16d5e72f",
+      "bytes": 47154,
+      "sha256": "908312219976b774890aac461638750bd8883f52229b94fe436f4f5f889de8ad",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/hyundai-kona/side-shade.png",
-      "bytes": 22744,
-      "sha256": "883b9e6cafa0b26b4768f5cfb1d03a9ac4b91b152037b3b2fbd0f44941b5244b",
+      "bytes": 27125,
+      "sha256": "1fce82620981c41fdd3e6d2f05293b2f6534b106239eecd0fb40d034d8980032",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/hyundai-kona/side-light.png",
-      "bytes": 21606,
-      "sha256": "82f1e0e79539aef74ab2bc37f42294fefef0fe9aac40b6693430ac0492da397b",
+      "bytes": 25406,
+      "sha256": "d372fbc128686b6206cb54928dbd75c4dbacfb8a7ede1f933d0ae4f69aad31ab",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/hyundai-kona/side-wheels-silver.webp",
-       "bytes": 9292,
-       "sha256": "0e5378279716ff55b240ba79655fac30ac2c6d143b34b1da5278a8fc064d468a",
+       "bytes": 9282,
+       "sha256": "9d1ade7bf9d298049f69ed01d751415fa4d2c6521137ca93ecb5f185fcceb27f",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/hyundai-kona/side-wheels-black.webp",
-       "bytes": 7342,
-       "sha256": "d97895e0c4c5f3a8912e1ce89deb372312b91c59b57ea4735421242dcbbfa1a7",
+       "bytes": 7336,
+       "sha256": "147b2ec22cc35a385544f5f86032892d1901b98608b2a0b7f4fcd712b6ae3758",
        "width": 600,
        "height": 300
       }
@@ -991,44 +992,44 @@
     "side": {
      "image": {
       "path": "vehicles/kia-niro/side-image.png",
-      "bytes": 206797,
-      "sha256": "0b1d90c51cc2908eb8286dddc006b4e3f6d2e7a3d58a8295939cd8c3f80b7fcf",
+      "bytes": 199991,
+      "sha256": "bc95f10b49ec024ed24f00d865857efaff438581f451d34d2ba5fae3a879cce9",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/kia-niro/side-mask.png",
-      "bytes": 93617,
-      "sha256": "2614bdd995a3b54f0b3c1feb7a2b6d7fef8bda404c04f6c3adef86c7e363c3e0",
+      "bytes": 87165,
+      "sha256": "24a5c9bfaac03515a06a90a8258de7c909ce712a59c772acdd8fd5bf6843ff88",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/kia-niro/side-shade.png",
-      "bytes": 36548,
-      "sha256": "ea849efa6a3602b5ac71ecf454cceb7fd8f69ebdd954a82530ee2d83270537ea",
+      "bytes": 43500,
+      "sha256": "86908fbf4c0a5ad890b50499c84299786bef6cd8273e41bc6343f2c53bb94ccd",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/kia-niro/side-light.png",
-      "bytes": 34058,
-      "sha256": "020e0d1bd8e644426ebe4963f1a8b2123e4f2d00e0da4d54b948e7c124adc739",
+      "bytes": 39959,
+      "sha256": "4df0ea7fd67ca750202737361a5ef797e2f3f15e72dca4eceb79662d787859b9",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/kia-niro/side-wheels-silver.webp",
-       "bytes": 7000,
-       "sha256": "95940398836465d93adf58135e48d6dc28948fc65cf2c482b2fd8abca84adcdd",
+       "bytes": 6864,
+       "sha256": "b83a86bfc689b049a157d7cd9dfde95b3d397f19ce58dc6b3d21db0df6d210f4",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/kia-niro/side-wheels-black.webp",
-       "bytes": 5688,
-       "sha256": "2e7e83d53514086e1a2257f1ad29c4c67c82352d60670f0f50eb330e6dc9b7c4",
+       "bytes": 5526,
+       "sha256": "b399b1f1c53daa6a2300871e120e7e735b833dfa6509fc665c87d4f65865c5a8",
        "width": 600,
        "height": 300
       }
@@ -1254,51 +1255,51 @@
     "side": {
      "image": {
       "path": "vehicles/maxus-edeliver-3/side-image.png",
-      "bytes": 143035,
-      "sha256": "d5e3f366967344ee58966e7be61be4bf3644ba3bf5ba513ed39f91b5de7088b4",
+      "bytes": 124992,
+      "sha256": "18af4f095f4098f4d91b950c8473bdb1c7360e3e2e4af2c4a2ff7f2b930a59ee",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/maxus-edeliver-3/side-mask.png",
-      "bytes": 63020,
-      "sha256": "89abe3d5dcad556124134829b616f6acd5e6f6f6e00cc735087b50e05b70fbf7",
+      "bytes": 58129,
+      "sha256": "6647754ae9aa312d0f27d46bb07062969a6ad7086d738db697f69438a465ce1c",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/maxus-edeliver-3/side-shade.png",
-      "bytes": 33393,
-      "sha256": "e5f29fd7dad376c7891f3be514b0fdb0219e003dc508d5e6c4b05d188308f725",
+      "bytes": 39556,
+      "sha256": "4cf1da37a12f65b6662794ec12664a37e47ae45bce09a8fbfb35a35d3d9fa8fa",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/maxus-edeliver-3/side-light.png",
-      "bytes": 27257,
-      "sha256": "6fd569bd185f9be63192716f299200ed2fdad438af2ffd5d84de35ce64f29bf5",
+      "bytes": 32027,
+      "sha256": "64c2c9b269204a01509b27a1a13eaddb10f36d241385d6ab5d636f6b89863f5f",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/maxus-edeliver-3/side-wheels-silver.webp",
-       "bytes": 4270,
-       "sha256": "9341c08effecd687f2098ea4af33ce8604dbf698017ea33afa8b2a10279e501a",
+       "bytes": 4172,
+       "sha256": "fecd0f27deb899d2444f85df741b079063442f98b081b49bd98a8d5c4cbc412d",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/maxus-edeliver-3/side-wheels-black.webp",
-       "bytes": 3572,
-       "sha256": "92aaaa6da14ef1f47ea66179d66021db60171ae37fe452bcbc0c9f8456c1c2ef",
+       "bytes": 3428,
+       "sha256": "3258977711e08c717acf10f4c8e1be1f074fdf7c6850677b927979b9975ef73b",
        "width": 600,
        "height": 300
       },
       "covers": {
        "path": "vehicles/maxus-edeliver-3/side-wheels-covers.webp",
-       "bytes": 4154,
-       "sha256": "e77a930c6b1e5eb8449ec0b4d34ae57203b7b165b3a285c65d31ad80c6ef4a3b",
+       "bytes": 4014,
+       "sha256": "861a4f788753cd70c366beed0c52763743caa738d6239022e5892057c375c135",
        "width": 600,
        "height": 300
       }
@@ -1405,44 +1406,44 @@
     "side": {
      "image": {
       "path": "vehicles/mg-zs-ev/side-image.png",
-      "bytes": 219577,
-      "sha256": "85aa297db134a08aaa32c8cae47a4ab71596f80780878d3de0d56fd0d7f2e1d6",
+      "bytes": 210782,
+      "sha256": "b056a644cb653015366487ede0e445d03d51ae093684383ddba614ac48053024",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/mg-zs-ev/side-mask.png",
-      "bytes": 88536,
-      "sha256": "c0e73c3ddb818552c62d9a10e65d6931db1ec22dda2565690e445869a4f5ac18",
+      "bytes": 81822,
+      "sha256": "8f7546f3a4b8ebfd1bc84b12641fbef8b01ecab7e8eea1dd010fd26190710387",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/mg-zs-ev/side-shade.png",
-      "bytes": 33765,
-      "sha256": "f91463e9f564e5adb5c28186ed3f40bf162ce986d484593e0f1fe623d4b7db69",
+      "bytes": 39678,
+      "sha256": "f26aad4331e53b6b30856b47f7efc8ae4e600b635109fcda409ea709fbb8abe3",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/mg-zs-ev/side-light.png",
-      "bytes": 29126,
-      "sha256": "b58c0cb7ed2daa879d9c9a38bcb537d5738f013e887f1a48e4a3ac4357f2c73e",
+      "bytes": 34006,
+      "sha256": "99dd76eb587a4f185c6810e3443f2c649c48368035308dc5860f1931f8667bf9",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/mg-zs-ev/side-wheels-silver.webp",
-       "bytes": 9332,
-       "sha256": "2d4ca1985f0018f33a7bb141a967bdfd30dcfabfc288626431833f3bb72050b3",
+       "bytes": 8998,
+       "sha256": "86e9126a80a17be2b39e884d14f8b9c0c45bf0e79d35530cc71c13ea8360e092",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/mg-zs-ev/side-wheels-black.webp",
-       "bytes": 7450,
-       "sha256": "2535819fb2a31d9a0334cab46be0dd2e822fd160fac75f9ca9d6e719eb49c901",
+       "bytes": 6872,
+       "sha256": "c0d016e3f9e0d44fe84ebdc26bf9ac6518bafaaf52b5db1e4835385c83d6060a",
        "width": 600,
        "height": 300
       }
@@ -1551,51 +1552,51 @@
     "side": {
      "image": {
       "path": "vehicles/mitsubishi-i-miev/side-image.png",
-      "bytes": 204770,
-      "sha256": "765f3328258caebaa3b03fc5a95a882d611191d3f260336b0405c7914f95255e",
+      "bytes": 212070,
+      "sha256": "6a52133d13ba6421f29bba382b68c2b42c96ae374077d3736fb2ce0a0b26e31a",
       "width": 691,
       "height": 396
      },
      "mask": {
       "path": "vehicles/mitsubishi-i-miev/side-mask.png",
-      "bytes": 116539,
-      "sha256": "28883737658323e2b48b3c31890572af8869378ebd0d6e9e9e6ec4df7642dfc9",
+      "bytes": 115505,
+      "sha256": "c9c4abf63157bff737c70f5445b499d3a996487e441dc8b4e902896e841d14c5",
       "width": 691,
       "height": 396
      },
      "shade": {
       "path": "vehicles/mitsubishi-i-miev/side-shade.png",
-      "bytes": 47834,
-      "sha256": "2b49fe74246d87176bb76aa0b1d78ff8ec1251d4fad741f9909aadf0bcb7166b",
+      "bytes": 58129,
+      "sha256": "4d93867552eacea552f0a8e669a00541cd027ea883b7917664f718d906b26a95",
       "width": 691,
       "height": 396
      },
      "light": {
       "path": "vehicles/mitsubishi-i-miev/side-light.png",
-      "bytes": 51275,
-      "sha256": "edc82c997380575800b06608757969b0d52fd16992c0041b22481e099a758191",
+      "bytes": 61646,
+      "sha256": "26607d98f41923b0e610c8e0d457003d5b8960138f03af03738bf4ae14c422c6",
       "width": 691,
       "height": 396
      },
      "wheels": {
       "silver": {
        "path": "vehicles/mitsubishi-i-miev/side-wheels-silver.webp",
-       "bytes": 10574,
-       "sha256": "e724cac052858881fb2fc9452a42e57b72811c0248e749955fab6f5934b590a0",
+       "bytes": 10660,
+       "sha256": "c449d2e0b5a9785bebb5ddf8fa75dfdc8c5007a148d76162efc579b55502e99e",
        "width": 691,
        "height": 396
       },
       "black": {
        "path": "vehicles/mitsubishi-i-miev/side-wheels-black.webp",
-       "bytes": 8244,
-       "sha256": "29bff60dbc9ead56ebb805a05fe4b6384355917fb88ec1f7c0194c7ca10fd7ab",
+       "bytes": 8402,
+       "sha256": "4b970a4dc9a4eb8a22674cc40d7e86c9f05995f6803d66ebf0baa77ccfad42e6",
        "width": 691,
        "height": 396
       },
       "covers": {
        "path": "vehicles/mitsubishi-i-miev/side-wheels-covers.webp",
-       "bytes": 9366,
-       "sha256": "e696c8510d781b85b9b29a663367fa765a28a6f1b12aa0ec84b8ac26105460a4",
+       "bytes": 9230,
+       "sha256": "9faeac38488cfdd7f46afa1ed9d9189a00ae63325b36b446041979a5f66fc9fb",
        "width": 691,
        "height": 396
       }
@@ -1684,29 +1685,29 @@
     "side": {
      "image": {
       "path": "vehicles/nissan-e-nv200/side-image.png",
-      "bytes": 170105,
-      "sha256": "cb6eb633917f288a4434137779109a13cec4d54ff7242ef895c1eb9aa261b811",
+      "bytes": 163947,
+      "sha256": "3fdee8cbe422ac0e4e93706bf125eeca145baa71b84599e3b7d5beae720732ba",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/nissan-e-nv200/side-mask.png",
-      "bytes": 91552,
-      "sha256": "4c4d9ba6b73bd745fe8ef4eceefa7c5d50071b9ac15a2c4980deade8d29423ad",
+      "bytes": 84887,
+      "sha256": "b0f4a72093e9b11a4f1747ca03b3470f7f198f78d3c8764fb00da764365d8a04",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/nissan-e-nv200/side-shade.png",
-      "bytes": 38787,
-      "sha256": "3726f75f3c1240601c2d38ce569b602a204a7c6f071fed33b66071f700f9b021",
+      "bytes": 45835,
+      "sha256": "ea6db4f74330b6ba58cc253235801ddd608572ae2cf0d13fa9321158610cfa85",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/nissan-e-nv200/side-light.png",
-      "bytes": 37315,
-      "sha256": "fea83a51c7033715dba1c03ef8315f337bdd8d4d84a5a8ce85fe355a440b9658",
+      "bytes": 43749,
+      "sha256": "abda0075c0c5b5fd18d614d94dc129b8869505889405a3489f320efa255ccaa5",
       "width": 600,
       "height": 300
      },
@@ -1714,14 +1715,14 @@
       "silver": {
        "path": "vehicles/nissan-e-nv200/side-wheels-silver.webp",
        "bytes": 5542,
-       "sha256": "521c6b0deaacb2c129a2f0595e78dcf89ebd30a2489a60215be936401cb8c23b",
+       "sha256": "4a0b63c762c00897e0da573c266d4932e3e67bc38435546fcc7c58b167a9f242",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/nissan-e-nv200/side-wheels-black.webp",
        "bytes": 4456,
-       "sha256": "12716e8bf89a7da38db1d0ef761978239916e5c6a7862c2245a351f3459aa2f2",
+       "sha256": "bf3ebfecf5e0ce4a8ee717758dad4681e2747327ab37a69f2dcf3398efbcfa1f",
        "width": 600,
        "height": 300
       }
@@ -1842,29 +1843,29 @@
     "side": {
      "image": {
       "path": "vehicles/nissan-leaf/side-image.png",
-      "bytes": 174582,
-      "sha256": "1728768e3317a6c410bf21895bb9d0d22c54f3f2d92ec93f62649cd875a4e51c",
+      "bytes": 173724,
+      "sha256": "76a9364835c4cb33c77e025eca0457957918c4875e9b6714be417f61c8d85b52",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/nissan-leaf/side-mask.png",
-      "bytes": 102052,
-      "sha256": "af49480cf1d5392b14044aface6f9bf7e1805976a0266ec190a027cb876d1ca0",
+      "bytes": 95635,
+      "sha256": "ae0094e0db7d99557d10e2e12f55686da29b5f43af0fc33d6355c3e2e2a8f645",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/nissan-leaf/side-shade.png",
-      "bytes": 37776,
-      "sha256": "81fcdcc58153d77fab0f0c263472c278f107df0b47b3b555e02bda5b3adfd35b",
+      "bytes": 44696,
+      "sha256": "c244bd499f4f80cd591b2fd75819fbee97b12620ddfc7e9ec252e20030dd6c9e",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/nissan-leaf/side-light.png",
-      "bytes": 36088,
-      "sha256": "87328c161b4388788f0b618391ac1fc874dc1034e78de44c732e011f3a42da1e",
+      "bytes": 42517,
+      "sha256": "5b60d70e018b1e6dd1e7209b025365194a483fbd40a402ff61ec3e3f904e3749",
       "width": 600,
       "height": 300
      }
@@ -1932,44 +1933,44 @@
     "hero": {
      "image": {
       "path": "vehicles/nissan-leaf/hero-image.webp",
-      "bytes": 81540,
-      "sha256": "64cb17ca2b509003d13114f779827058ced38d4e03446fb1ee553838bfff4f32",
+      "bytes": 80560,
+      "sha256": "551fee9a998bd12a28566d34b3c44e61cc8d5919fd9fa7dbeb78110952a9e4b2",
       "width": 1100,
       "height": 580
      },
      "mask": {
       "path": "vehicles/nissan-leaf/hero-mask.webp",
-      "bytes": 190566,
-      "sha256": "f5debfcb24282fc20bd056e1109323b2886a4eca1375beaa4200a9ec5fe558f4",
+      "bytes": 190022,
+      "sha256": "b4016199f14e4587aec3b6f1409bdd1d3ec78ae803fc204cea72e5e7bae3902b",
       "width": 1100,
       "height": 580
      },
      "shade": {
       "path": "vehicles/nissan-leaf/hero-shade.webp",
-      "bytes": 56338,
-      "sha256": "fee4f385fa3e003446074711209897291f2c574f48d5ab9b5569b14d7a33d110",
+      "bytes": 57456,
+      "sha256": "8111cc9bd7a948b457534a6c5acfa022ad8f0dea39b70761f97d0d176d79cef5",
       "width": 1100,
       "height": 580
      },
      "light": {
       "path": "vehicles/nissan-leaf/hero-light.webp",
-      "bytes": 84604,
-      "sha256": "02e5a7837d66ec092cd87a355861103e3dd8bed07cf93161a19b164543ba5aeb",
+      "bytes": 85932,
+      "sha256": "9075bea66fa124a93d14f23a490f610e4582cd4a420dd2814362ff3c23fc80a7",
       "width": 1100,
       "height": 580
      },
      "wheels": {
       "silver": {
        "path": "vehicles/nissan-leaf/hero-wheels-silver.webp",
-       "bytes": 22036,
-       "sha256": "a060375d0c47831081dc5bb15a7459dc9a9ae0684c489be7e1984b856bd9365f",
+       "bytes": 21958,
+       "sha256": "d38d153abc9b5f8232735f1d9bfe8651a12bc1c8a1f64510a578423da1f9edb1",
        "width": 1100,
        "height": 580
       },
       "black": {
        "path": "vehicles/nissan-leaf/hero-wheels-black.webp",
-       "bytes": 16906,
-       "sha256": "f94b443fc150ba08b77a9c81478a98d52b3f4df66af231399de91a77d2de88db",
+       "bytes": 16806,
+       "sha256": "68ccdce68eb44a340ae3a0e554b7fdbccf0a560a1c06299365d961cc5cd0c9d6",
        "width": 1100,
        "height": 580
       },
@@ -1988,7 +1989,7 @@
    "id": "opel-ampera",
    "name": "Opel Ampera",
    "types": [
-    "OA"
+    "VAA"
    ],
    "paints": [
     {
@@ -2032,29 +2033,29 @@
     "side": {
      "image": {
       "path": "vehicles/opel-ampera/side-image.png",
-      "bytes": 120336,
-      "sha256": "0340ff302e4b02b33924b740db615c3a7a553ee0ee0bb200ebd32aeba2374dab",
+      "bytes": 114080,
+      "sha256": "13b15318b570862cdc28e6918a5c3849f78672dfef29b9d8d2fbf486268a607e",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/opel-ampera/side-mask.png",
-      "bytes": 109308,
-      "sha256": "396005e3d8c051a627b647a4b0add5bad535a965d80e9f8b3f2e5b2b42a232ec",
+      "bytes": 101674,
+      "sha256": "aafc009c29d779c46df7a4a2a46cbb0fadc1b9125dc4d8cf20bd4d30d5592100",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/opel-ampera/side-shade.png",
-      "bytes": 31204,
-      "sha256": "b93f99ce37268126e261d4479c661ad96f5b5c2829704a140208da6c19d024af",
+      "bytes": 36606,
+      "sha256": "7110f7ab47166b405f307be293e7d16436b5595352635da30dd840bd21d06dd4",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/opel-ampera/side-light.png",
-      "bytes": 22363,
-      "sha256": "98da02e20780f9593f513d11bb023ad7485c3139cdec6cc2baab198b6addc951",
+      "bytes": 26077,
+      "sha256": "6bcf6dd9b2a9ae51beb5b81d7401811852187a09fa8c82234a55fb850f462f6c",
       "width": 600,
       "height": 300
      },
@@ -2178,44 +2179,44 @@
     "side": {
      "image": {
       "path": "vehicles/renault-kangoo/side-image.png",
-      "bytes": 139542,
-      "sha256": "d6a829e900a2d0cb75779c8e3b15a6986cffc508a34251b3c8887433a43c545c",
+      "bytes": 140079,
+      "sha256": "ed81807f38ea02fc344507c8756c2165922ce842277bebdad444302b134697f6",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/renault-kangoo/side-mask.png",
-      "bytes": 49102,
-      "sha256": "61df5d53316f12240fa8e29b1cb9102f2ad894d47152ba67f0f129a279837f87",
+      "bytes": 45249,
+      "sha256": "542929890beb0d9b0533052289101235e34d8e399471345fdabea1f55bab0d37",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/renault-kangoo/side-shade.png",
-      "bytes": 16916,
-      "sha256": "a95b3f152d5fae4164ca0c847c2b269b32e820122020c556e380080ec89224fe",
+      "bytes": 20890,
+      "sha256": "71b79139a2cbdca8224bef6475be4d955713b680d3c26c47d9a01bb2687202a0",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/renault-kangoo/side-light.png",
-      "bytes": 15354,
-      "sha256": "07a8e32672d013f9034af4ea5f9d8658276f9f2cae09e825287bc8233fe683f1",
+      "bytes": 18613,
+      "sha256": "86135a4beb08afdb154abffef8586c6fd76f8c325616625b5e15ea126e24a5dc",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/renault-kangoo/side-wheels-silver.webp",
-       "bytes": 2838,
-       "sha256": "c744e50dc35bf919474c5aef77acae3d5a21aa129953f8ec2a6278d72dbc716d",
+       "bytes": 2784,
+       "sha256": "2b8796b576f1759d50f28c8e02fea3c4bb80096d7b0a888782e975acb04e0dda",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/renault-kangoo/side-wheels-black.webp",
-       "bytes": 2416,
-       "sha256": "9449887e307a78a81adede116743b8cee437a7cd44eb79b8ed44fc3c967d5b4e",
+       "bytes": 2348,
+       "sha256": "ed196dac8d131c2fe119ac0fdcb82f7ac8b5130db19d000bb6a274040859898f",
        "width": 600,
        "height": 300
       }
@@ -2426,51 +2427,51 @@
     "side": {
      "image": {
       "path": "vehicles/renault-zoe/side-image.png",
-      "bytes": 130438,
-      "sha256": "98a1789f3e04619d6c38967239d3ec8c7627ba028171cf24cc3b20662ba762eb",
+      "bytes": 122007,
+      "sha256": "0fb72ff15faeb588e0b8f56936af4b0d9d91e2ca4c8de20bd89a5becffada5b4",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/renault-zoe/side-mask.png",
-      "bytes": 58616,
-      "sha256": "1d0d07e95558cb6cddf20b42f408041d34426e88209aa8e2b5e723873c5f2a8c",
+      "bytes": 54469,
+      "sha256": "58acaa9736bf559ae66f6428ffdac247210d4855b0265d2468e96bf570487dce",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/renault-zoe/side-shade.png",
-      "bytes": 30449,
-      "sha256": "c874d2431aff830c9d76b01a39adf23507e66a0b96cf3fe2601ddaeb4b181288",
+      "bytes": 36336,
+      "sha256": "6825ec4f221fe931a91a8c5c895e48823ef1cb099a6ada02a6dc41f47fcd19b9",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/renault-zoe/side-light.png",
-      "bytes": 24345,
-      "sha256": "1a0fc710c453d64d450ab4cb4f5061bb55a9019875d252e6ee61fe195cf725a3",
+      "bytes": 29087,
+      "sha256": "93fd82a0e6cf0cb8c00bf5e22e105d5711712e0b818a3067fbbb30c2d2397a35",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/renault-zoe/side-wheels-silver.webp",
-       "bytes": 6480,
-       "sha256": "ad1ec9baf940a35b6e5a89d0f5ef233a6ee2fa08a20e92bb529acfbced188888",
+       "bytes": 6492,
+       "sha256": "0ad9dfe774b8dab9d4fb127385a2592ec7b33118ac692e3e1d4aba3eb87dcea4",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/renault-zoe/side-wheels-black.webp",
-       "bytes": 5164,
-       "sha256": "e479a3bc6e1aefea5076b384f92f8575963e96da622bdeb96c748ee41645b634",
+       "bytes": 5186,
+       "sha256": "13b0644d823f442f217564a3533804fda18b0e4f5d96deb2b1262d85546e9f34",
        "width": 600,
        "height": 300
       },
       "covers": {
        "path": "vehicles/renault-zoe/side-wheels-covers.webp",
-       "bytes": 5780,
-       "sha256": "88242125524046ef66e04d831468e8f3ea9455a6b2a6fa00457c5ae85d986d03",
+       "bytes": 5852,
+       "sha256": "4b946a6dcd77760c7662d38a4e35d3e3e96b7b5361be5865a0aadb59fb845ced",
        "width": 600,
        "height": 300
       }
@@ -2694,51 +2695,51 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-model-3/side-image.png",
-      "bytes": 185761,
-      "sha256": "a691501ab04f0314dc6ff9d4805de6766207dc15aa3fcde440e05dc48e00f81d",
+      "bytes": 188400,
+      "sha256": "e018c4efa4b0058e4fbd7264bbbdb88bc9eddfca8e9ece16f7858f5803714111",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/tesla-model-3/side-mask.png",
-      "bytes": 107554,
-      "sha256": "132f4d3d0c32a2ccbcf8902d3ae91de995188ed0ff14700c715188f44d5afb37",
+      "bytes": 105340,
+      "sha256": "f3740eb65fd4d1c0292451eccf6e95c18298c0391cc6b801160d44e84f5b20ec",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/tesla-model-3/side-shade.png",
-      "bytes": 37440,
-      "sha256": "1e99e89ac6b9bb99bf773eb94526a98c7ba6a54138bfe2bdbd011f5b00f18a6c",
+      "bytes": 44837,
+      "sha256": "7304797cbf99cda637f0e02c8ac9d424528d4655e85266ef9db2cd4041a3cc0c",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/tesla-model-3/side-light.png",
-      "bytes": 34059,
-      "sha256": "20459a9c79ac64c5d4169ec51b9a3a679a4cfe41b5216d86367ca385212f2e44",
+      "bytes": 40782,
+      "sha256": "e4a3b76827a404a932d11228aac59262d3791478f3de57f0383c9df8085e5939",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/tesla-model-3/side-wheels-silver.webp",
-       "bytes": 8074,
-       "sha256": "55799342a8e2c6c6beed11e2a10d9eeca65af1dd14edafe182eb0ed9dc05d7fc",
+       "bytes": 8298,
+       "sha256": "97b89951d47ed1970885f9bfcd0e3ff375ba4c045ac4cc5462c93fd5736d76d2",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/tesla-model-3/side-wheels-black.webp",
-       "bytes": 6194,
-       "sha256": "3e27aaeba551f5782d083b18da069877005e028c6d960f8eee655b6aed697f92",
+       "bytes": 6410,
+       "sha256": "a59c590769c79afb2a03ced3dc40302019b95453a88eedc3c1a2f36621e2471a",
        "width": 600,
        "height": 300
       },
       "covers": {
        "path": "vehicles/tesla-model-3/side-wheels-covers.webp",
-       "bytes": 5954,
-       "sha256": "00af4b29cfd69d3e7e0b7ae60d5f98324de5e182e6e240c8d87eaa0683a8b579",
+       "bytes": 6176,
+       "sha256": "c7266bdcc07799b7d09129e6a8ae622e2469a65f27a4a91b09a6ee0729f3ce00",
        "width": 600,
        "height": 300
       }
@@ -2843,51 +2844,51 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-model-s/side-image.png",
-      "bytes": 158871,
-      "sha256": "470f30383066beef1f5572289f6e9bc9e12ea70b7c67a253894e1ba193604087",
+      "bytes": 162246,
+      "sha256": "e8c36a7a3609aa7a723d774bb9d22daa8662a2e48c3ec0e17047fe4cb0b26305",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/tesla-model-s/side-mask.png",
-      "bytes": 102386,
-      "sha256": "34311d6c3fb7ee2da4f7ab9eabb7ec3d2cf85b7ba47ad39f4527ddb82c1372c7",
+      "bytes": 98987,
+      "sha256": "99b4e504c5da38685c17710422c2f50218807e8798fd483758ddb76290d5f411",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/tesla-model-s/side-shade.png",
-      "bytes": 37559,
-      "sha256": "ffaa4da08dd6528fecd01a9fafffa084e7d029a2f3ef00a36b953bdee8250c6f",
+      "bytes": 45385,
+      "sha256": "7dc826d3ef0cc217df46f3cab5beac155e1df5696ff2d1181f6ac395736f6b93",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/tesla-model-s/side-light.png",
-      "bytes": 33663,
-      "sha256": "c3ab6194598317262bf37ca029101015749e51fc75752536df26f387e6f139b1",
+      "bytes": 40254,
+      "sha256": "9ea30da93c4c4287236e66851a51694cead6b681007546f7fa23c900f40ce083",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/tesla-model-s/side-wheels-silver.webp",
-       "bytes": 8968,
-       "sha256": "cc41a15aec90b67374d20f0fc7c5ef588a96b50a56c2f3aca2119937df9fc05a",
+       "bytes": 9018,
+       "sha256": "34bb83351ef6cd31641e3c48b96a1b9b7cb7e1bdda12c26e1875ab92f07fd5e1",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/tesla-model-s/side-wheels-black.webp",
-       "bytes": 7164,
-       "sha256": "f257a0ce5ebffe1659224cf985f1751d1ff5ae023fe723a30b965733e9dc5d7e",
+       "bytes": 6892,
+       "sha256": "dc5935aa2445f101d02f4b69325e59f84bb479c2b67e7fa0793c9a920e7b0a83",
        "width": 600,
        "height": 300
       },
       "covers": {
        "path": "vehicles/tesla-model-s/side-wheels-covers.webp",
-       "bytes": 6800,
-       "sha256": "ac002f53e1b76e1b3f9e9a391bc0c5dd8928c133b4ae8993e25c7a2f6992cf43",
+       "bytes": 6582,
+       "sha256": "cc1260b0bf31bd470ad20e2b2da0363b63052b381b96a249512f2f0fba2547fd",
        "width": 600,
        "height": 300
       }
@@ -2959,8 +2960,9 @@
    "id": "tesla-model-x",
    "name": "Tesla Model X",
    "types": [
-    "TX"
+    "TS"
    ],
+   "alternative": true,
    "paints": [
     {
      "name": "Black",
@@ -2992,29 +2994,29 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-model-x/side-image.png",
-      "bytes": 164517,
-      "sha256": "8783d39b341c6bcb546d9f193f567fc82fa97525b033a6031c2c8b9ac261688d",
+      "bytes": 168061,
+      "sha256": "f66ab8d20bbe61e22663c273292f6f6252ded3235d7529e1cd8a12b9de6aea69",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/tesla-model-x/side-mask.png",
-      "bytes": 87766,
-      "sha256": "0752ca9df9fc37216b81f7693a7c58fc915ed163515f803c16ab9553d1b0004d",
+      "bytes": 84972,
+      "sha256": "831100ae418dbbb00322f639cddfc0e5c5fc4ab2b3e090ff04ff9e85b0c795cd",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/tesla-model-x/side-shade.png",
-      "bytes": 32889,
-      "sha256": "b04f4478cb3b270363906a57e08d6a8c6a503bf54673ff016f8dc0c8a8a3c927",
+      "bytes": 39539,
+      "sha256": "d533b11fb2c6aa6abb14362db57959b07b850d1ef1db90b1235fc49dd7eb6335",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/tesla-model-x/side-light.png",
-      "bytes": 31770,
-      "sha256": "4e8408d8625d6318c94b314e4f8ff7d57e60c612756ec6ad7542fd936f35ae46",
+      "bytes": 38139,
+      "sha256": "3c90d9e916ea325b03e90f66dfc5212dd546810beb705c23a36d8f8def41d1fa",
       "width": 600,
       "height": 300
      }
@@ -3082,51 +3084,51 @@
     "hero": {
      "image": {
       "path": "vehicles/tesla-model-x/hero-image.webp",
-      "bytes": 76702,
-      "sha256": "eb1e95c254d5ef20a03780af64cf6b6af4fa0988934e6f8b96a64a5933344017",
+      "bytes": 86884,
+      "sha256": "e1671050c9f26b1b627c015843a404a383a7a8187df9dc48cf63ff91ad935002",
       "width": 1100,
       "height": 591
      },
      "mask": {
       "path": "vehicles/tesla-model-x/hero-mask.webp",
-      "bytes": 227136,
-      "sha256": "cfdbdb87f0fd24867d3dabd3697fd586c7547963509ee42c0afe13d41bb3e39e",
+      "bytes": 224570,
+      "sha256": "ea27846005a6305bde1a41d500b868c46f1095fefb6111d217ab22519401b00e",
       "width": 1100,
       "height": 591
      },
      "shade": {
       "path": "vehicles/tesla-model-x/hero-shade.webp",
-      "bytes": 51736,
-      "sha256": "947c28ff42bf8d09410c380a5beace816f2731e39f409d0a86e54450f106c840",
+      "bytes": 53782,
+      "sha256": "b4a5af25b8a4af2774eb8799f94de57660d6750c2cb3dc3404059a8a39d8c428",
       "width": 1100,
       "height": 591
      },
      "light": {
       "path": "vehicles/tesla-model-x/hero-light.webp",
-      "bytes": 101230,
-      "sha256": "90e522166f6fcc51c86bdf6dd6dd2e6fb615d3ff349c32ba87aee76b0fb2014b",
+      "bytes": 103012,
+      "sha256": "65454479bbeb883af237239344af8db152a409123406775c3b94787e991c471b",
       "width": 1100,
       "height": 591
      },
      "wheels": {
       "silver": {
        "path": "vehicles/tesla-model-x/hero-wheels-silver.webp",
-       "bytes": 32222,
-       "sha256": "3c8c562f2d615cf75ac1bc32cf8adb9eb7b59bcc593be8411baad137c2c44278",
+       "bytes": 32148,
+       "sha256": "404d8cbd14cf9ae2f972168bfdd42c629b804ecc0ac4cec5b9da3285da4ea2cd",
        "width": 1100,
        "height": 591
       },
       "black": {
        "path": "vehicles/tesla-model-x/hero-wheels-black.webp",
-       "bytes": 23966,
-       "sha256": "73d8e7e755a8118113c66142dba3f5aa368d3adec0a4fcd6ff6ebf4d06b4a395",
+       "bytes": 23692,
+       "sha256": "534b0ad5fbc5d8156740faadf1280098497c6b3ee480791c0e681a75e1168373",
        "width": 1100,
        "height": 591
       },
       "covers": {
        "path": "vehicles/tesla-model-x/hero-wheels-covers.webp",
-       "bytes": 19580,
-       "sha256": "f1d39210e17ce209dd7d8c2e3f6a15c2ad4f71b8304be4d90c83879043ae11f0",
+       "bytes": 19700,
+       "sha256": "174d3d5da6fc4f9ba9bbe77afc91781eb01329620dbe3b42402ddd5302cbfc6b",
        "width": 1100,
        "height": 591
       }
@@ -3138,8 +3140,9 @@
    "id": "tesla-model-y",
    "name": "Tesla Model Y",
    "types": [
-    "TY"
+    "T3"
    ],
+   "alternative": true,
    "wheels": [
     "silver",
     "black",
@@ -3149,51 +3152,51 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-model-y/side-image.png",
-      "bytes": 145772,
-      "sha256": "3b1a85e2b86e3ac19442dbabb830cbebd4e7e260abfabff1eb7155c09e636c83",
+      "bytes": 149460,
+      "sha256": "6240b6e6ac472d275f722098aeb9184fc2e782b7af0075f0dcf821fa7b456f36",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/tesla-model-y/side-mask.png",
-      "bytes": 81436,
-      "sha256": "a8d76e8208ee4a76126bf44969bfeb927a38d09e03f0a91d9366e4c8594b8532",
+      "bytes": 79302,
+      "sha256": "158266a3786bd3c98a7d8bd5887be005190c66ace22d6d4af03c0249b528d6a4",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/tesla-model-y/side-shade.png",
-      "bytes": 29961,
-      "sha256": "ab06323811504ad581aa38137e9f356019fb944750fe42b57197d65d1b0d78c6",
+      "bytes": 36524,
+      "sha256": "60ff0751e3574441871bfc7aabb14e41f39696192ecac56597a802c39cd942fc",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/tesla-model-y/side-light.png",
-      "bytes": 26259,
-      "sha256": "391a6f8c1b5c5969ee98cfcbfb1ed6e7356b81d3945c63be40e213650a0f0cac",
+      "bytes": 31742,
+      "sha256": "30a7c03a962df1508f5928a8d91b58d745bb5204d53173df5355aba661e90635",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/tesla-model-y/side-wheels-silver.webp",
-       "bytes": 6702,
-       "sha256": "19d6d29ba00db573334cf1bc69ad2dfc2f606e0e2430825be9698237be9deeaa",
+       "bytes": 6748,
+       "sha256": "88602b420d3c626530609021a03ec612d047d1a1e9247977bf444d5a4a552f0a",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/tesla-model-y/side-wheels-black.webp",
-       "bytes": 5198,
-       "sha256": "326ca4f954e7a2dd40b9c47544a31e92c9f14d4b73440f5654c2709b5b99d7d3",
+       "bytes": 5184,
+       "sha256": "9a31362b00dc61e94540d49d90409799f9fe93ada3e1aa854853086010b77cd8",
        "width": 600,
        "height": 300
       },
       "covers": {
        "path": "vehicles/tesla-model-y/side-wheels-covers.webp",
-       "bytes": 5248,
-       "sha256": "09c09f8cb0fc6d6fb8d7116dbfbf554b81ea455447f7b5ab7468016d6a916b11",
+       "bytes": 5214,
+       "sha256": "d8a69694da9770318de02b1f91753ed882eac459bd176fd71c8fc20b549caec5",
        "width": 600,
        "height": 300
       }
@@ -3338,29 +3341,29 @@
     "side": {
      "image": {
       "path": "vehicles/tesla-roadster/side-image.png",
-      "bytes": 199826,
-      "sha256": "a06bfe45259ce8d334c42ffd544b0713c43c9a07857edf320be53d210f4fe499",
+      "bytes": 191627,
+      "sha256": "71eccd1e14ffa768b2f9db5a9d9f2d1bb4255fbc0710f9f3a532823a851c1947",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/tesla-roadster/side-mask.png",
-      "bytes": 90476,
-      "sha256": "e45755478d64d476a11b8108ac99f0cfff6da91e10a583fcf279e875df64f4b8",
+      "bytes": 83940,
+      "sha256": "d55216e2d7d987afc03029e1890beb09757cb98c51073eb8acc0485d7e16f287",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/tesla-roadster/side-shade.png",
-      "bytes": 41314,
-      "sha256": "8d0ad83d2bb34393a10b5d230432e6a49d1cd927afb537bc9abc85bb70ad3019",
+      "bytes": 48418,
+      "sha256": "ebe5251c0242b6222e6fee42a4c5df41f79b08d7ca9ef82138ea590a303f2cab",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/tesla-roadster/side-light.png",
-      "bytes": 31830,
-      "sha256": "3d213388675e244928e75cdeca5530006961af8f0758f149511bc52e4ae08941",
+      "bytes": 37162,
+      "sha256": "8c092d848117edb6f777ea33a4e77ba24eb31ecc8e64100ed3a6b2a30cf09c80",
       "width": 600,
       "height": 300
      }
@@ -3650,44 +3653,44 @@
     "side": {
      "image": {
       "path": "vehicles/volkswagen-e-up/side-image.png",
-      "bytes": 140199,
-      "sha256": "761763352c7fdf042b81f9454aa84dfc355370b478f61c8e9aa134088d25a84a",
+      "bytes": 142718,
+      "sha256": "7484dc6aa926f288b7dd1802d795835312eddc1221dbb436b00a8f54602cc2a8",
       "width": 600,
       "height": 300
      },
      "mask": {
       "path": "vehicles/volkswagen-e-up/side-mask.png",
-      "bytes": 83089,
-      "sha256": "3bde557c787f2f192cfc3c3f6cd92e2a57069233d89de12bf330c56a6040a2b2",
+      "bytes": 80527,
+      "sha256": "4e4f6b591511c2e39e2df6067a39e2810f6af72b8b7add06f8ef04e41526c4be",
       "width": 600,
       "height": 300
      },
      "shade": {
       "path": "vehicles/volkswagen-e-up/side-shade.png",
-      "bytes": 30934,
-      "sha256": "2211dde0a9b379360eb08b188bd2a635a6e27177d6f13cf728b12fd43f6ea808",
+      "bytes": 37432,
+      "sha256": "1be43060e90c24e3d68a4d43c679507ec8b40a7a4dd55802216ee7d3ab36d7e0",
       "width": 600,
       "height": 300
      },
      "light": {
       "path": "vehicles/volkswagen-e-up/side-light.png",
-      "bytes": 28451,
-      "sha256": "d35fe562de8675ff7e7e2ec0225228aa95914207598eebb3b54d2a90259b8404",
+      "bytes": 34114,
+      "sha256": "a2ac6077dd37b43b1e66cfdaf0536d46b35a7313992a3fa7f11dafb04b007470",
       "width": 600,
       "height": 300
      },
      "wheels": {
       "silver": {
        "path": "vehicles/volkswagen-e-up/side-wheels-silver.webp",
-       "bytes": 7722,
-       "sha256": "1cde29f4d7f6b62631decf4f2e2606df17417a99c33f9d4c9ad047a323cd8a67",
+       "bytes": 7674,
+       "sha256": "b3d863043cc0748047b75a1ec20919951f78cbc2462d40b4d35c7ed0f56faf70",
        "width": 600,
        "height": 300
       },
       "black": {
        "path": "vehicles/volkswagen-e-up/side-wheels-black.webp",
-       "bytes": 5886,
-       "sha256": "e9fbb259fbbd0e4729c452c5aa3117fcb6fea2e1a71f4f9feecdc362e4b76b5a",
+       "bytes": 6086,
+       "sha256": "ce6c1fd6548954af3102e4e00d2de3b4ac0cafd734e4ab5818c97e79bde67882",
        "width": 600,
        "height": 300
       }
@@ -3930,6 +3933,25 @@
      "size": "half",
      "label": "Stop charging",
      "command": "charge stop"
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "name": "Climate",
+   "description": "Cabin temperature and climate control",
+   "widgets": [
+    {
+     "type": "climate",
+     "size": "full"
+    },
+    {
+     "type": "history",
+     "metrics": [
+      "v.e.cabintemp"
+     ],
+     "size": "full",
+     "span": "24h"
     }
    ]
   },
@@ -4291,6 +4313,710 @@
      ],
      "size": "half"
     }
+   ]
+  },
+  {
+   "id": "tyres",
+   "name": "Tyres",
+   "description": "Pressure and temperature of each wheel",
+   "widgets": [
+    {
+     "type": "tyres",
+     "size": "full"
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "code": "ATTO3",
+   "name": "BYD Atto 3",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_byd_atto3/docs/index.html",
+   "can": [
+    "valet",
+    "doors"
+   ]
+  },
+  {
+   "code": "BMWI3",
+   "name": "BMW i3, i3s",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_bmwi3/docs/index.html",
+   "can": [
+    "valet",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "C2CTS",
+   "name": "Cadillac CTS (2nd generation)",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_cadillac_c2_cts/docs/index.html",
+   "can": [
+    "valet",
+    "wake",
+    "ambientTemp"
+   ]
+  },
+  {
+   "code": "C6CORVETTE",
+   "name": "Chevrolet C6 Corvette",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_chevrolet_c6_corvette/docs/index.html",
+   "can": [
+    "valet",
+    "tyrePressure",
+    "ambientTemp"
+   ]
+  },
+  {
+   "code": "CBOLT",
+   "name": "Chevrolet Bolt EV, Opel Ampera-e",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_boltev/docs/index.html",
+   "can": [
+    "lock",
+    "valet",
+    "climate",
+    "climateSchedule",
+    "chargeCurrent",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "CT5",
+   "name": "Cadillac CT5",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_cadillac_ct5/docs/index.html",
+   "can": [
+    "valet"
+   ]
+  },
+  {
+   "code": "DBC",
+   "name": "DBC-based vehicle",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_dbc/docs/index.html",
+   "can": [
+    "valet"
+   ]
+  },
+  {
+   "code": "DEMO",
+   "name": "Demonstration vehicle",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_demo/docs/index.html",
+   "can": [
+    "lock",
+    "valet",
+    "chargeStart",
+    "chargeStop",
+    "chargeCurrent",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "FT5E",
+   "name": "Fiat 500e",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_fiat500/docs/index.html",
+   "can": [
+    "lock",
+    "chargeStart",
+    "chargeStop",
+    "wake",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked"
+   ]
+  },
+  {
+   "code": "FTDO",
+   "name": "Fiat e-Doblo",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_fiatedoblo/docs/index.html",
+   "can": [
+    "valet",
+    "ambientTemp",
+    "doors",
+    "locked"
+   ]
+  },
+  {
+   "code": "HIONVFL",
+   "name": "Hyundai Ioniq vFL",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_hyundai_ioniqvfl/docs/index.html",
+   "can": [
+    "valet",
+    "tyrePressure",
+    "tyreTemp",
+    "ambientTemp",
+    "doors"
+   ]
+  },
+  {
+   "code": "I5",
+   "name": "Hyundai Ioniq 5, Kia EV6",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_hyundai_ioniq5/docs/index.html",
+   "can": [
+    "valet",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked"
+   ]
+  },
+  {
+   "code": "JLRI",
+   "name": "Jaguar I-Pace",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_jaguaripace/docs/index.html",
+   "can": [
+    "valet",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp"
+   ]
+  },
+  {
+   "code": "KN",
+   "name": "Kia e-Niro, Hyundai Kona",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_kianiroev/docs/index.html",
+   "can": [
+    "lock",
+    "valet",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked"
+   ]
+  },
+  {
+   "code": "KS",
+   "name": "Kia Soul EV",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_kiasoulev/docs/index.html",
+   "can": [
+    "lock",
+    "valet",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "MB",
+   "name": "Mercedes-Benz B250E",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_mercedesb250e/docs/index.html",
+   "can": [
+    "valet",
+    "tyrePressure"
+   ]
+  },
+  {
+   "code": "ME56",
+   "name": "Maxus Euniq 5 6-seats",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_maxus_euniq56/docs/index.html",
+   "can": [
+    "valet",
+    "ambientTemp",
+    "doors"
+   ]
+  },
+  {
+   "code": "ME6",
+   "name": "Maxus Euniq 6",
+   "can": [
+    "valet",
+    "tyrePressure",
+    "doors",
+    "locked"
+   ]
+  },
+  {
+   "code": "MED3",
+   "name": "Maxus eDeliver 3",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_maxus_edeliver3/docs/index.html",
+   "can": [
+    "valet",
+    "ambientTemp",
+    "doors"
+   ]
+  },
+  {
+   "code": "MG4",
+   "name": "MG 4",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_mgev/docs/index.html",
+   "can": [
+    "valet",
+    "wake",
+    "ambientTemp",
+    "doors",
+    "locked"
+   ]
+  },
+  {
+   "code": "MG5",
+   "name": "MG 5 (2020-2023)",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_mgev/docs/index.html",
+   "can": [
+    "valet",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "MGA",
+   "name": "MG ZS EV (UK/EU)",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_mgev/docs/index.html",
+   "can": [
+    "valet",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "MGB",
+   "name": "MG ZS EV (AU/TH)",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_mgev/docs/index.html",
+   "can": [
+    "valet",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "MGD",
+   "name": "MG ZS EV (SR) (2023-)",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_mgev/docs/index.html",
+   "can": [
+    "valet",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "MI",
+   "name": "Mitsubishi i-MiEV, Citroen C-Zero, Peugeot iOn",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_mitsubishi/docs/index.html",
+   "can": [
+    "valet",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "MINISE",
+   "name": "Mini Cooper SE",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_minise/docs/index.html",
+   "can": [
+    "valet",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "MPL60S",
+   "name": "Maple 60S",
+   "can": [
+    "valet",
+    "doors",
+    "locked"
+   ]
+  },
+  {
+   "code": "MT90",
+   "name": "Maxus T90 EV",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_maxus_t90/docs/index.html",
+   "can": [
+    "valet",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "NEVO",
+   "name": "NIU MQi GT EVO/100",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_niu_gtevo/docs/index.html",
+   "can": [
+    "valet",
+    "chargeStart",
+    "chargeStop",
+    "wake",
+    "doors",
+    "locked"
+   ]
+  },
+  {
+   "code": "NL",
+   "name": "Nissan Leaf, e-NV200",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_nissanleaf/docs/index.html",
+   "can": [
+    "lock",
+    "valet",
+    "climate",
+    "climateSchedule",
+    "chargeStart",
+    "chargeStop",
+    "wake",
+    "tyrePressure",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "NR",
+   "name": "Energica motorbikes",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_energica/docs/index.html",
+   "can": [
+    "valet",
+    "doors"
+   ]
+  },
+  {
+   "code": "O2",
+   "name": "OBDII vehicle",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_obdii/docs/index.html",
+   "can": [
+    "valet",
+    "ambientTemp"
+   ]
+  },
+  {
+   "code": "OAE",
+   "name": "Opel Ampera-e",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_boltev/docs/index.html",
+   "can": [
+    "lock",
+    "valet",
+    "climate",
+    "climateSchedule",
+    "chargeCurrent",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "RT",
+   "name": "Renault Twizy",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_renaulttwizy/docs/index.html",
+   "can": [
+    "chargeStop",
+    "chargeMode",
+    "chargeCurrent",
+    "doors",
+    "locked"
+   ]
+  },
+  {
+   "code": "RZ",
+   "name": "Renault Zoe, Kangoo",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_renaultzoe/docs/index.html",
+   "can": [
+    "lock",
+    "climate",
+    "wake",
+    "tyrePressure",
+    "ambientTemp",
+    "doors",
+    "locked"
+   ]
+  },
+  {
+   "code": "RZ2",
+   "name": "Renault Zoe Phase 2",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_renaultzoe_ph2/docs/index.html",
+   "can": [
+    "lock",
+    "valet",
+    "climate",
+    "climateSchedule",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "SE",
+   "name": "Smart ED (3rd generation)",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_smarted/docs/index.html",
+   "can": [
+    "lock",
+    "climate",
+    "climateSchedule",
+    "chargeCurrent",
+    "wake",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "SQ",
+   "name": "Smart ED, EQ (4th generation)",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_smarteq/docs/index.html",
+   "can": [
+    "lock",
+    "climate",
+    "climateSchedule",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "SUBSOL",
+   "name": "Subaru Solterra",
+   "can": [
+    "valet",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors"
+   ]
+  },
+  {
+   "code": "T3",
+   "name": "Tesla Model 3",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_teslamodel3/docs/index.html",
+   "can": [
+    "valet"
+   ]
+  },
+  {
+   "code": "TGTC",
+   "name": "Think City",
+   "can": [
+    "tyrePressure",
+    "ambientTemp"
+   ]
+  },
+  {
+   "code": "TOYBZ4X",
+   "name": "Toyota bZ4X",
+   "can": [
+    "valet",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors"
+   ]
+  },
+  {
+   "code": "TR",
+   "name": "Tesla Roadster",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_teslaroadster/docs/index.html",
+   "can": [
+    "lock",
+    "valet",
+    "homelink",
+    "chargeStart",
+    "chargeStop",
+    "chargeMode",
+    "chargeCurrent",
+    "chargeTimer",
+    "cooldown",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "TS",
+   "name": "Tesla Model S",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_teslamodels/docs/index.html",
+   "can": [
+    "valet",
+    "tyrePressure",
+    "tyreTemp",
+    "doors"
+   ]
+  },
+  {
+   "code": "TYR4",
+   "name": "Toyota RAV4 EV",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_toyotarav4ev/docs/index.html",
+   "can": [
+    "valet",
+    "doors"
+   ]
+  },
+  {
+   "code": "VA",
+   "name": "Chevrolet Volt, Opel Ampera",
+   "can": [
+    "lock",
+    "valet",
+    "climate",
+    "climateSchedule",
+    "chargeStart",
+    "chargeStop",
+    "chargeCurrent",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "VBE",
+   "name": "Chevrolet Bolt EV",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_boltev/docs/index.html",
+   "can": [
+    "lock",
+    "valet",
+    "climate",
+    "climateSchedule",
+    "chargeCurrent",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "VWEG",
+   "name": "VW e-Golf",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_vwegolf/docs/index.html",
+   "can": [
+    "lock",
+    "valet",
+    "climate",
+    "climateSchedule",
+    "chargeStart",
+    "chargeStop",
+    "chargeCurrent",
+    "wake",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "VWUP",
+   "name": "VW e-Up",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_vweup/docs/index.html",
+   "can": [
+    "valet",
+    "climate",
+    "climateSchedule",
+    "chargeStart",
+    "chargeStop",
+    "chargeCurrent",
+    "wake",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac"
+   ]
+  },
+  {
+   "code": "XX",
+   "name": "Tracked vehicle",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_track/docs/index.html",
+   "can": [
+    "valet"
+   ]
+  },
+  {
+   "code": "ZEVA",
+   "name": "ZEVA BMS",
+   "can": []
+  },
+  {
+   "code": "ZOM",
+   "name": "ZombieVerter VCU",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_zombie_vcu/docs/index.html",
+   "can": [
+    "valet",
+    "doors"
    ]
   }
  ]

@@ -18,14 +18,27 @@
   canvas { max-height: 100%; }
   .side { width: 62%; } .top { height: 120px; } .map { height: 48px; }
   code { font-size: 13px; color: #a3b2af; }
+  button.card { display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; border: 1px solid transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+  button.card:hover, button.card:focus-visible { border-color: #5de0a5; outline: none; }
+  .can { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .can span { background: #2a3536; border-radius: 99px; padding: 2px 10px; font-size: 13px; }
+  .manual { color: #5de0a5; font-size: 14px; margin-top: 10px; display: block; }
+  dialog { width: min(1100px, 94vw); height: 90vh; padding: 0; border: 0; border-radius: 16px; background: #1e2627; color: inherit; overflow: hidden; }
+  dialog::backdrop { background: #000a; }
+  dialog header { display: flex; align-items: center; gap: 18px; height: 52px; padding: 0 18px; }
+  dialog b { flex: 1; }
+  dialog button { background: #2a3536; color: inherit; border: 0; border-radius: 99px; padding: 7px 16px; font: inherit; cursor: pointer; }
+  dialog iframe { width: 100%; height: calc(100% - 52px); border: 0; background: #fff; }
 </style>
 </head>
 <body>
 <h1>OVMS-X catalogue</h1>
-<p>Vehicle pictures and standard panels for the OVMS-X app. <a href="https://github.com/openvehicles/OVMS-X-catalogue">Source and how to contribute</a></p>
+<p>The vehicles of the Open Vehicle Monitoring System, and the standard panels of its app OVMS-X. Choose a vehicle to read its manual. <a href="https://github.com/openvehicles/OVMS-X-catalogue">Source and how to contribute</a></p>
 <label>Paint <input type="color" id="paint" value="#0e8f4a"></label>
 <h2>Vehicles</h2><div class="grid" id="vehicles"></div>
+<h2>More supported vehicles</h2><p>These have no picture of their own yet.</p><br><div class="grid" id="more"></div>
 <h2>Panels</h2><div class="grid" id="panels"></div>
+<dialog id="manual"><header><b></b><a target="_blank" rel="noopener">Open in a new tab</a><button>Close</button></header><iframe title="Manual"></iframe></dialog>
 <script>
 const make = (tag, text = '', cls = '') => Object.assign(document.createElement(tag), { textContent: text, className: cls })
 const load = file => new Promise((ok, no) => {
@@ -68,8 +81,34 @@ function draw({ canvas, image, mask, shade, light }) {
     c.drawImage(layer, 0, 0)
   }
 }
+const WORDS = { lock: 'Lock', valet: 'Valet', homelink: 'Homelink', climate: 'Climate', climateSchedule: 'Climate timers', chargeStart: 'Start charge', chargeStop: 'Stop charge', chargeMode: 'Charge mode', chargeCurrent: 'Charge current', chargeTimer: 'Charge timer', cooldown: 'Battery cooling', wake: 'Wake', tyrePressure: 'Tyre pressures', tyreTemp: 'Tyre temperatures', cabinTemp: 'Cabin temperature' }
+const manual = document.querySelector('#manual')
+function openManual({ name, docs }) {
+  manual.querySelector('b').textContent = name; manual.querySelector('a').href = docs; manual.querySelector('iframe').src = docs
+  manual.showModal()
+}
+manual.addEventListener('close', () => { manual.querySelector('iframe').src = 'about:blank' })
+manual.addEventListener('click', e => { if (e.target === manual || e.target.tagName === 'BUTTON') manual.close() })
+// A card is a button when there is a manual to open.
+function cardOf(name, type) {
+  const card = make(type?.docs ? 'button' : 'div', '', 'card')
+  if (type?.docs) card.addEventListener('click', () => openManual({ name, docs: type.docs }))
+  return card
+}
+function about(type) {
+  const can = make('div', '', 'can')
+  for (const word of type?.can ?? []) if (WORDS[word]) can.append(make('span', WORDS[word]))
+  return type?.docs ? [can, make('span', 'Read the manual', 'manual')] : [can]
+}
 async function start() {
-  const cat = await (await fetch('catalogue.json')).json()
+  const cat = await (await fetch('catalogue.json', { cache: 'no-cache' })).json()
+  const typeOf = code => cat.types.filter(t => code?.startsWith(t.code)).sort((a, b) => b.code.length - a.code.length)[0]
+  const pictured = new Set(cat.vehicles.flatMap(v => v.types.map(typeOf)).filter(Boolean))
+  for (const t of cat.types.filter(t => !pictured.has(t)).sort((a, b) => a.name.localeCompare(b.name))) {
+    const card = cardOf(t.name, t)
+    card.append(make('b', t.name), make('br'), make('code', t.code), ...about(t))
+    document.querySelector('#more').append(card)
+  }
   for (const p of cat.panels) {
     const card = make('div', '', 'card'), list = make('ul')
     for (const w of p.widgets) list.append(make('li', [w.type, w.label, ...(w.metrics || []), w.span].filter(Boolean).join(' ')))
@@ -77,8 +116,9 @@ async function start() {
     document.querySelector('#panels').append(card)
   }
   await Promise.all(cat.vehicles.map(async v => {
-    const card = make('div', '', 'card'), views = make('div', '', 'views')
+    const type = v.types.map(typeOf).find(Boolean), card = cardOf(v.name, type), views = make('div', '', 'views')
     card.append(views, make('b', v.name), make('p', v.id + (v.alternative ? ', alternative' : '')), make('code', v.types.join(', ') || 'shown when no code matches'))
+    card.append(...about(type))
     if (v.credit) card.append(make('p', v.credit))
     document.querySelector('#vehicles').append(card)
     for (const [name, view] of Object.entries(v.views).filter(([name]) => name !== "hero")) {

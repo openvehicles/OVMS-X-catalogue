@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "OVMS-X catalogue",
-  "description": "Vehicle artwork and standard panels that the app downloads when needed. Built by tools/build.py; do not edit catalogue.json by hand.",
+  "description": "Vehicle artwork, standard panels and what each type of vehicle can do. Built by tools/build.py; do not edit catalogue.json by hand.",
   "type": "object",
   "required": [
     "version",
@@ -44,7 +44,7 @@
             "type": "array",
             "items": {
               "type": "string",
-              "pattern": "^[A-Z0-9]+$"
+              "pattern": "^[A-Z0-9.]+$"
             },
             "description": "v.type codes. An exact match wins, then the longest code that the reported type starts with."
           },
@@ -127,6 +127,63 @@
       "type": "array",
       "items": {
         "$ref": "#/$defs/panel"
+      }
+    },
+    "types": {
+      "type": "array",
+      "description": "Every type of vehicle that the OVMS module supports, also those without a picture here.",
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "can"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^[A-Z0-9.]+$",
+            "description": "The metric v.type. An exact match wins, then the longest code that the reported type starts with."
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "docs": {
+            "type": "string",
+            "pattern": "^https://docs\\.openvehicles\\.com/",
+            "description": "The manual of this vehicle."
+          },
+          "can": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "lock",
+                "valet",
+                "homelink",
+                "climate",
+                "climateSchedule",
+                "chargeStart",
+                "chargeStop",
+                "chargeMode",
+                "chargeCurrent",
+                "chargeTimer",
+                "cooldown",
+                "wake",
+                "tyrePressure",
+                "tyreTemp",
+                "cabinTemp",
+                "ambientTemp",
+                "doors",
+                "locked",
+                "hvac"
+              ]
+            },
+            "description": "What the firmware can do with this vehicle. An app offers everything for a type that is not listed."
+          }
+        }
       }
     }
   },
@@ -225,7 +282,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^[A-Z0-9]+$"
+            "pattern": "^[A-Z0-9.]+$"
           },
           "description": "Left out for a panel that suits any car."
         },
@@ -263,6 +320,7 @@
             "charging",
             "doors",
             "tyres",
+            "climate",
             "status",
             "map",
             "signal",

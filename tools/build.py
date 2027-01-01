@@ -65,7 +65,15 @@ for folder in sorted(p for p in (ROOT / "vehicles").iterdir() if p.is_dir()):
     vehicles.append(car)
 
 panels = [{"id": p.stem, **json.loads(p.read_text(encoding="utf-8"))} for p in sorted((ROOT / "panels").glob("*.json"))]
-catalogue = {"version": 1, "default": "generic", "vehicles": vehicles, "panels": panels}
+types = json.loads((ROOT / "types.json").read_text(encoding="utf-8"))
+codes = [t["code"] for t in types]
+if codes != sorted(set(codes)):
+    problems.append("types.json: the codes must be sorted, each only once")
+# Codes of older firmware may be missing in types.json, but not all codes of a car.
+for car in vehicles:
+    if car["types"] and not any(code.startswith(known) for code in car["types"] for known in codes):
+        problems.append(f"{car['id']}: none of its codes is in types.json")
+catalogue = {"version": 1, "default": "generic", "vehicles": vehicles, "panels": panels, "types": types}
 for error in Draft202012Validator(json.loads((ROOT / "catalogue.schema.json").read_text(encoding="utf-8"))).iter_errors(catalogue):
     problems.append(f"{error.json_path}: {error.message}")
 if not any(car["id"] == catalogue["default"] for car in vehicles):
@@ -79,4 +87,4 @@ if "--check" in sys.argv:
         sys.exit("catalogue.json is out of date: run python3 tools/build.py and commit it")
 else:
     target.write_text(text, encoding="utf-8")
-print(f"catalogue.json: {len(vehicles)} vehicles, {len(panels)} panels")
+print(f"catalogue.json: {len(vehicles)} vehicles, {len(panels)} panels, {len(types)} types")

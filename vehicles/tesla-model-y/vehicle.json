@@ -1,8 +1,9 @@
 {
   "name": "Tesla Model Y",
   "types": [
-    "TY"
+    "T3"
   ],
+  "alternative": true,
   "wheels": [
     "silver",
     "black",

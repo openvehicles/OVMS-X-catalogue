@@ -1,0 +1,10 @@
+{
+  "name": "Tyres",
+  "description": "Pressure and temperature of each wheel",
+  "widgets": [
+    {
+      "type": "tyres",
+      "size": "full"
+    }
+  ]
+}

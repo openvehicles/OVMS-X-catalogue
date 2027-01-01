@@ -1,8 +1,9 @@
 {
   "name": "Tesla Model X",
   "types": [
-    "TX"
+    "TS"
   ],
+  "alternative": true,
   "paints": [
     {
       "name": "Black",
