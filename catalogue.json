@@ -3944,14 +3944,6 @@
     {
      "type": "climate",
      "size": "full"
-    },
-    {
-     "type": "history",
-     "metrics": [
-      "v.e.cabintemp"
-     ],
-     "size": "full",
-     "span": "24h"
     }
    ]
   },
