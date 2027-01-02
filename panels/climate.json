@@ -1,6 +1,18 @@
 {
   "name": "Climate",
   "description": "Cabin temperature and climate control",
+  "order": 60,
+  "needs": {
+    "can": [
+      "climate",
+      "hvac",
+      "cabinTemp"
+    ],
+    "reports": [
+      "v.e.cabintemp",
+      "v.e.cabinsetpoint"
+    ]
+  },
   "widgets": [
     {
       "type": "climate",

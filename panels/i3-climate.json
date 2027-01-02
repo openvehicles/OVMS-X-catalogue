@@ -1,9 +1,10 @@
 {
-  "name": "Climate",
+  "name": "Cabin",
   "description": "Cabin, pack temperature and use",
   "types": [
     "BMWI3"
   ],
+  "order": 61,
   "widgets": [
     {
       "type": "gauge",
@@ -37,12 +38,6 @@
       "metrics": [
         "v.e.hvac"
       ],
-      "size": "half"
-    },
-    {
-      "type": "button",
-      "label": "Climate on",
-      "command": "climatecontrol on",
       "size": "half"
     }
   ]

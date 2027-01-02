@@ -33,19 +33,29 @@ Edit `types.json`, sorted by `code`. The README explains the words of `can`. Lis
 
 ## Add a panel
 
-Copy a file in `panels/` and change it. Leave `types` out if the panel suits any car.
+Copy a file in `panels/` and change it. The app shows every panel by itself on the cars that it suits, so make one only when it helps most owners.
+
+| Field | Meaning |
+|:--|:--|
+| `types` | Only for these type codes. Leave it out for any car |
+| `order` | Its usual place, lowest first. The owner can change it |
+| `needs` | Only for a car that can do one of `can`, or has reported one of `reports`, and can do none of `cannot`. Also possible on a single widget |
 
 | Widget | Needs |
 |:--|:--|
 | `speedometer`, `gauge`, `bar` | One metric, `min` and `max`; optional `warn` |
 | `battery`, `value`, `status` | One metric |
 | `list` | Up to 6 metrics |
-| `history` | One metric and a `span`: `10m`, `1h`, `24h` or `7d` |
+| `history` | One metric and a `span`: `10m`, `1h`, `24h`, `7d`, `30d` or `90d` |
 | `barchart` | One metric with many values, or a daily total with a `span` in days |
 | `tyres`, `climate`, `map` | Nothing |
-| `button` | `label` and `command`; `confirm` asks first |
+| `button` | `label` and `command`; `confirm` asks first. See below |
 
-Every widget also needs a `size`: `half` or `full`.
+Every widget also needs a `size`: `half` or `full`. `history`, `barchart` and `map` can be `tall`.
+
+Prefer a built-in button: `does` is `climate`, `charge`, `lock`, `valet`, `chargeLimit`, `chargeCurrent`, `chargeMode`, `garage1` to `garage3`, `wake` or `status`. It shows the state, a press changes it, and it is left out for a car that cannot do it. `command` is then only for versions of the app before 5.0.2, so choose a harmless one.
+
+For another command, `metrics` shows a reading on the button, `input` asks for a value that takes the place of `{input}`, `actions` sends another command while a reading has a certain value, and `only` says when it can be pressed. The fields are described in `catalogue.schema.json`.
 
 ## Check and build
 

@@ -1,6 +1,17 @@
 {
   "name": "Tyres",
   "description": "Pressure and temperature of each wheel",
+  "order": 50,
+  "needs": {
+    "can": [
+      "tyrePressure",
+      "tyreTemp"
+    ],
+    "reports": [
+      "v.t.pressure",
+      "v.tp.fl.p"
+    ]
+  },
   "widgets": [
     {
       "type": "tyres",

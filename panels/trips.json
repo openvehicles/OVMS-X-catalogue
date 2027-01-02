@@ -1,6 +1,7 @@
 {
   "name": "Trips",
   "description": "Map, distance per day and range",
+  "order": 70,
   "widgets": [
     {
       "type": "map",

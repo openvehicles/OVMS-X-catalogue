@@ -1,6 +1,7 @@
 {
   "name": "Connection",
   "description": "Phone signal, satellites and position",
+  "order": 90,
   "widgets": [
     {
       "type": "signal",

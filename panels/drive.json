@@ -1,6 +1,7 @@
 {
   "name": "Drive",
   "description": "Speed, power and temperatures",
+  "order": 10,
   "widgets": [
     {
       "type": "speedometer",

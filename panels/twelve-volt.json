@@ -1,6 +1,7 @@
 {
   "name": "12 volt",
   "description": "The small battery, over a day and a month",
+  "order": 80,
   "widgets": [
     {
       "type": "value",

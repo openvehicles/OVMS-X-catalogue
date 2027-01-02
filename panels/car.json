@@ -1,28 +1,54 @@
 {
   "name": "Car",
   "description": "Doors, locks, tyres and climate",
+  "order": 40,
   "widgets": [
     {
       "type": "doors",
       "size": "full"
     },
     {
-      "type": "status",
-      "metrics": [
-        "v.e.locked"
-      ],
-      "size": "half"
+      "type": "button",
+      "size": "half",
+      "label": "Lock",
+      "does": "lock",
+      "command": "lock"
+    },
+    {
+      "type": "button",
+      "size": "half",
+      "label": "Climate",
+      "does": "climate",
+      "command": "climatecontrol on"
     },
     {
       "type": "status",
       "metrics": [
         "v.e.hvac"
       ],
-      "size": "half"
+      "size": "half",
+      "needs": {
+        "reports": [
+          "v.e.hvac"
+        ],
+        "cannot": [
+          "climate"
+        ]
+      }
     },
     {
       "type": "tyres",
-      "size": "full"
+      "size": "full",
+      "needs": {
+        "can": [
+          "tyrePressure",
+          "tyreTemp"
+        ],
+        "reports": [
+          "v.t.pressure",
+          "v.tp.fl.p"
+        ]
+      }
     },
     {
       "type": "thermometer",
@@ -31,7 +57,12 @@
       ],
       "size": "half",
       "min": -10,
-      "max": 50
+      "max": 50,
+      "needs": {
+        "reports": [
+          "v.e.cabintemp"
+        ]
+      }
     },
     {
       "type": "thermometer",
@@ -40,14 +71,24 @@
       ],
       "size": "half",
       "min": -20,
-      "max": 50
+      "max": 50,
+      "needs": {
+        "reports": [
+          "v.e.temp"
+        ]
+      }
     },
     {
       "type": "status",
       "metrics": [
         "v.e.headlights"
       ],
-      "size": "half"
+      "size": "half",
+      "needs": {
+        "reports": [
+          "v.e.headlights"
+        ]
+      }
     },
     {
       "type": "thermometer",
@@ -57,19 +98,12 @@
       "size": "half",
       "min": 0,
       "max": 120,
-      "warn": 100
-    },
-    {
-      "type": "button",
-      "size": "half",
-      "label": "Climate on",
-      "command": "climatecontrol on"
-    },
-    {
-      "type": "button",
-      "size": "half",
-      "label": "Climate off",
-      "command": "climatecontrol off"
+      "warn": 100,
+      "needs": {
+        "reports": [
+          "v.i.temp"
+        ]
+      }
     }
   ]
 }

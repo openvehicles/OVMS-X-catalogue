@@ -4,6 +4,7 @@
   "types": [
     "NL"
   ],
+  "order": 21,
   "widgets": [
     {
       "type": "gauge",

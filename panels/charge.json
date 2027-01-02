@@ -1,6 +1,7 @@
 {
   "name": "Charge",
   "description": "Charging now, the last day and controls",
+  "order": 30,
   "widgets": [
     {
       "type": "charging",
@@ -33,14 +34,30 @@
     {
       "type": "button",
       "size": "half",
-      "label": "Charge now",
+      "label": "Charging",
+      "does": "charge",
       "command": "charge start"
     },
     {
       "type": "button",
       "size": "half",
-      "label": "Stop charging",
-      "command": "charge stop"
+      "label": "Charge limit",
+      "does": "chargeLimit",
+      "command": "stat"
+    },
+    {
+      "type": "button",
+      "size": "half",
+      "label": "Charge current",
+      "does": "chargeCurrent",
+      "command": "stat"
+    },
+    {
+      "type": "button",
+      "size": "half",
+      "label": "Charge mode",
+      "does": "chargeMode",
+      "command": "stat"
     }
   ]
 }

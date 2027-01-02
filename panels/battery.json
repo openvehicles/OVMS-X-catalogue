@@ -1,6 +1,7 @@
 {
   "name": "Battery",
   "description": "Charge, health, cells and temperatures",
+  "order": 20,
   "widgets": [
     {
       "type": "ring",

@@ -5305,6 +5305,7 @@
    "id": "battery",
    "name": "Battery",
    "description": "Charge, health, cells and temperatures",
+   "order": 20,
    "widgets": [
     {
      "type": "ring",
@@ -5375,28 +5376,54 @@
    "id": "car",
    "name": "Car",
    "description": "Doors, locks, tyres and climate",
+   "order": 40,
    "widgets": [
     {
      "type": "doors",
      "size": "full"
     },
     {
-     "type": "status",
-     "metrics": [
-      "v.e.locked"
-     ],
-     "size": "half"
+     "type": "button",
+     "size": "half",
+     "label": "Lock",
+     "does": "lock",
+     "command": "lock"
+    },
+    {
+     "type": "button",
+     "size": "half",
+     "label": "Climate",
+     "does": "climate",
+     "command": "climatecontrol on"
     },
     {
      "type": "status",
      "metrics": [
       "v.e.hvac"
      ],
-     "size": "half"
+     "size": "half",
+     "needs": {
+      "reports": [
+       "v.e.hvac"
+      ],
+      "cannot": [
+       "climate"
+      ]
+     }
     },
     {
      "type": "tyres",
-     "size": "full"
+     "size": "full",
+     "needs": {
+      "can": [
+       "tyrePressure",
+       "tyreTemp"
+      ],
+      "reports": [
+       "v.t.pressure",
+       "v.tp.fl.p"
+      ]
+     }
     },
     {
      "type": "thermometer",
@@ -5405,7 +5432,12 @@
      ],
      "size": "half",
      "min": -10,
-     "max": 50
+     "max": 50,
+     "needs": {
+      "reports": [
+       "v.e.cabintemp"
+      ]
+     }
     },
     {
      "type": "thermometer",
@@ -5414,14 +5446,24 @@
      ],
      "size": "half",
      "min": -20,
-     "max": 50
+     "max": 50,
+     "needs": {
+      "reports": [
+       "v.e.temp"
+      ]
+     }
     },
     {
      "type": "status",
      "metrics": [
       "v.e.headlights"
      ],
-     "size": "half"
+     "size": "half",
+     "needs": {
+      "reports": [
+       "v.e.headlights"
+      ]
+     }
     },
     {
      "type": "thermometer",
@@ -5431,19 +5473,12 @@
      "size": "half",
      "min": 0,
      "max": 120,
-     "warn": 100
-    },
-    {
-     "type": "button",
-     "size": "half",
-     "label": "Climate on",
-     "command": "climatecontrol on"
-    },
-    {
-     "type": "button",
-     "size": "half",
-     "label": "Climate off",
-     "command": "climatecontrol off"
+     "warn": 100,
+     "needs": {
+      "reports": [
+       "v.i.temp"
+      ]
+     }
     }
    ]
   },
@@ -5451,6 +5486,7 @@
    "id": "charge",
    "name": "Charge",
    "description": "Charging now, the last day and controls",
+   "order": 30,
    "widgets": [
     {
      "type": "charging",
@@ -5483,14 +5519,30 @@
     {
      "type": "button",
      "size": "half",
-     "label": "Charge now",
+     "label": "Charging",
+     "does": "charge",
      "command": "charge start"
     },
     {
      "type": "button",
      "size": "half",
-     "label": "Stop charging",
-     "command": "charge stop"
+     "label": "Charge limit",
+     "does": "chargeLimit",
+     "command": "stat"
+    },
+    {
+     "type": "button",
+     "size": "half",
+     "label": "Charge current",
+     "does": "chargeCurrent",
+     "command": "stat"
+    },
+    {
+     "type": "button",
+     "size": "half",
+     "label": "Charge mode",
+     "does": "chargeMode",
+     "command": "stat"
     }
    ]
   },
@@ -5498,6 +5550,18 @@
    "id": "climate",
    "name": "Climate",
    "description": "Cabin temperature and climate control",
+   "order": 60,
+   "needs": {
+    "can": [
+     "climate",
+     "hvac",
+     "cabinTemp"
+    ],
+    "reports": [
+     "v.e.cabintemp",
+     "v.e.cabinsetpoint"
+    ]
+   },
    "widgets": [
     {
      "type": "climate",
@@ -5509,6 +5573,7 @@
    "id": "connection",
    "name": "Connection",
    "description": "Phone signal, satellites and position",
+   "order": 90,
    "widgets": [
     {
      "type": "signal",
@@ -5542,6 +5607,7 @@
    "id": "drive",
    "name": "Drive",
    "description": "Speed, power and temperatures",
+   "order": 10,
    "widgets": [
     {
      "type": "speedometer",
@@ -5623,11 +5689,12 @@
   },
   {
    "id": "i3-climate",
-   "name": "Climate",
+   "name": "Cabin",
    "description": "Cabin, pack temperature and use",
    "types": [
     "BMWI3"
    ],
+   "order": 61,
    "widgets": [
     {
      "type": "gauge",
@@ -5662,12 +5729,6 @@
       "v.e.hvac"
      ],
      "size": "half"
-    },
-    {
-     "type": "button",
-     "label": "Climate on",
-     "command": "climatecontrol on",
-     "size": "half"
     }
    ]
   },
@@ -5678,6 +5739,7 @@
    "types": [
     "NL"
    ],
+   "order": 21,
    "widgets": [
     {
      "type": "gauge",
@@ -5718,6 +5780,7 @@
    "types": [
     "TR"
    ],
+   "order": 41,
    "widgets": [
     {
      "type": "gauge",
@@ -5770,6 +5833,7 @@
    "id": "trips",
    "name": "Trips",
    "description": "Map, distance per day and range",
+   "order": 70,
    "widgets": [
     {
      "type": "map",
@@ -5825,6 +5889,7 @@
    "id": "twelve-volt",
    "name": "12 volt",
    "description": "The small battery, over a day and a month",
+   "order": 80,
    "widgets": [
     {
      "type": "value",
@@ -5869,6 +5934,17 @@
    "id": "tyres",
    "name": "Tyres",
    "description": "Pressure and temperature of each wheel",
+   "order": 50,
+   "needs": {
+    "can": [
+     "tyrePressure",
+     "tyreTemp"
+    ],
+    "reports": [
+     "v.t.pressure",
+     "v.tp.fl.p"
+    ]
+   },
    "widgets": [
     {
      "type": "tyres",

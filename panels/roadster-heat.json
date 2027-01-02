@@ -4,6 +4,7 @@
   "types": [
     "TR"
   ],
+  "order": 41,
   "widgets": [
     {
       "type": "gauge",

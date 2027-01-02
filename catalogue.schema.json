@@ -643,6 +643,13 @@
           "items": {
             "$ref": "#/$defs/widget"
           }
+        },
+        "order": {
+          "type": "integer",
+          "description": "The usual place among the panels, lowest first."
+        },
+        "needs": {
+          "$ref": "#/$defs/needs"
         }
       }
     },
@@ -717,6 +724,122 @@
         },
         "confirm": {
           "type": "boolean"
+        },
+        "tall": {
+          "type": "boolean",
+          "description": "Twice as high, for history, barchart and map."
+        },
+        "needs": {
+          "$ref": "#/$defs/needs"
+        },
+        "does": {
+          "enum": [
+            "climate",
+            "charge",
+            "lock",
+            "valet",
+            "chargeLimit",
+            "chargeCurrent",
+            "chargeMode",
+            "garage1",
+            "garage2",
+            "garage3",
+            "wake",
+            "status"
+          ],
+          "description": "A built-in button. It shows its state and is left out for a car that cannot do it. `command` is then what versions of the app before 5.0.2 send, so it must do no harm."
+        },
+        "input": {
+          "type": "object",
+          "required": [
+            "title",
+            "type"
+          ],
+          "additionalProperties": false,
+          "description": "What is asked before sending. It takes the place of {input} in the command.",
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "type": {
+              "enum": [
+                "number",
+                "text",
+                "choice"
+              ]
+            },
+            "unit": {
+              "type": "string"
+            },
+            "min": {
+              "type": "number"
+            },
+            "max": {
+              "type": "number"
+            },
+            "options": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "actions": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Other commands by state. The first whose condition holds is used.",
+          "items": {
+            "type": "object",
+            "required": [
+              "when",
+              "command"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "when": {
+                "$ref": "#/$defs/when"
+              },
+              "state": {
+                "type": "string",
+                "minLength": 1
+              },
+              "command": {
+                "type": "string",
+                "minLength": 1
+              },
+              "confirm": {
+                "type": "boolean"
+              },
+              "on": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "only": {
+          "type": "array",
+          "minItems": 1,
+          "description": "All must hold, otherwise the button says the note. A reading that is missing or old does not block.",
+          "items": {
+            "type": "object",
+            "required": [
+              "when",
+              "note"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "when": {
+                "$ref": "#/$defs/when"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
         }
       },
       "allOf": [
@@ -779,6 +902,118 @@
           }
         }
       ]
+    },
+    "needs": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "description": "Shown only for a car that can do one of `can` or has reported one of `reports`, and can do none of `cannot`.",
+      "properties": {
+        "can": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "lock",
+              "valet",
+              "homelink",
+              "driveProfile",
+              "speedLimit",
+              "tripLimit",
+              "climate",
+              "plugged",
+              "cells",
+              "climateSchedule",
+              "chargeStart",
+              "chargeStop",
+              "chargeMode",
+              "chargeCurrent",
+              "chargeTimer",
+              "cooldown",
+              "wake",
+              "tyrePressure",
+              "tyreTemp",
+              "cabinTemp",
+              "ambientTemp",
+              "doors",
+              "locked",
+              "hvac",
+              "tyreSensors"
+            ]
+          }
+        },
+        "reports": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9.]+$"
+          }
+        },
+        "cannot": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "lock",
+              "valet",
+              "homelink",
+              "driveProfile",
+              "speedLimit",
+              "tripLimit",
+              "climate",
+              "plugged",
+              "cells",
+              "climateSchedule",
+              "chargeStart",
+              "chargeStop",
+              "chargeMode",
+              "chargeCurrent",
+              "chargeTimer",
+              "cooldown",
+              "wake",
+              "tyrePressure",
+              "tyreTemp",
+              "cabinTemp",
+              "ambientTemp",
+              "doors",
+              "locked",
+              "hvac",
+              "tyreSensors"
+            ]
+          }
+        }
+      }
+    },
+    "when": {
+      "type": "object",
+      "required": [
+        "metric"
+      ],
+      "additionalProperties": false,
+      "minProperties": 2,
+      "description": "What a reading must be.",
+      "properties": {
+        "metric": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9.]+$"
+        },
+        "is": {
+          "type": [
+            "boolean",
+            "number",
+            "string"
+          ]
+        },
+        "above": {
+          "type": "number"
+        },
+        "below": {
+          "type": "number"
+        }
+      }
     }
   }
 }
