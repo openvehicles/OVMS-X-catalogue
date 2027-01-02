@@ -67,12 +67,23 @@ All pictures of `side` and `hero` point to the right and have no shadow on the g
 | `driveProfile` | The stored drive profiles of the Twizy: `xrt cfg load 0` to `3` |
 | `speedLimit`, `tripLimit` | The Twizy takes the value of `lock` as a speed in km/h, and that of `valet` as a distance in km |
 | `plugged` | A report that no charge cable is connected (`v.d.cp` is false) can be trusted. Leave it out when the firmware also says so after a charge with the cable still in |
+| `tyreSensors` | The module can be told which tyre sensor is at which wheel (`tpms map`) |
 | `cells` | The voltage of each battery cell is known |
 | `climate`, `climateSchedule` | Switch the climate control on and off; weekly timers for it |
 | `chargeStart`, `chargeStop`, `chargeMode`, `chargeCurrent`, `chargeTimer`, `cooldown` | These charging commands work |
 | `tyrePressure`, `tyreTemp`, `cabinTemp`, `ambientTemp`, `doors`, `locked`, `hvac` | The vehicle reports these |
 
 An app offers only what is listed here. For a type that is not listed it offers no commands, and shows the readings that the vehicle sends. Some commands also need a setting in the module, such as write access to the CAN bus.
+
+`climate`, `tyres` and `commands` describe what only some types have:
+
+| Field | Meaning |
+| --- | --- |
+| `climate.temperature` | The setting of the module for the cabin temperature, with its limits in °C |
+| `climate.minutes`, `climate.command` | How long climate control can run, and the command that starts it when followed by the minutes |
+| `climate.charge` | The charge that it needs, in percent |
+| `tyres` | The settings of the module for its tyre pressure alerts, in kPa |
+| `commands` | Commands that an owner can add as buttons. `parked`: only while the car is known to be parked |
 
 `charge` holds the choices for the charging controls:
 

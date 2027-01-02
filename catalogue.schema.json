@@ -203,10 +203,11 @@
                 "ambientTemp",
                 "doors",
                 "locked",
-                "hvac"
+                "hvac",
+                "tyreSensors"
               ]
             },
-            "description": "What the firmware can do with this vehicle. An app offers everything for a type that is not listed, except driveProfile, speedLimit and tripLimit, which need a listed type."
+            "description": "What the firmware can do with this vehicle. An app offers nothing for a type that is not listed. plugged: the car reports reliably that no charge cable is connected. tyreSensors: the module can be told which tyre sensor is at which wheel (tpms map)."
           },
           "charge": {
             "type": "object",
@@ -287,6 +288,248 @@
                       }
                     }
                   }
+                }
+              }
+            }
+          },
+          "climate": {
+            "type": "object",
+            "additionalProperties": false,
+            "dependentRequired": {
+              "minutes": [
+                "command"
+              ],
+              "command": [
+                "minutes"
+              ]
+            },
+            "description": "How climate control can be adjusted.",
+            "properties": {
+              "temperature": {
+                "type": "object",
+                "required": [
+                  "param",
+                  "key",
+                  "standard",
+                  "min",
+                  "max"
+                ],
+                "additionalProperties": false,
+                "description": "Target temperature in whole °C, kept in the configuration of the module: config set <param> <key> <value>.",
+                "properties": {
+                  "param": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9._]+$"
+                  },
+                  "key": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9._]+$"
+                  },
+                  "standard": {
+                    "type": "number"
+                  },
+                  "min": {
+                    "type": "number"
+                  },
+                  "max": {
+                    "type": "number"
+                  }
+                }
+              },
+              "minutes": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 60
+                },
+                "description": "How long it can run. The first is the usual one."
+              },
+              "command": {
+                "type": "string",
+                "pattern": "^[a-z0-9._ -]+$",
+                "description": "Starts climate control when followed by a space and the minutes."
+              },
+              "charge": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100,
+                "description": "The charge that the battery needs for it, in percent."
+              }
+            }
+          },
+          "tyres": {
+            "type": "object",
+            "required": [
+              "param",
+              "alerts",
+              "front",
+              "rear",
+              "warn",
+              "alarm"
+            ],
+            "additionalProperties": false,
+            "description": "Settings of the module for its tyre pressure alerts, in kPa. warn and alarm are differences from the target.",
+            "properties": {
+              "param": {
+                "type": "string",
+                "pattern": "^[a-z0-9._]+$"
+              },
+              "alerts": {
+                "type": "object",
+                "required": [
+                  "key",
+                  "standard"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "key": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9._]+$"
+                  },
+                  "standard": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "front": {
+                "type": "object",
+                "required": [
+                  "key",
+                  "standard",
+                  "min",
+                  "max"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "key": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9._]+$"
+                  },
+                  "standard": {
+                    "type": "number"
+                  },
+                  "min": {
+                    "type": "number"
+                  },
+                  "max": {
+                    "type": "number"
+                  }
+                }
+              },
+              "rear": {
+                "type": "object",
+                "required": [
+                  "key",
+                  "standard",
+                  "min",
+                  "max"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "key": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9._]+$"
+                  },
+                  "standard": {
+                    "type": "number"
+                  },
+                  "min": {
+                    "type": "number"
+                  },
+                  "max": {
+                    "type": "number"
+                  }
+                }
+              },
+              "warn": {
+                "type": "object",
+                "required": [
+                  "key",
+                  "standard",
+                  "min",
+                  "max"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "key": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9._]+$"
+                  },
+                  "standard": {
+                    "type": "number"
+                  },
+                  "min": {
+                    "type": "number"
+                  },
+                  "max": {
+                    "type": "number"
+                  }
+                }
+              },
+              "alarm": {
+                "type": "object",
+                "required": [
+                  "key",
+                  "standard",
+                  "min",
+                  "max"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "key": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9._]+$"
+                  },
+                  "standard": {
+                    "type": "number"
+                  },
+                  "min": {
+                    "type": "number"
+                  },
+                  "max": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          },
+          "commands": {
+            "type": "array",
+            "description": "Commands that only this type has. An owner can add them as buttons.",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "tile",
+                "text"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9._]+$"
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "tile": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 12,
+                  "description": "The short name on a button."
+                },
+                "text": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9._ -]+$"
+                },
+                "parked": {
+                  "type": "boolean",
+                  "description": "Only while the car is known to be parked."
                 }
               }
             }

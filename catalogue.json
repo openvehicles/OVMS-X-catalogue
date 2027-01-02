@@ -6482,14 +6482,67 @@
     "doors",
     "locked",
     "hvac",
-    "cells"
+    "cells",
+    "tyreSensors"
    ],
    "charge": {
     "limits": {
      "param": "xsq",
      "soc": "suffsoc"
     }
-   }
+   },
+   "climate": {
+    "minutes": [
+     5,
+     10,
+     15,
+     20,
+     25,
+     30
+    ],
+    "command": "xsq climate",
+    "charge": 31
+   },
+   "tyres": {
+    "param": "xsq",
+    "alerts": {
+     "key": "tpms.alert.enable",
+     "standard": true
+    },
+    "front": {
+     "key": "tpms.front.pressure",
+     "standard": 225,
+     "min": 170,
+     "max": 350
+    },
+    "rear": {
+     "key": "tpms.rear.pressure",
+     "standard": 255,
+     "min": 170,
+     "max": 350
+    },
+    "warn": {
+     "key": "tpms.value.warn",
+     "standard": 40,
+     "min": 10,
+     "max": 60
+    },
+    "alarm": {
+     "key": "tpms.value.alert",
+     "standard": 70,
+     "min": 30,
+     "max": 120
+    }
+   },
+   "commands": [
+    {
+     "id": "indicators",
+     "name": "Flash the indicators",
+     "tile": "Indicators",
+     "text": "xsq ddt4all 0",
+     "parked": true
+    }
+   ]
   },
   {
    "code": "SUBSOL",
@@ -6810,6 +6863,15 @@
       "off": "no",
       "on": "yes"
      }
+    }
+   },
+   "climate": {
+    "temperature": {
+     "param": "xvu",
+     "key": "cc_temp",
+     "standard": 22,
+     "min": 15,
+     "max": 30
     }
    }
   },
