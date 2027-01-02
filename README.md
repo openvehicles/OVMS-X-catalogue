@@ -66,6 +66,7 @@ All pictures of `side` and `hero` point to the right and have no shadow on the g
 | `lock`, `valet`, `homelink`, `wake` | These commands work |
 | `driveProfile` | The stored drive profiles of the Twizy: `xrt cfg load 0` to `3` |
 | `speedLimit`, `tripLimit` | The Twizy takes the value of `lock` as a speed in km/h, and that of `valet` as a distance in km |
+| `cells` | The voltage of each battery cell is known |
 | `climate`, `climateSchedule` | Switch the climate control on and off; weekly timers for it |
 | `chargeStart`, `chargeStop`, `chargeMode`, `chargeCurrent`, `chargeTimer`, `cooldown` | These charging commands work |
 | `tyrePressure`, `tyreTemp`, `cabinTemp`, `ambientTemp`, `doors`, `locked`, `hvac` | The vehicle reports these |

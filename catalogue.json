@@ -5938,7 +5938,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ],
    "charge": {
     "amps": [
@@ -6032,7 +6033,8 @@
     "tyrePressure",
     "tyreTemp",
     "ambientTemp",
-    "doors"
+    "doors",
+    "cells"
    ]
   },
   {
@@ -6047,7 +6049,8 @@
     "cabinTemp",
     "ambientTemp",
     "doors",
-    "locked"
+    "locked",
+    "cells"
    ]
   },
   {
@@ -6074,7 +6077,8 @@
     "cabinTemp",
     "ambientTemp",
     "doors",
-    "locked"
+    "locked",
+    "cells"
    ]
   },
   {
@@ -6090,7 +6094,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ]
   },
   {
@@ -6109,7 +6114,8 @@
    "can": [
     "valet",
     "ambientTemp",
-    "doors"
+    "doors",
+    "cells"
    ]
   },
   {
@@ -6129,7 +6135,8 @@
    "can": [
     "valet",
     "ambientTemp",
-    "doors"
+    "doors",
+    "cells"
    ]
   },
   {
@@ -6141,7 +6148,8 @@
     "wake",
     "ambientTemp",
     "doors",
-    "locked"
+    "locked",
+    "cells"
    ]
   },
   {
@@ -6157,7 +6165,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ]
   },
   {
@@ -6173,7 +6182,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ]
   },
   {
@@ -6189,7 +6199,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ]
   },
   {
@@ -6205,7 +6216,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ]
   },
   {
@@ -6218,7 +6230,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ]
   },
   {
@@ -6231,7 +6244,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ]
   },
   {
@@ -6265,7 +6279,8 @@
     "chargeStop",
     "wake",
     "doors",
-    "locked"
+    "locked",
+    "cells"
    ]
   },
   {
@@ -6285,7 +6300,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ],
    "charge": {
     "limits": {
@@ -6336,7 +6352,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ],
    "charge": {
     "amps": [
@@ -6359,7 +6376,8 @@
     "chargeStop",
     "chargeCurrent",
     "doors",
-    "locked"
+    "locked",
+    "cells"
    ],
    "charge": {
     "amps": [
@@ -6395,7 +6413,8 @@
     "tyrePressure",
     "ambientTemp",
     "doors",
-    "locked"
+    "locked",
+    "cells"
    ]
   },
   {
@@ -6414,7 +6433,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ]
   },
   {
@@ -6431,7 +6451,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ],
    "charge": {
     "amps": [
@@ -6460,7 +6481,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ],
    "charge": {
     "limits": {
@@ -6478,7 +6500,8 @@
     "tyreTemp",
     "cabinTemp",
     "ambientTemp",
-    "doors"
+    "doors",
+    "cells"
    ]
   },
   {
@@ -6506,7 +6529,8 @@
     "tyreTemp",
     "cabinTemp",
     "ambientTemp",
-    "doors"
+    "doors",
+    "cells"
    ]
   },
   {
@@ -6566,7 +6590,8 @@
     "valet",
     "tyrePressure",
     "tyreTemp",
-    "doors"
+    "doors",
+    "cells"
    ]
   },
   {
@@ -6575,7 +6600,8 @@
    "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_toyotarav4ev/docs/index.html",
    "can": [
     "valet",
-    "doors"
+    "doors",
+    "cells"
    ]
   },
   {
@@ -6596,7 +6622,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ],
    "charge": {
     "amps": [
@@ -6625,7 +6652,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ],
    "charge": {
     "amps": [
@@ -6681,7 +6709,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "cells"
    ],
    "charge": {
     "amps": [
