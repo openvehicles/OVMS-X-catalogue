@@ -119,6 +119,26 @@
                 "covers"
               ]
             }
+          },
+          "plugs": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "description": "The plugs this model usually has. They differ between countries, so an app lets the owner change them.",
+            "items": {
+              "enum": [
+                "type1",
+                "type2",
+                "ccs1",
+                "ccs2",
+                "chademo",
+                "tesla",
+                "roadster",
+                "gbtac",
+                "gbtdc",
+                "domestic"
+              ]
+            }
           }
         }
       }
@@ -163,6 +183,9 @@
                 "lock",
                 "valet",
                 "homelink",
+                "driveProfile",
+                "speedLimit",
+                "tripLimit",
                 "climate",
                 "climateSchedule",
                 "chargeStart",
@@ -181,7 +204,90 @@
                 "hvac"
               ]
             },
-            "description": "What the firmware can do with this vehicle. An app offers everything for a type that is not listed."
+            "description": "What the firmware can do with this vehicle. An app offers everything for a type that is not listed, except driveProfile, speedLimit and tripLimit, which need a listed type."
+          },
+          "charge": {
+            "type": "object",
+            "additionalProperties": false,
+            "description": "The choices for the charging controls.",
+            "properties": {
+              "amps": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 80
+                },
+                "description": "Charge currents to offer, rising. 0 is no limit."
+              },
+              "modes": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "standard",
+                    "storage",
+                    "range",
+                    "performance"
+                  ]
+                }
+              },
+              "limits": {
+                "type": "object",
+                "required": [
+                  "param"
+                ],
+                "additionalProperties": false,
+                "description": "Charge limits, kept in the configuration of the module: config set <param> <key> <value>. 0 is no limit.",
+                "properties": {
+                  "param": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9._]+$"
+                  },
+                  "soc": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9._]+$",
+                    "description": "Key of the limit in percent."
+                  },
+                  "range": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9._]+$",
+                    "description": "Key of the limit in km of range."
+                  },
+                  "stop": {
+                    "type": "object",
+                    "required": [
+                      "key",
+                      "off",
+                      "on"
+                    ],
+                    "additionalProperties": false,
+                    "description": "Whether charging stops at the limit. Without it the module only notifies.",
+                    "properties": {
+                      "key": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9._]+$"
+                      },
+                      "off": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9._]+$"
+                      },
+                      "on": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9._]+$"
+                      },
+                      "restarts": {
+                        "type": "boolean",
+                        "description": "The module also starts charging again below the limit."
+                      }
+                    }
+                  }
+                }
+              }
+            }
           }
         }
       }

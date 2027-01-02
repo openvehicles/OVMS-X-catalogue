@@ -24,5 +24,9 @@
   "wheels": [
     "silver",
     "black"
+  ],
+  "plugs": [
+    "type1",
+    "chademo"
   ]
 }

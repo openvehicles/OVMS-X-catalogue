@@ -20,6 +20,7 @@ Send a pull request. Everything is accepted under the MIT licence, pictures incl
    | `name` | Shown in the app |
    | `types` | Codes from the metric `v.type`. At least one must be in `types.json` |
    | `alternative` | `true` if another car already uses the code |
+   | `plugs` | The charging plugs it usually has. The README lists the words |
    | `credit` | Credit line, if the artwork needs one |
 
 4. Optional: `model.glb`, a 3D model whose paint is a separate material named `paint`.

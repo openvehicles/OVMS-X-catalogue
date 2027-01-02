@@ -8,5 +8,8 @@
     "silver",
     "black",
     "covers"
+  ],
+  "plugs": [
+    "type2"
   ]
 }

@@ -43,6 +43,23 @@
       "max": 50
     },
     {
+      "type": "status",
+      "metrics": [
+        "v.e.headlights"
+      ],
+      "size": "half"
+    },
+    {
+      "type": "thermometer",
+      "metrics": [
+        "v.i.temp"
+      ],
+      "size": "half",
+      "min": 0,
+      "max": 120,
+      "warn": 100
+    },
+    {
       "type": "button",
       "size": "half",
       "label": "Climate on",

@@ -53,6 +53,8 @@ The code is in `index.html`.
 
 `paints` lists the factory colours, with approximate screen values: a picture cannot show metallic paint exactly. Most names come from the pictures of the older Android and iOS apps. Corrections are welcome.
 
+`plugs` are the charging plugs the model usually has: `type1`, `type2`, `ccs1`, `ccs2`, `chademo`, `tesla` (also NACS), `roadster` (the first Tesla Roadster), `gbtac`, `gbtdc` and `domestic`. They differ between countries, so an app uses them only until the owner chooses others.
+
 All pictures of `side` and `hero` point to the right and have no shadow on the ground.
 
 ## Types
@@ -62,11 +64,21 @@ All pictures of `side` and `hero` point to the right and have no shadow on the g
 | Word | Meaning |
 |:--|:--|
 | `lock`, `valet`, `homelink`, `wake` | These commands work |
+| `driveProfile` | The stored drive profiles of the Twizy: `xrt cfg load 0` to `3` |
+| `speedLimit`, `tripLimit` | The Twizy takes the value of `lock` as a speed in km/h, and that of `valet` as a distance in km |
 | `climate`, `climateSchedule` | Switch the climate control on and off; weekly timers for it |
 | `chargeStart`, `chargeStop`, `chargeMode`, `chargeCurrent`, `chargeTimer`, `cooldown` | These charging commands work |
 | `tyrePressure`, `tyreTemp`, `cabinTemp`, `ambientTemp`, `doors`, `locked`, `hvac` | The vehicle reports these |
 
-An app hides what a type cannot do, and offers everything for a type that is not listed. Some commands also need a setting in the module, such as write access to the CAN bus.
+An app hides what a type cannot do, and offers everything for a type that is not listed. The exceptions are `driveProfile`, `speedLimit` and `tripLimit`: they need a listed type, because other vehicles use those commands for something else. Some commands also need a setting in the module, such as write access to the CAN bus.
+
+`charge` holds the choices for the charging controls:
+
+| Field | Meaning |
+|:--|:--|
+| `amps` | The charge currents to offer. 0 is no limit |
+| `modes` | The charge modes to offer |
+| `limits` | The charge limits. `param` and the keys `soc` and `range` (km) name settings of the module: `config set <param> <key> <value>`. 0 is no limit. `stop` is the setting for what happens at the limit: `off` only notifies, `on` stops charging |
 
 ## Panels
 

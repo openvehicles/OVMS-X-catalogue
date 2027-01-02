@@ -69,5 +69,8 @@
   "wheels": [
     "silver",
     "black"
+  ],
+  "plugs": [
+    "roadster"
   ]
 }

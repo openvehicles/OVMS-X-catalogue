@@ -14,5 +14,9 @@
   "wheels": [
     "silver",
     "black"
+  ],
+  "plugs": [
+    "type1",
+    "ccs1"
   ]
 }

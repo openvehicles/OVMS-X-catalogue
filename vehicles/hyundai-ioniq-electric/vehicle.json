@@ -6,5 +6,9 @@
   "wheels": [
     "silver",
     "black"
+  ],
+  "plugs": [
+    "type2",
+    "ccs2"
   ]
 }

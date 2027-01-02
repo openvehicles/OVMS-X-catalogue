@@ -18,5 +18,9 @@
       "name": "Black",
       "hex": "#17181a"
     }
+  ],
+  "plugs": [
+    "type2",
+    "ccs2"
   ]
 }

@@ -33,5 +33,9 @@
     "silver",
     "black",
     "covers"
+  ],
+  "plugs": [
+    "type1",
+    "chademo"
   ]
 }

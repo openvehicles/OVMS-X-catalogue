@@ -20,5 +20,8 @@
       "name": "Black",
       "hex": "#17181a"
     }
+  ],
+  "plugs": [
+    "domestic"
   ]
 }

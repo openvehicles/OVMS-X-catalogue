@@ -30,6 +30,10 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type2",
+    "ccs2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -187,6 +191,10 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type1",
+    "ccs1"
+   ],
    "views": {
     "side": {
      "image": {
@@ -328,6 +336,9 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type1"
+   ],
    "views": {
     "side": {
      "image": {
@@ -452,6 +463,10 @@
      "hex": "#17181a"
     }
    ],
+   "plugs": [
+    "type2",
+    "ccs2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -572,6 +587,10 @@
      "hex": "#a3141c"
     }
    ],
+   "plugs": [
+    "type2",
+    "ccs2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -686,6 +705,10 @@
      "name": "Black",
      "hex": "#17181a"
     }
+   ],
+   "plugs": [
+    "type2",
+    "ccs2"
    ],
    "views": {
     "side": {
@@ -807,6 +830,10 @@
      "hex": "#a3141c"
     }
    ],
+   "plugs": [
+    "type2",
+    "ccs2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -915,6 +942,9 @@
    "wheels": [
     "silver",
     "black"
+   ],
+   "plugs": [
+    "type1"
    ],
    "views": {
     "side": {
@@ -1182,6 +1212,10 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type2",
+    "ccs2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -1300,6 +1334,10 @@
    "wheels": [
     "silver",
     "black"
+   ],
+   "plugs": [
+    "type2",
+    "ccs2"
    ],
    "views": {
     "side": {
@@ -1443,6 +1481,10 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type2",
+    "ccs2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -1584,6 +1626,10 @@
    "wheels": [
     "silver",
     "black"
+   ],
+   "plugs": [
+    "type2",
+    "ccs2"
    ],
    "views": {
     "side": {
@@ -1734,6 +1780,10 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type2",
+    "ccs2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -1871,6 +1921,10 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type1",
+    "chademo"
+   ],
    "views": {
     "side": {
      "image": {
@@ -1996,6 +2050,10 @@
     "silver",
     "black",
     "covers"
+   ],
+   "plugs": [
+    "type2",
+    "ccs2"
    ],
    "views": {
     "side": {
@@ -2148,6 +2206,10 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type2",
+    "ccs2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -2294,6 +2356,10 @@
     "black",
     "covers"
    ],
+   "plugs": [
+    "type1",
+    "chademo"
+   ],
    "views": {
     "side": {
      "image": {
@@ -2426,6 +2492,10 @@
    "wheels": [
     "silver",
     "black"
+   ],
+   "plugs": [
+    "type1",
+    "chademo"
    ],
    "views": {
     "side": {
@@ -2584,6 +2654,10 @@
     "silver",
     "black",
     "covers"
+   ],
+   "plugs": [
+    "type1",
+    "chademo"
    ],
    "views": {
     "side": {
@@ -2764,6 +2838,10 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type2",
+    "chademo"
+   ],
    "views": {
     "side": {
      "image": {
@@ -2896,6 +2974,9 @@
      "name": "Black",
      "hex": "#17181a"
     }
+   ],
+   "plugs": [
+    "domestic"
    ],
    "views": {
     "side": {
@@ -3033,6 +3114,9 @@
    "wheels": [
     "silver",
     "black"
+   ],
+   "plugs": [
+    "type1"
    ],
    "views": {
     "side": {
@@ -3180,6 +3264,9 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -3299,6 +3386,9 @@
     "silver",
     "black",
     "covers"
+   ],
+   "plugs": [
+    "domestic"
    ],
    "views": {
     "side": {
@@ -3427,6 +3517,9 @@
     "silver",
     "black",
     "covers"
+   ],
+   "plugs": [
+    "type2"
    ],
    "views": {
     "side": {
@@ -3576,6 +3669,9 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -3714,6 +3810,9 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -3846,6 +3945,9 @@
    "wheels": [
     "silver",
     "black"
+   ],
+   "plugs": [
+    "type2"
    ],
    "views": {
     "side": {
@@ -3985,6 +4087,9 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -4104,6 +4209,10 @@
     "silver",
     "black",
     "covers"
+   ],
+   "plugs": [
+    "type2",
+    "ccs2"
    ],
    "views": {
     "side": {
@@ -4254,6 +4363,10 @@
     "black",
     "covers"
    ],
+   "plugs": [
+    "type2",
+    "tesla"
+   ],
    "views": {
     "side": {
      "image": {
@@ -4403,6 +4516,10 @@
     "silver",
     "black",
     "covers"
+   ],
+   "plugs": [
+    "type2",
+    "tesla"
    ],
    "views": {
     "side": {
@@ -4561,6 +4678,10 @@
     "silver",
     "black",
     "covers"
+   ],
+   "plugs": [
+    "type2",
+    "ccs2"
    ],
    "views": {
     "side": {
@@ -4750,6 +4871,9 @@
    "wheels": [
     "silver",
     "black"
+   ],
+   "plugs": [
+    "roadster"
    ],
    "views": {
     "side": {
@@ -5063,6 +5187,10 @@
     "silver",
     "black"
    ],
+   "plugs": [
+    "type2",
+    "ccs2"
+   ],
    "views": {
     "side": {
      "image": {
@@ -5288,6 +5416,23 @@
      "size": "half",
      "min": -20,
      "max": 50
+    },
+    {
+     "type": "status",
+     "metrics": [
+      "v.e.headlights"
+     ],
+     "size": "half"
+    },
+    {
+     "type": "thermometer",
+     "metrics": [
+      "v.i.temp"
+     ],
+     "size": "half",
+     "min": 0,
+     "max": 120,
+     "warn": 100
     },
     {
      "type": "button",
@@ -5794,7 +5939,16 @@
     "doors",
     "locked",
     "hvac"
-   ]
+   ],
+   "charge": {
+    "amps": [
+     6,
+     8,
+     10,
+     12,
+     16
+    ]
+   }
   },
   {
    "code": "CT5",
@@ -5829,7 +5983,19 @@
     "doors",
     "locked",
     "hvac"
-   ]
+   ],
+   "charge": {
+    "amps": [
+     6,
+     10,
+     13,
+     16,
+     20,
+     24,
+     32,
+     40
+    ]
+   }
   },
   {
    "code": "FT5E",
@@ -6120,7 +6286,20 @@
     "doors",
     "locked",
     "hvac"
-   ]
+   ],
+   "charge": {
+    "limits": {
+     "param": "xnl",
+     "soc": "suffsoc",
+     "range": "suffrange",
+     "stop": {
+      "key": "autocharge",
+      "off": "no",
+      "on": "yes",
+      "restarts": true
+     }
+    }
+   }
   },
   {
    "code": "NR",
@@ -6158,19 +6337,52 @@
     "doors",
     "locked",
     "hvac"
-   ]
+   ],
+   "charge": {
+    "amps": [
+     6,
+     8,
+     10,
+     12,
+     16
+    ]
+   }
   },
   {
    "code": "RT",
    "name": "Renault Twizy",
    "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_renaulttwizy/docs/index.html",
    "can": [
+    "driveProfile",
+    "speedLimit",
+    "tripLimit",
     "chargeStop",
-    "chargeMode",
     "chargeCurrent",
     "doors",
     "locked"
-   ]
+   ],
+   "charge": {
+    "amps": [
+     0,
+     5,
+     10,
+     15,
+     20,
+     25,
+     30,
+     35
+    ],
+    "limits": {
+     "param": "xrt",
+     "soc": "suffsoc",
+     "range": "suffrange",
+     "stop": {
+      "key": "chargemode",
+      "off": "0",
+      "on": "1"
+     }
+    }
+   }
   },
   {
    "code": "RZ",
@@ -6220,7 +6432,18 @@
     "doors",
     "locked",
     "hvac"
-   ]
+   ],
+   "charge": {
+    "amps": [
+     8,
+     10,
+     12,
+     16,
+     20,
+     24,
+     32
+    ]
+   }
   },
   {
    "code": "SQ",
@@ -6238,7 +6461,13 @@
     "doors",
     "locked",
     "hvac"
-   ]
+   ],
+   "charge": {
+    "limits": {
+     "param": "xsq",
+     "soc": "suffsoc"
+    }
+   }
   },
   {
    "code": "SUBSOL",
@@ -6301,7 +6530,33 @@
     "doors",
     "locked",
     "hvac"
-   ]
+   ],
+   "charge": {
+    "amps": [
+     10,
+     12,
+     13,
+     15,
+     16,
+     20,
+     24,
+     28,
+     30,
+     32,
+     40,
+     48,
+     56,
+     60,
+     64,
+     70
+    ],
+    "modes": [
+     "standard",
+     "storage",
+     "range",
+     "performance"
+    ]
+   }
   },
   {
    "code": "TS",
@@ -6342,7 +6597,16 @@
     "doors",
     "locked",
     "hvac"
-   ]
+   ],
+   "charge": {
+    "amps": [
+     6,
+     8,
+     10,
+     12,
+     16
+    ]
+   }
   },
   {
    "code": "VBE",
@@ -6362,7 +6626,16 @@
     "doors",
     "locked",
     "hvac"
-   ]
+   ],
+   "charge": {
+    "amps": [
+     6,
+     8,
+     10,
+     12,
+     16
+    ]
+   }
   },
   {
    "code": "VWEG",
@@ -6382,7 +6655,15 @@
     "doors",
     "locked",
     "hvac"
-   ]
+   ],
+   "charge": {
+    "amps": [
+     5,
+     10,
+     13,
+     32
+    ]
+   }
   },
   {
    "code": "VWUP",
@@ -6401,7 +6682,29 @@
     "doors",
     "locked",
     "hvac"
-   ]
+   ],
+   "charge": {
+    "amps": [
+     4,
+     6,
+     8,
+     10,
+     13,
+     16,
+     20,
+     24,
+     32
+    ],
+    "limits": {
+     "param": "xvu",
+     "soc": "chg_soclimit",
+     "stop": {
+      "key": "chg_autostop",
+      "off": "no",
+      "on": "yes"
+     }
+    }
+   }
   },
   {
    "code": "XX",

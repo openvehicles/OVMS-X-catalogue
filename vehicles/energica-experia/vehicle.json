@@ -23,5 +23,9 @@
       "name": "Red",
       "hex": "#a3141c"
     }
+  ],
+  "plugs": [
+    "type2",
+    "ccs2"
   ]
 }

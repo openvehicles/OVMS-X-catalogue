@@ -25,5 +25,8 @@
   "wheels": [
     "silver",
     "black"
+  ],
+  "plugs": [
+    "type2"
   ]
 }
