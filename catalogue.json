@@ -5969,21 +5969,36 @@
      "metrics": [
       "v.b.c.voltage"
      ],
-     "size": "full"
+     "size": "full",
+     "needs": {
+      "reports": [
+       "v.b.c.voltage"
+      ]
+     }
     },
     {
      "type": "value",
      "metrics": [
       "v.b.p.temp.max"
      ],
-     "size": "half"
+     "size": "half",
+     "needs": {
+      "reports": [
+       "v.b.p.temp.max"
+      ]
+     }
     },
     {
      "type": "value",
      "metrics": [
       "v.b.p.temp.min"
      ],
-     "size": "half"
+     "size": "half",
+     "needs": {
+      "reports": [
+       "v.b.p.temp.min"
+      ]
+     }
     }
    ]
   },
