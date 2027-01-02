@@ -523,59 +523,59 @@
     "side": {
      "image": {
       "path": "vehicles/demo-car/side-image.png",
-      "bytes": 191627,
-      "sha256": "71eccd1e14ffa768b2f9db5a9d9f2d1bb4255fbc0710f9f3a532823a851c1947",
+      "bytes": 213376,
+      "sha256": "b1b2a5aa2f14adf2f9b8010691ed547241ca5cf183f3fcd89628f218deeebd93",
       "width": 600,
-      "height": 300
+      "height": 356
      },
      "mask": {
       "path": "vehicles/demo-car/side-mask.png",
-      "bytes": 83940,
-      "sha256": "d55216e2d7d987afc03029e1890beb09757cb98c51073eb8acc0485d7e16f287",
+      "bytes": 92750,
+      "sha256": "8222095ba6d02348f820e095175e2426009711bd283728d2cc57b9e5193b7a2a",
       "width": 600,
-      "height": 300
+      "height": 356
      },
      "shade": {
       "path": "vehicles/demo-car/side-shade.png",
-      "bytes": 48418,
-      "sha256": "ebe5251c0242b6222e6fee42a4c5df41f79b08d7ca9ef82138ea590a303f2cab",
+      "bytes": 49571,
+      "sha256": "c5b3f171163213ee305e69a15ce2976471f2ccb4319b3317d8a80f319d53ddd8",
       "width": 600,
-      "height": 300
+      "height": 356
      },
      "light": {
       "path": "vehicles/demo-car/side-light.png",
-      "bytes": 37162,
-      "sha256": "8c092d848117edb6f777ea33a4e77ba24eb31ecc8e64100ed3a6b2a30cf09c80",
+      "bytes": 37434,
+      "sha256": "6af508ba7143decd5dc9882c576a35c12161a30d4f97a1971b29ae929edc28eb",
       "width": 600,
-      "height": 300
+      "height": 356
      }
     },
     "top": {
      "image": {
       "path": "vehicles/demo-car/top-image.png",
-      "bytes": 136612,
-      "sha256": "2a4983deece590acbe2ec5161a265b92d6cfac437efb2638d71c9570c39d897d",
+      "bytes": 148097,
+      "sha256": "11b3de2be13f4c044eeb6c26141a47a31a71657a0ec5e1d6fd09a4b357e1cb0d",
       "width": 300,
       "height": 600
      },
      "mask": {
       "path": "vehicles/demo-car/top-mask.png",
-      "bytes": 85610,
-      "sha256": "6b8e47e61e02959c29fd5d3e5ee82027afb045b4285fd63a4948b1155301efcc",
+      "bytes": 82393,
+      "sha256": "7cf19218754e72fffd52e3207bd2b332ebc2d063bc021b089255ca3c18cecbd2",
       "width": 300,
       "height": 600
      },
      "shade": {
       "path": "vehicles/demo-car/top-shade.png",
-      "bytes": 40140,
-      "sha256": "2ce2bffef5ac82328d4c54454f48e659c279120d19a3e048dce07664b2b97e5a",
+      "bytes": 38323,
+      "sha256": "ce40556837a34f50ed60c4384c2a30c0c45e9dadbdb4d8651754650153d5d247",
       "width": 300,
       "height": 600
      },
      "light": {
       "path": "vehicles/demo-car/top-light.png",
-      "bytes": 32468,
-      "sha256": "9888c2a8c16376b6b4524fae90f92b9876c70d380214a1bf4a9f4f0f46f6be3b",
+      "bytes": 29545,
+      "sha256": "405ce506847015e5848c9388e91aaf8bf83f16517fb37f051f53d83499e12f25",
       "width": 300,
       "height": 600
      }
@@ -583,29 +583,29 @@
     "map": {
      "image": {
       "path": "vehicles/demo-car/map-image.png",
-      "bytes": 11514,
-      "sha256": "fb0ed373c5c04c8e687474d46d3f736cce4baa9e14866b876745cca7765c90b6",
+      "bytes": 9661,
+      "sha256": "66dd9e9a30fb79a386c6b6c36fba5b4c434743f687b0732efeddba7949477e6b",
       "width": 100,
       "height": 100
      },
      "mask": {
       "path": "vehicles/demo-car/map-mask.png",
-      "bytes": 10541,
-      "sha256": "f2bbe0d89e48299a301651c9058925859b7d15bd129d1710da1c7b0374f0d8d2",
+      "bytes": 8284,
+      "sha256": "ec891f36a30358a739380a2b4efa2ed06863cf0b6fa8f46fae561db00aa7e7b2",
       "width": 100,
       "height": 100
      },
      "shade": {
       "path": "vehicles/demo-car/map-shade.png",
-      "bytes": 2372,
-      "sha256": "252712218ba34e7ee1cb58b1bac1392756568a320e1fffbf352de545bb012023",
+      "bytes": 2304,
+      "sha256": "d240cbbba38aa3149770f3174de31b474b85a7ea975b25a36909c035fe54ed88",
       "width": 100,
       "height": 100
      },
      "light": {
       "path": "vehicles/demo-car/map-light.png",
-      "bytes": 1474,
-      "sha256": "c99875d9266ba91064bd0ace936ebd0fe06fba0888b7b23259cebc41db74e9e8",
+      "bytes": 1356,
+      "sha256": "2ec395edac09e3a56735f5f0a5024c26c69e1ec35a79bc39b68b80ba9589aa8e",
       "width": 100,
       "height": 100
      }
@@ -613,46 +613,46 @@
     "hero": {
      "image": {
       "path": "vehicles/demo-car/hero-image.webp",
-      "bytes": 69240,
-      "sha256": "c03b4adebe65137fb235a8cbd3ac76e137e98cadf195ddfd08d64094d35f5b2f",
+      "bytes": 116100,
+      "sha256": "7838ace519cd2c4068c35e1474d2fe1cb553805553a80a20e8dadffa452f5c31",
       "width": 1096,
-      "height": 495
+      "height": 625
      },
      "mask": {
       "path": "vehicles/demo-car/hero-mask.webp",
-      "bytes": 172662,
-      "sha256": "9d8902646b10447e0a2576af445f5c61195c855c830ea1e34e588426b98278ae",
+      "bytes": 82604,
+      "sha256": "696f671aaa83ab782ea1502075e7485f965a056325dbf115e0403b6398471084",
       "width": 1096,
-      "height": 495
+      "height": 625
      },
      "shade": {
       "path": "vehicles/demo-car/hero-shade.webp",
-      "bytes": 53746,
-      "sha256": "f55cd538e9f9810a3327ff81f0eb25c4ce21d3d7cd7dd34f072274506fb0839c",
+      "bytes": 59542,
+      "sha256": "1715508c7f25e2b5927d85396e2f686d48fdc763adeff4d541b7c94a98aa8c4e",
       "width": 1096,
-      "height": 495
+      "height": 625
      },
      "light": {
       "path": "vehicles/demo-car/hero-light.webp",
-      "bytes": 74146,
-      "sha256": "4d709f35e6fe70c8ce50bc4b5e370477c2caa2ea7487d7f0ccb16a180dc68a78",
+      "bytes": 77030,
+      "sha256": "a2321f288b9cf939bcab68a8f330fc56fe20d2000ab89d8d725a3732cdf94c41",
       "width": 1096,
-      "height": 495
+      "height": 625
      },
      "wheels": {
       "silver": {
        "path": "vehicles/demo-car/hero-wheels-silver.webp",
-       "bytes": 28712,
-       "sha256": "d0c76b9755e0af4df534276bc3657d3486bbc10dcc9d7ce62aa51db6b3cf711e",
+       "bytes": 18246,
+       "sha256": "627eb693c8767751d48727b00739514bca6f4cd1250e430ecab705d62f3e935e",
        "width": 1096,
-       "height": 495
+       "height": 625
       },
       "black": {
        "path": "vehicles/demo-car/hero-wheels-black.webp",
-       "bytes": 21554,
-       "sha256": "bb79c0acad8a975abd7485d7bed4b3aa00c4690862eea78c779733f9297e6f11",
+       "bytes": 10040,
+       "sha256": "b0524b7d7a9cffef4b01d19006d41bd2dfc5af0db8292feef97fed8356cbbb9b",
        "width": 1096,
-       "height": 495
+       "height": 625
       }
      }
     }
