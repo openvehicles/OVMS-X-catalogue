@@ -103,7 +103,9 @@ function about(type) {
 async function start() {
   const cat = await (await fetch('catalogue.json', { cache: 'no-cache' })).json()
   const typeOf = code => cat.types.filter(t => code?.startsWith(t.code)).sort((a, b) => b.code.length - a.code.length)[0]
-  const pictured = new Set(cat.vehicles.flatMap(v => v.types.map(typeOf)).filter(Boolean))
+  // A vehicle's card shows its first type. Every other type gets a card of its own.
+  const shownBy = v => v.types.map(typeOf).find(Boolean)
+  const pictured = new Set(cat.vehicles.map(shownBy))
   for (const t of cat.types.filter(t => !pictured.has(t)).sort((a, b) => a.name.localeCompare(b.name))) {
     const card = cardOf(t.name, t)
     card.append(make('b', t.name), make('br'), make('code', t.code), ...about(t))
@@ -116,7 +118,7 @@ async function start() {
     document.querySelector('#panels').append(card)
   }
   await Promise.all(cat.vehicles.map(async v => {
-    const type = v.types.map(typeOf).find(Boolean), card = cardOf(v.name, type), views = make('div', '', 'views')
+    const type = shownBy(v), card = cardOf(v.name, type), views = make('div', '', 'views')
     card.append(views, make('b', v.name), make('p', v.id + (v.alternative ? ', alternative' : '')), make('code', v.types.join(', ') || 'shown when no code matches'))
     card.append(...about(type))
     if (v.credit) card.append(make('p', v.credit))
