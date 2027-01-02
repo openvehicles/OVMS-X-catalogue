@@ -5973,29 +5973,186 @@
    "can": [
     "lock",
     "valet",
+    "homelink",
+    "driveProfile",
+    "climate",
+    "plugged",
+    "cells",
+    "climateSchedule",
     "chargeStart",
     "chargeStop",
+    "chargeMode",
     "chargeCurrent",
+    "chargeTimer",
+    "cooldown",
     "wake",
     "tyrePressure",
     "tyreTemp",
+    "cabinTemp",
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "tyreSensors"
    ],
    "charge": {
     "amps": [
      6,
+     8,
      10,
      13,
      16,
      20,
      24,
-     32,
-     40
-    ]
-   }
+     32
+    ],
+    "modes": [
+     "standard",
+     "storage",
+     "range",
+     "performance"
+    ],
+    "limits": {
+     "param": "xdemo",
+     "soc": "suffsoc",
+     "range": "suffrange",
+     "stop": {
+      "key": "autostop",
+      "off": "no",
+      "on": "yes"
+     }
+    }
+   },
+   "climate": {
+    "temperature": {
+     "param": "xdemo",
+     "key": "cabintemp",
+     "standard": 22,
+     "min": 16,
+     "max": 30
+    },
+    "minutes": [
+     10,
+     5,
+     15,
+     20,
+     25,
+     30
+    ],
+    "command": "demo climate"
+   },
+   "tyres": {
+    "param": "xdemo",
+    "alerts": {
+     "key": "tpms.alert.enable",
+     "standard": true
+    },
+    "front": {
+     "key": "tpms.front.pressure",
+     "standard": 230,
+     "min": 170,
+     "max": 350
+    },
+    "rear": {
+     "key": "tpms.rear.pressure",
+     "standard": 240,
+     "min": 170,
+     "max": 350
+    },
+    "warn": {
+     "key": "tpms.value.warn",
+     "standard": 40,
+     "min": 10,
+     "max": 60
+    },
+    "alarm": {
+     "key": "tpms.value.alert",
+     "standard": 70,
+     "min": 30,
+     "max": 120
+    }
+   },
+   "commands": [
+    {
+     "id": "drive",
+     "name": "Start a drive",
+     "tile": "Drive",
+     "text": "demo drive",
+     "parked": true
+    },
+    {
+     "id": "park",
+     "name": "End the drive",
+     "tile": "Park",
+     "text": "demo park"
+    },
+    {
+     "id": "unplug",
+     "name": "Disconnect the charge cable",
+     "tile": "Unplug",
+     "text": "demo unplug",
+     "parked": true
+    },
+    {
+     "id": "plug",
+     "name": "Connect the charge cable",
+     "tile": "Plug in",
+     "text": "demo plug",
+     "parked": true
+    },
+    {
+     "id": "door",
+     "name": "Open the front left door",
+     "tile": "Open door",
+     "text": "demo door fl open",
+     "parked": true
+    },
+    {
+     "id": "hood",
+     "name": "Open the hood",
+     "tile": "Open hood",
+     "text": "demo door hood open",
+     "parked": true
+    },
+    {
+     "id": "trunk",
+     "name": "Open the trunk",
+     "tile": "Open trunk",
+     "text": "demo door trunk open",
+     "parked": true
+    },
+    {
+     "id": "alarm",
+     "name": "Sound the alarm",
+     "tile": "Alarm",
+     "text": "demo alarm on"
+    },
+    {
+     "id": "tyre",
+     "name": "Front left tyre loses pressure",
+     "tile": "Flat tyre",
+     "text": "demo tyre fl 120"
+    },
+    {
+     "id": "aux",
+     "name": "12 V battery runs low",
+     "tile": "12 V low",
+     "text": "demo 12v low"
+    },
+    {
+     "id": "nearlimit",
+     "name": "Charge to just below the limit",
+     "tile": "79.7 %",
+     "text": "demo soc 79.7",
+     "parked": true
+    },
+    {
+     "id": "reset",
+     "name": "Everything back to normal",
+     "tile": "Reset",
+     "text": "demo reset"
+    }
+   ]
   },
   {
    "code": "FT5E",
