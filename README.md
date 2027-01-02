@@ -78,7 +78,7 @@ An app offers only what is listed here. For a type that is not listed it offers 
 `climate`, `tyres` and `commands` describe what only some types have:
 
 | Field | Meaning |
-| --- | --- |
+|:--|:--|
 | `climate.temperature` | The setting of the module for the cabin temperature, with its limits in °C |
 | `climate.minutes`, `climate.command` | How long climate control can run, and the command that starts it when followed by the minutes |
 | `climate.charge` | The charge that it needs, in percent |
