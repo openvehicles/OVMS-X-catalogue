@@ -449,6 +449,216 @@
    }
   },
   {
+   "id": "demo-car",
+   "name": "Demo car",
+   "types": [
+    "DEMO"
+   ],
+   "paints": [
+    {
+     "name": "Arctic white",
+     "hex": "#e9ebea"
+    },
+    {
+     "name": "Brilliant yellow",
+     "hex": "#f2b90f"
+    },
+    {
+     "name": "Electric blue",
+     "hex": "#1b78c8"
+    },
+    {
+     "name": "Fusion red",
+     "hex": "#d3151b"
+    },
+    {
+     "name": "Glacier blue",
+     "hex": "#7f93ad"
+    },
+    {
+     "name": "Jet black",
+     "hex": "#141516"
+    },
+    {
+     "name": "Lightning green",
+     "hex": "#3f9a2a"
+    },
+    {
+     "name": "Obsidian black",
+     "hex": "#1b1d21"
+    },
+    {
+     "name": "Racing green",
+     "hex": "#0d4a2e"
+    },
+    {
+     "name": "Radiant red",
+     "hex": "#97141f"
+    },
+    {
+     "name": "Sterling silver",
+     "hex": "#b9bcbf"
+    },
+    {
+     "name": "Thunder grey",
+     "hex": "#5b6068"
+    },
+    {
+     "name": "Twilight blue",
+     "hex": "#15306f"
+    },
+    {
+     "name": "Very orange",
+     "hex": "#fca407"
+    }
+   ],
+   "wheels": [
+    "silver",
+    "black"
+   ],
+   "plugs": [
+    "type2"
+   ],
+   "views": {
+    "side": {
+     "image": {
+      "path": "vehicles/demo-car/side-image.png",
+      "bytes": 191627,
+      "sha256": "71eccd1e14ffa768b2f9db5a9d9f2d1bb4255fbc0710f9f3a532823a851c1947",
+      "width": 600,
+      "height": 300
+     },
+     "mask": {
+      "path": "vehicles/demo-car/side-mask.png",
+      "bytes": 83940,
+      "sha256": "d55216e2d7d987afc03029e1890beb09757cb98c51073eb8acc0485d7e16f287",
+      "width": 600,
+      "height": 300
+     },
+     "shade": {
+      "path": "vehicles/demo-car/side-shade.png",
+      "bytes": 48418,
+      "sha256": "ebe5251c0242b6222e6fee42a4c5df41f79b08d7ca9ef82138ea590a303f2cab",
+      "width": 600,
+      "height": 300
+     },
+     "light": {
+      "path": "vehicles/demo-car/side-light.png",
+      "bytes": 37162,
+      "sha256": "8c092d848117edb6f777ea33a4e77ba24eb31ecc8e64100ed3a6b2a30cf09c80",
+      "width": 600,
+      "height": 300
+     }
+    },
+    "top": {
+     "image": {
+      "path": "vehicles/demo-car/top-image.png",
+      "bytes": 136612,
+      "sha256": "2a4983deece590acbe2ec5161a265b92d6cfac437efb2638d71c9570c39d897d",
+      "width": 300,
+      "height": 600
+     },
+     "mask": {
+      "path": "vehicles/demo-car/top-mask.png",
+      "bytes": 85610,
+      "sha256": "6b8e47e61e02959c29fd5d3e5ee82027afb045b4285fd63a4948b1155301efcc",
+      "width": 300,
+      "height": 600
+     },
+     "shade": {
+      "path": "vehicles/demo-car/top-shade.png",
+      "bytes": 40140,
+      "sha256": "2ce2bffef5ac82328d4c54454f48e659c279120d19a3e048dce07664b2b97e5a",
+      "width": 300,
+      "height": 600
+     },
+     "light": {
+      "path": "vehicles/demo-car/top-light.png",
+      "bytes": 32468,
+      "sha256": "9888c2a8c16376b6b4524fae90f92b9876c70d380214a1bf4a9f4f0f46f6be3b",
+      "width": 300,
+      "height": 600
+     }
+    },
+    "map": {
+     "image": {
+      "path": "vehicles/demo-car/map-image.png",
+      "bytes": 11514,
+      "sha256": "fb0ed373c5c04c8e687474d46d3f736cce4baa9e14866b876745cca7765c90b6",
+      "width": 100,
+      "height": 100
+     },
+     "mask": {
+      "path": "vehicles/demo-car/map-mask.png",
+      "bytes": 10541,
+      "sha256": "f2bbe0d89e48299a301651c9058925859b7d15bd129d1710da1c7b0374f0d8d2",
+      "width": 100,
+      "height": 100
+     },
+     "shade": {
+      "path": "vehicles/demo-car/map-shade.png",
+      "bytes": 2372,
+      "sha256": "252712218ba34e7ee1cb58b1bac1392756568a320e1fffbf352de545bb012023",
+      "width": 100,
+      "height": 100
+     },
+     "light": {
+      "path": "vehicles/demo-car/map-light.png",
+      "bytes": 1474,
+      "sha256": "c99875d9266ba91064bd0ace936ebd0fe06fba0888b7b23259cebc41db74e9e8",
+      "width": 100,
+      "height": 100
+     }
+    },
+    "hero": {
+     "image": {
+      "path": "vehicles/demo-car/hero-image.webp",
+      "bytes": 69240,
+      "sha256": "c03b4adebe65137fb235a8cbd3ac76e137e98cadf195ddfd08d64094d35f5b2f",
+      "width": 1096,
+      "height": 495
+     },
+     "mask": {
+      "path": "vehicles/demo-car/hero-mask.webp",
+      "bytes": 172662,
+      "sha256": "9d8902646b10447e0a2576af445f5c61195c855c830ea1e34e588426b98278ae",
+      "width": 1096,
+      "height": 495
+     },
+     "shade": {
+      "path": "vehicles/demo-car/hero-shade.webp",
+      "bytes": 53746,
+      "sha256": "f55cd538e9f9810a3327ff81f0eb25c4ce21d3d7cd7dd34f072274506fb0839c",
+      "width": 1096,
+      "height": 495
+     },
+     "light": {
+      "path": "vehicles/demo-car/hero-light.webp",
+      "bytes": 74146,
+      "sha256": "4d709f35e6fe70c8ce50bc4b5e370477c2caa2ea7487d7f0ccb16a180dc68a78",
+      "width": 1096,
+      "height": 495
+     },
+     "wheels": {
+      "silver": {
+       "path": "vehicles/demo-car/hero-wheels-silver.webp",
+       "bytes": 28712,
+       "sha256": "d0c76b9755e0af4df534276bc3657d3486bbc10dcc9d7ce62aa51db6b3cf711e",
+       "width": 1096,
+       "height": 495
+      },
+      "black": {
+       "path": "vehicles/demo-car/hero-wheels-black.webp",
+       "bytes": 21554,
+       "sha256": "bb79c0acad8a975abd7485d7bed4b3aa00c4690862eea78c779733f9297e6f11",
+       "width": 1096,
+       "height": 495
+      }
+     }
+    }
+   }
+  },
+  {
    "id": "energica-ego",
    "name": "Energica Ego",
    "types": [
@@ -4806,8 +5016,7 @@
     "TR1N",
     "TR2N",
     "TR2S",
-    "TRDM",
-    "DEMO"
+    "TRDM"
    ],
    "paints": [
     {
@@ -6044,7 +6253,7 @@
   },
   {
    "code": "DEMO",
-   "name": "Demonstration vehicle",
+   "name": "Demo car",
    "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_demo/docs/index.html",
    "can": [
     "lock",
