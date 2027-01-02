@@ -66,12 +66,13 @@ All pictures of `side` and `hero` point to the right and have no shadow on the g
 | `lock`, `valet`, `homelink`, `wake` | These commands work |
 | `driveProfile` | The stored drive profiles of the Twizy: `xrt cfg load 0` to `3` |
 | `speedLimit`, `tripLimit` | The Twizy takes the value of `lock` as a speed in km/h, and that of `valet` as a distance in km |
+| `plugged` | A report that no charge cable is connected (`v.d.cp` is false) can be trusted. Leave it out when the firmware also says so after a charge with the cable still in |
 | `cells` | The voltage of each battery cell is known |
 | `climate`, `climateSchedule` | Switch the climate control on and off; weekly timers for it |
 | `chargeStart`, `chargeStop`, `chargeMode`, `chargeCurrent`, `chargeTimer`, `cooldown` | These charging commands work |
 | `tyrePressure`, `tyreTemp`, `cabinTemp`, `ambientTemp`, `doors`, `locked`, `hvac` | The vehicle reports these |
 
-An app hides what a type cannot do, and offers everything for a type that is not listed. The exceptions are `driveProfile`, `speedLimit` and `tripLimit`: they need a listed type, because other vehicles use those commands for something else. Some commands also need a setting in the module, such as write access to the CAN bus.
+An app offers only what is listed here. For a type that is not listed it offers no commands, and shows the readings that the vehicle sends. Some commands also need a setting in the module, such as write access to the CAN bus.
 
 `charge` holds the choices for the charging controls:
 

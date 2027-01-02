@@ -187,6 +187,7 @@
                 "speedLimit",
                 "tripLimit",
                 "climate",
+                "plugged",
                 "cells",
                 "climateSchedule",
                 "chargeStart",

@@ -4487,9 +4487,8 @@
    "id": "tesla-model-x",
    "name": "Tesla Model X",
    "types": [
-    "TS"
+    "TX"
    ],
-   "alternative": true,
    "paints": [
     {
      "name": "Black",
@@ -6280,7 +6279,8 @@
     "wake",
     "doors",
     "locked",
-    "cells"
+    "cells",
+    "plugged"
    ]
   },
   {
@@ -6553,6 +6553,56 @@
     "ambientTemp",
     "doors",
     "locked",
+    "hvac",
+    "plugged"
+   ],
+   "charge": {
+    "amps": [
+     10,
+     12,
+     13,
+     15,
+     16,
+     20,
+     24,
+     28,
+     30,
+     32,
+     40,
+     48,
+     56,
+     60,
+     64,
+     70
+    ],
+    "modes": [
+     "standard",
+     "storage",
+     "range",
+     "performance"
+    ]
+   }
+  },
+  {
+   "code": "TRDM",
+   "name": "Demo car",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_teslaroadster/docs/index.html",
+   "can": [
+    "lock",
+    "valet",
+    "homelink",
+    "chargeStart",
+    "chargeStop",
+    "chargeMode",
+    "chargeCurrent",
+    "chargeTimer",
+    "cooldown",
+    "wake",
+    "tyrePressure",
+    "tyreTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
     "hvac"
    ],
    "charge": {
@@ -6590,7 +6640,27 @@
     "valet",
     "tyrePressure",
     "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
     "doors",
+    "locked",
+    "hvac",
+    "cells"
+   ]
+  },
+  {
+   "code": "TX",
+   "name": "Tesla Model X",
+   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_teslamodels/docs/index.html",
+   "can": [
+    "valet",
+    "tyrePressure",
+    "tyreTemp",
+    "cabinTemp",
+    "ambientTemp",
+    "doors",
+    "locked",
+    "hvac",
     "cells"
    ]
   },
@@ -6682,7 +6752,8 @@
     "ambientTemp",
     "doors",
     "locked",
-    "hvac"
+    "hvac",
+    "plugged"
    ],
    "charge": {
     "amps": [
@@ -6710,7 +6781,8 @@
     "doors",
     "locked",
     "hvac",
-    "cells"
+    "cells",
+    "plugged"
    ],
    "charge": {
     "amps": [

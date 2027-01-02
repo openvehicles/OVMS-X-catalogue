@@ -81,7 +81,7 @@ function draw({ canvas, image, mask, shade, light }) {
     c.drawImage(layer, 0, 0)
   }
 }
-const WORDS = { lock: 'Lock', valet: 'Valet', homelink: 'Homelink', driveProfile: 'Drive profiles', speedLimit: 'Speed limit', tripLimit: 'Trip limit', climate: 'Climate', climateSchedule: 'Climate timers', chargeStart: 'Start charge', chargeStop: 'Stop charge', chargeMode: 'Charge mode', chargeCurrent: 'Charge current', chargeTimer: 'Charge timer', cooldown: 'Battery cooling', wake: 'Wake', tyrePressure: 'Tyre pressures', tyreTemp: 'Tyre temperatures', cabinTemp: 'Cabin temperature', cells: 'Battery cells' }
+const WORDS = { lock: 'Lock', valet: 'Valet', homelink: 'Homelink', driveProfile: 'Drive profiles', speedLimit: 'Speed limit', tripLimit: 'Trip limit', climate: 'Climate', climateSchedule: 'Climate timers', chargeStart: 'Start charge', chargeStop: 'Stop charge', chargeMode: 'Charge mode', chargeCurrent: 'Charge current', chargeTimer: 'Charge timer', cooldown: 'Battery cooling', wake: 'Wake', tyrePressure: 'Tyre pressures', tyreTemp: 'Tyre temperatures', cabinTemp: 'Cabin temperature', cells: 'Battery cells', plugged: 'Charge cable' }
 const manual = document.querySelector('#manual')
 function openManual({ name, docs }) {
   manual.querySelector('b').textContent = name; manual.querySelector('a').href = docs; manual.querySelector('iframe').src = docs
