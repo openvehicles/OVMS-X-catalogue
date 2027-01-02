@@ -34,7 +34,7 @@
     {
       "type": "button",
       "size": "half",
-      "label": "Charging",
+      "label": "Charge",
       "does": "charge",
       "command": "charge start"
     },

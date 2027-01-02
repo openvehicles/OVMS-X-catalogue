@@ -56,7 +56,12 @@
       "metrics": [
         "v.b.c.voltage"
       ],
-      "size": "full"
+      "size": "full",
+      "needs": {
+        "reports": [
+          "v.b.c.voltage"
+        ]
+      }
     },
     {
       "type": "history",

@@ -5569,7 +5569,12 @@
      "metrics": [
       "v.b.c.voltage"
      ],
-     "size": "full"
+     "size": "full",
+     "needs": {
+      "reports": [
+       "v.b.c.voltage"
+      ]
+     }
     },
     {
      "type": "history",
@@ -5728,7 +5733,7 @@
     {
      "type": "button",
      "size": "half",
-     "label": "Charging",
+     "label": "Charge",
      "does": "charge",
      "command": "charge start"
     },
