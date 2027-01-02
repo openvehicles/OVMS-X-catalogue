@@ -5015,8 +5015,7 @@
     "TR",
     "TR1N",
     "TR2N",
-    "TR2S",
-    "TRDM"
+    "TR2S"
    ],
    "paints": [
     {
@@ -7070,55 +7069,6 @@
     "locked",
     "hvac",
     "plugged"
-   ],
-   "charge": {
-    "amps": [
-     10,
-     12,
-     13,
-     15,
-     16,
-     20,
-     24,
-     28,
-     30,
-     32,
-     40,
-     48,
-     56,
-     60,
-     64,
-     70
-    ],
-    "modes": [
-     "standard",
-     "storage",
-     "range",
-     "performance"
-    ]
-   }
-  },
-  {
-   "code": "TRDM",
-   "name": "Demo car",
-   "docs": "https://docs.openvehicles.com/en/stable/components/vehicle_teslaroadster/docs/index.html",
-   "can": [
-    "lock",
-    "valet",
-    "homelink",
-    "chargeStart",
-    "chargeStop",
-    "chargeMode",
-    "chargeCurrent",
-    "chargeTimer",
-    "cooldown",
-    "wake",
-    "tyrePressure",
-    "tyreTemp",
-    "ambientTemp",
-    "doors",
-    "locked",
-    "hvac"
    ],
    "charge": {
     "amps": [
